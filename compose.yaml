@@ -1,0 +1,84 @@
+name: securesphere-integration
+
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: securesphere
+      POSTGRES_PASSWORD: ${SECURESPHERE_DB_ADMIN_PASSWORD:?Set a database administrator password}
+      SECURESPHERE_DB_APP_PASSWORD: ${SECURESPHERE_DB_APP_PASSWORD:?Set an application database password}
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+      - ./backend/db-init.sh:/docker-entrypoint-initdb.d/10-app-role.sh:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d securesphere"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+    restart: unless-stopped
+
+  migrate:
+    build: .
+    image: securesphere-integration-api:1.0.0
+    command: ["alembic", "upgrade", "head"]
+    environment:
+      PYTHONPATH: /app
+      SECURESPHERE_DATABASE_URL: postgresql+psycopg://postgres:${SECURESPHERE_DB_ADMIN_PASSWORD}@db:5432/securesphere
+    depends_on:
+      db:
+        condition: service_healthy
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=64m,mode=1777
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    restart: "no"
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        GITLEAKS_VERSION: "8.30.1"
+        OSV_SCANNER_VERSION: "2.7.1"
+    image: securesphere-integration-api:1.0.0
+    init: true
+    ports:
+      - "127.0.0.1:18000:8000"
+    environment:
+      SECURESPHERE_API_KEY: ${SECURESPHERE_API_KEY:?Set a strong API key}
+      SECURESPHERE_REPORTING_TOKEN: ${SECURESPHERE_REPORTING_TOKEN:-}
+      SECURESPHERE_DATABASE_URL: postgresql+psycopg://securesphere_app:${SECURESPHERE_DB_APP_PASSWORD}@db:5432/securesphere
+      SECURESPHERE_SOURCE_REPO: /source
+      SECURESPHERE_REQUIRE_SIGNED_COMMITS: ${SECURESPHERE_REQUIRE_SIGNED_COMMITS:-false}
+      SECURESPHERE_DEPENDENCY_LOCKFILE: /source/${SECURESPHERE_LOCKFILE_RELATIVE:-backend/requirements.txt}
+      SECURESPHERE_OSV_SCANNER: /usr/local/bin/osv-scanner
+      SECURESPHERE_SYFT: /usr/local/bin/syft
+      SECURESPHERE_OPA: /usr/local/bin/opa
+      SECURESPHERE_POLICY_ENABLED: ${SECURESPHERE_POLICY_ENABLED:-false}
+      SECURESPHERE_CONTAINER_MIN_SEVERITY: ${SECURESPHERE_CONTAINER_MIN_SEVERITY:-HIGH}
+      SECURESPHERE_DEPLOYMENT_ENABLED: ${SECURESPHERE_DEPLOYMENT_ENABLED:-false}
+      SECURESPHERE_DEPLOYMENT_NAMESPACES: ${SECURESPHERE_DEPLOYMENT_NAMESPACES:-}
+      SECURESPHERE_DEPLOYMENT_MAX_AGE_MINUTES: ${SECURESPHERE_DEPLOYMENT_MAX_AGE_MINUTES:-1440}
+    volumes:
+      - type: bind
+        source: ${SECURESPHERE_SOURCE_PATH:?Set an absolute path to the checkout}
+        target: /source
+        read_only: true
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=64m,mode=1777
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    mem_limit: 512m
+    cpus: 1.0
+    pids_limit: 128
+    restart: unless-stopped
+
+volumes:
+  postgres-data:

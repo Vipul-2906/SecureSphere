@@ -1,0 +1,5 @@
+{
+  "mutation": "tamper_after_signing",
+  "boundary": "after a real successful artifact signature, before re-verification",
+  "scope": "append controlled bytes to the built wheel; do not modify source or signatures"
+}

@@ -1,0 +1,38 @@
+# Differences from the proposed project
+
+The comparison is grounded in the user-designated **SecureSphere Project Progress Report**, especially its technology-stack and deviations tables, and the finalization brief. The [read-only report extraction and source identity](https://github.com/Vipul-2906/SecureSphere/blob/56dfb83737bf07acd450eb3a1a16fc63f4416c56/docs/evaluation/raw/references/progress-report-source.json) identify the reference used. Other external documents were not consulted; this is not an independent audit of an unavailable original synopsis or presentation.
+
+The project retains the proposed source-to-runtime evidence architecture. It is a local prototype with a trusted operator, rather than a production distributed security service. Code capability, a passing test and a live deployment are separate claims; the final verification record states which actually ran.
+
+| Report/proposed intent | Implementation or boundary | Reason and remaining limit |
+| --- | --- | --- |
+| Python, Go and Bash | Python services and cross-platform Python launchers; small shell/container scripts where needed | A second service language would add maintenance without demonstrating a missing security property; no Go service is planned. |
+| Older Python baseline | Python 3.12 | The implementation standardizes its interpreter and supported container/toolchain profile. |
+| PostgreSQL plus Elasticsearch | PostgreSQL evidence, policy-decision links, audit records and reporting queries | Structured relational correlation is sufficient for the local prototype; Elasticsearch-scale indexing/search is absent. |
+| OWASP Dependency-Check, Trivy or Grype as dependency tools | OSV-Scanner for declared dependency advisories; Trivy for final images and assessment misconfiguration checks | OSV covers the supported pinned manifest inputs; alternative dependency engines were not benchmarked head to head. |
+| Gitleaks or TruffleHog | Platform-controlled Gitleaks | One pinned detector keeps results reproducible; full-history source checks still have false positives requiring review. |
+| Detect vulnerable, malicious and suspicious dependencies | Known advisory matching and explicit severity/unknown-severity policy | A clean advisory result is not a malicious-package detector or a proof of safe package behavior. |
+| CycloneDX and SPDX SBOMs | Syft emits and validates CycloneDX and SPDX alongside each other | Two serializations improve interoperability; agreement between the same generator's outputs is not independent inventory truth. |
+| Validate against the resolved build dependency tree | Strict lockfile checks plus an optional supplied installed-distribution metadata comparison, enabled by the full local launcher | Runtime metadata can expose missing, extra or mismatched distributions; it does not independently resolve dependencies or establish exhaustive whole-image parity. |
+| GitHub Actions or Jenkins | Pinned GitHub Actions workflows and an operator-controlled local runner | Jenkins is intentionally omitted; local execution supports a reproducible viva without introducing another CI server. |
+| Reject artifacts outside an approved hosted workflow | Immutable source/build inputs and a configured trusted builder image/profile | Hosted workflow identity and provenance claims are not independently authenticated; a builder digest does not prove who ran the workflow. |
+| Cosign, in-toto and provenance | Offline operator-key signatures and an in-toto/SLSA-shaped statement | This provides local artifact integrity and explicit bindings; it does not establish a SLSA level, hosted identity or transparency-log inclusion. |
+| Final-image signature verification | Optional detached offline signature over the exact final OCI manifest, requested by the trusted local demo profile | This is a local manifest signature, distinct from a registry-distributed or keyless image signature; unsupported or failed requested verification must deny. |
+| Docker and Kubernetes | Compose services with a dedicated local Kind cluster and registry | The prototype demonstrates local admission/runtime integration, not multi-cluster production operations or high availability. |
+| A gate between adjacent lifecycle stages | Six synchronous verifier services, then admission and asynchronous runtime feedback | These are the proposed eight lifecycle categories; runtime monitoring continues after deployment rather than being a final synchronous scan. |
+| Continuous runtime integrity | Selected Falco syscall rules, authenticated correlation and digest trust withdrawal | Event-driven rules do not hash every running file or establish uninterrupted sensor coverage. |
+| Runtime response | A finalized revocation makes subsequent admission of that image digest fail | Existing workloads are not automatically terminated; absence of alerts is not proof of integrity or sensor health. |
+| React, Prometheus and Grafana | Reporting/assessment React workspaces, metrics and local dashboards | These views report evidence and observations; opening a dashboard does not authorize deployment. |
+| Every commit/pull request and author identity | One configured commit per verification run; optional source-signature requirement; separate CI triggers | Historical secret scanning is not author identity, branch-protection verification or validation of every historical signature. |
+| Broad CI/CD comparison | Controlled plain-pipeline versus gated-input experiments | The [measured comparison](../evaluation/results.md) covers declared seeded cases and prototype overhead, not a representative precision/recall study or a comparison with fully secured commercial CI configurations. |
+| Supply-chain release verification as the main product | A bounded GitHub repository-assessment workspace is an acknowledged extension | Static assessment makes the project usable for repository triage; it is separate from the trusted build/sign/deploy path and never turns an arbitrary submitted repository into trusted executable input. |
+
+No Go, Elasticsearch or Jenkins implementation is required to close this prototype. Their omission is a scope choice, not evidence that their capabilities have been implemented by another component.
+
+## Earlier gaps that now have implementations
+
+The report described missing OPA calls, a pipeline that continued after failed checks, weak evidence linkage, scanner suppression, missing downstream stages and editable audit boundaries. Current [pipeline orchestration](../backend/app/services/pipeline_service.py), [policy service](../backend/app/services/policy_service.py), [source verifier](../backend/app/services/source_verifier.py), [artifact verifier](../backend/app/services/signing_verifier.py), [deployment verifier](../backend/app/services/deployment_verifier.py), [runtime verifier](../backend/app/services/runtime_verifier.py) and [database migrations](../backend/migrations/versions/) implement the corresponding controls. This statement identifies code paths; it does not replace the actual live demonstration or mutation-test evidence.
+
+An earlier SecureSphere snapshot included native scanner output that Gitleaks flagged as possible credentials. The [source-audit explanation](evaluation/data-provenance.md#source-scan-and-private-material) records the reviewed findings and the gate's denial. The original reports are available in the pinned evaluation archive. The live demo uses an explicitly named controlled application repository.
+
+Local shared credentials, operator-generated TLS/signing identities and a single administration boundary remain prototype limits. Neither a passing source scan nor a complete evidence chain certifies that a repository is secure.

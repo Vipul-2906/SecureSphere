@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SecureSphere — REPLAY</title>
+  <style>
+    :root { color-scheme: light; font: 16px/1.5 system-ui, sans-serif; color: #173044; background: #f2f5f8; }
+    body { max-width: 980px; margin: 2rem auto; padding: 0 1rem; }
+    header, section { background: white; border: 1px solid #d5e0e7; border-radius: 12px; padding: 1.2rem; margin: 1rem 0; }
+    header { border-top: 8px solid #bd5a00; }
+    .label { color: #8b3900; font-weight: 800; letter-spacing: .15em; }
+    .notice { background: #fff4e6; border-left: 4px solid #bd5a00; padding: .8rem; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { text-align: left; border-bottom: 1px solid #d5e0e7; padding: .55rem; vertical-align: top; }
+    code { overflow-wrap: anywhere; }
+    .pass { color: #146a43; font-weight: 700; }
+    .fail, .warn { color: #9d3b19; font-weight: 700; }
+    button { padding: .6rem 1rem; }
+    #content[hidden] { display: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="label">REPLAY · READ ONLY</div>
+    <h1>Recorded SecureSphere evidence</h1>
+    <p class="notice">Historical evidence only. This viewer is disconnected from SecureSphere and does not show current trust, sensor health, or admission status.</p>
+    <label>Open a previously exported evidence bundle (JSON): <input id="file" type="file" accept="application/json,.json"></label>
+    <p id="error" role="alert"></p>
+  </header>
+  <main id="content" hidden>
+    <section><h2>Run</h2><dl id="run"></dl><p id="policy"></p></section>
+    <section><h2>Recorded stages</h2><table><thead><tr><th>Stage</th><th>Result</th><th>Tool</th><th>Findings</th><th>Recorded at</th><th>Summary</th></tr></thead><tbody id="stages"></tbody></table></section>
+    <section><h2>Deployment and runtime record</h2><pre id="runtime"></pre></section>
+    <section><h2>Audit events</h2><table><thead><tr><th>Event</th><th>Recorded at</th></tr></thead><tbody id="audit"></tbody></table></section>
+    <p class="notice">REPLAY mode cannot initiate scans, deployments, admission checks, or trust changes.</p>
+  </main>
+  <script>
+    const file = document.querySelector('#file');
+    const error = document.querySelector('#error');
+    const content = document.querySelector('#content');
+    function cell(row, value, className) {
+      const td = document.createElement('td'); td.textContent = value == null ? '' : String(value);
+      if (className) td.className = className; row.append(td);
+    }
+    function addLine(list, label, value) {
+      const dt = document.createElement('dt'); dt.textContent = label;
+      const dd = document.createElement('dd'); dd.textContent = value == null ? '' : String(value);
+      list.append(dt, dd);
+    }
+    file.addEventListener('change', async () => {
+      error.textContent = ''; content.hidden = true;
+      try {
+        const data = JSON.parse(await file.files[0].text());
+        const expected = ['source','dependency','sbom','build','signing','container','deployment','runtime'];
+        if (data.schema_version !== 1 || data.mode !== 'REPLAY' || data.read_only !== true ||
+            !data.run || !Array.isArray(data.stages) || data.stages.map(x => x.stage).join('|') !== expected.join('|'))
+          throw new Error('This is not a supported eight-stage REPLAY evidence bundle.');
+        const run = document.querySelector('#run'); run.replaceChildren();
+        for (const [key, value] of Object.entries(data.run)) addLine(run, key, value);
+        document.querySelector('#policy').textContent = `Pipeline policy decision: ${data.pipeline_policy_decision} (recorded history)`;
+        const rows = document.querySelector('#stages'); rows.replaceChildren();
+        for (const stage of data.stages) for (const item of stage.evidence) {
+          const row = document.createElement('tr');
+          cell(row, stage.stage); cell(row, item.status, item.status); cell(row, item.tool_name);
+          cell(row, item.findings_count); cell(row, item.created_at); cell(row, item.summary); rows.append(row);
+        }
+        document.querySelector('#runtime').textContent = JSON.stringify({deployment:data.deployment, runtime_proof:data.runtime_proof}, null, 2);
+        const auditRows = document.querySelector('#audit'); auditRows.replaceChildren();
+        for (const item of data.audit) { const row = document.createElement('tr'); cell(row, item.event_type); cell(row, item.created_at); auditRows.append(row); }
+        content.hidden = false;
+      } catch (e) { error.textContent = `Could not load evidence: ${e.message}`; }
+    });
+  </script>
+</body>
+</html>

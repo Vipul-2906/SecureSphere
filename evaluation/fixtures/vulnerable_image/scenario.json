@@ -1,0 +1,9 @@
+{
+  "mutation": "vulnerable_runtime",
+  "boundary": "operator-provisioned evaluation runtime base",
+  "scope": "add a real pinned vulnerable package to a separate evaluation-only image; keep repository requirements identical to control",
+  "candidate_package": "Django",
+  "candidate_version": "2.2",
+  "verification_raw": "docs/evaluation/raw/provisioning/runtime-scan-20261207T145202660262Z",
+  "requirement": "retain the actual image scanner report and native blocking decision; the referenced pre-scan confirms the seeded input, not the outcome of a future trial"
+}
