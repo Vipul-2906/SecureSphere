@@ -1,0 +1,6 @@
+INFO  [alembic.runtime.migration] Context impl PostgresqlImpl.
+INFO  [alembic.runtime.migration] Will assume transactional DDL.
+INFO  [alembic.runtime.migration] Running upgrade  -> 2a694d9da613, create evidence and audit schema
+INFO  [alembic.runtime.migration] Running upgrade 2a694d9da613 -> 32e5d218418c, enforce unfinalized policy decision inserts
+INFO  [alembic.runtime.migration] Running upgrade 32e5d218418c -> 6b4c82d901af, Protect audit tables from truncation and preserve run identity and lifecycle.
+INFO  [alembic.runtime.migration] Running upgrade 6b4c82d901af -> 8ce46f391b2d, Durable repository assessment queue and immutable finalized reports.

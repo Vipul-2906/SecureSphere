@@ -1,0 +1,2 @@
+"sha256:c6a8eca0b0b4943dca4031453f58196e4702d0fab1752957910ee9c0e960d8b9" ["securesphere-evaluation-api:1.0.0"] "linux" "amd64"
+"sha256:b44a23a924dd94b574acc7edb1da9980682abf4b02e37353f25b851dbb58de16" ["securesphere-evaluation-controller:1.0.0"] "linux" "amd64"

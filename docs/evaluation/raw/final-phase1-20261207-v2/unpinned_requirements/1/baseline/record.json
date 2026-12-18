@@ -1,0 +1,47 @@
+{
+  "caught_stage": "",
+  "commit": "736207dc0f5f579b52199fdc8c8bd89274231442",
+  "detected": false,
+  "experiment_id": "final-phase1-20261207-v2",
+  "gate_decision": "not_configured",
+  "kind": "unpinned_requirements",
+  "method": "baseline",
+  "observed_at": "2026-12-07T15:17:31.960185+00:00",
+  "outcome": "completed",
+  "raw_record": "final-phase1-20261207-v2/unpinned_requirements/1/baseline/record.json",
+  "reason_codes": [],
+  "replicate": 1,
+  "scenario": "unpinned_requirements",
+  "scope": "checkout/install/test/build/image assembly only; no security or admission verifier configured",
+  "stage_timings": [
+    {
+      "duration_seconds": 2.698509116000423,
+      "stage": "checkout"
+    },
+    {
+      "duration_seconds": 2.5506793149997975,
+      "stage": "build_profile"
+    },
+    {
+      "duration_seconds": 0.8332929819989658,
+      "stage": "profile_detail:build"
+    },
+    {
+      "duration_seconds": 0.8353904499999771,
+      "stage": "profile_detail:install"
+    },
+    {
+      "duration_seconds": 0.13073375600106374,
+      "stage": "profile_detail:test"
+    },
+    {
+      "duration_seconds": 1.4271279250006046,
+      "stage": "container_build"
+    },
+    {
+      "duration_seconds": 0.35257158300009905,
+      "stage": "cleanup"
+    }
+  ],
+  "total_seconds": 7.855139125000278
+}

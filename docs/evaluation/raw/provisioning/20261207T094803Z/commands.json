@@ -1,0 +1,82 @@
+[
+  {
+    "command": [
+      "docker",
+      "build",
+      "--tag",
+      "securesphere-evaluation-api:1.0.0",
+      "--file",
+      "Dockerfile",
+      "."
+    ],
+    "started_at_utc": "2026-12-07T09:48:03.361766+00:00",
+    "elapsed_seconds": 4.57638709999992,
+    "returncode": 0,
+    "stdout_file": "docs\\evaluation\\raw\\provisioning\\20261207T094803Z\\build-api.stdout.txt",
+    "stderr_file": "docs\\evaluation\\raw\\provisioning\\20261207T094803Z\\build-api.stderr.txt"
+  },
+  {
+    "command": [
+      "docker",
+      "build",
+      "--tag",
+      "securesphere-evaluation-controller:1.0.0",
+      "--build-arg",
+      "API_IMAGE=securesphere-evaluation-api:1.0.0",
+      "--file",
+      "build/controller.Dockerfile",
+      "."
+    ],
+    "started_at_utc": "2026-12-07T09:48:07.940686+00:00",
+    "elapsed_seconds": 9.273085199998604,
+    "returncode": 0,
+    "stdout_file": "docs\\evaluation\\raw\\provisioning\\20261207T094803Z\\build-controller.stdout.txt",
+    "stderr_file": "docs\\evaluation\\raw\\provisioning\\20261207T094803Z\\build-controller.stderr.txt"
+  },
+  {
+    "command": [
+      "docker",
+      "image",
+      "inspect",
+      "--format",
+      "{{json .Id}} {{json .RepoTags}} {{json .Os}} {{json .Architecture}}",
+      "securesphere-evaluation-api:1.0.0",
+      "securesphere-evaluation-controller:1.0.0"
+    ],
+    "started_at_utc": "2026-12-07T09:48:17.215867+00:00",
+    "elapsed_seconds": 0.3102722999992693,
+    "returncode": 0,
+    "stdout_file": "docs\\evaluation\\raw\\provisioning\\20261207T094803Z\\image-identities.stdout.txt",
+    "stderr_file": "docs\\evaluation\\raw\\provisioning\\20261207T094803Z\\image-identities.stderr.txt"
+  },
+  {
+    "command": [
+      "docker",
+      "run",
+      "--rm",
+      "--network",
+      "none",
+      "--read-only",
+      "--cap-drop",
+      "ALL",
+      "--security-opt",
+      "no-new-privileges:true",
+      "--user",
+      "10001:10001",
+      "--tmpfs",
+      "/tmp:rw,noexec,nosuid,size=32m,mode=1777",
+      "--label",
+      "securesphere.evaluation=tool-versions",
+      "--entrypoint",
+      "python",
+      "securesphere-evaluation-controller:1.0.0",
+      "-c",
+      "import json,subprocess,sys\nfrom pathlib import Path\ncommands=[['python','--version'],['git','--version'],['gitleaks','version'],['osv-scanner','--version'],['syft','version'],['cosign','version'],['trivy','--version'],['opa','version'],['docker','--version']]\nfor command in commands:\n result=subprocess.run(command,capture_output=True,text=True,timeout=30)\n print(json.dumps({'command':command,'returncode':result.returncode,'stdout':result.stdout,'stderr':result.stderr}),flush=True)\n if result.returncode:sys.exit(result.returncode)\n"
+    ],
+    "started_at_utc": "2026-12-07T09:48:17.543190+00:00",
+    "elapsed_seconds": 3.24830799999836,
+    "returncode": 0,
+    "stdout_file": "docs\\evaluation\\raw\\provisioning\\20261207T094803Z\\actual-tool-versions.stdout.txt",
+    "stderr_file": "docs\\evaluation\\raw\\provisioning\\20261207T094803Z\\actual-tool-versions.stderr.txt"
+  }
+]

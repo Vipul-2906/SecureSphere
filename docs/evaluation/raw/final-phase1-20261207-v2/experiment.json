@@ -1,0 +1,24 @@
+{
+  "config_public": {
+    "builder_image": "sha256:4f2aebdbb0de43db096a190364fa54b1a4a9aa9d2bd6527a7731f4834ab98e16",
+    "runtime_image": "sha256:73ea0e057111f75b4760f8c55c455224bb0fc5cbaba6e956e8e3e2ce8c9b7460",
+    "scanner_image": "sha256:9c7feb7ac1c8ecd2c678e3ba48d6038a9004258e3246ba5d89892fdf1c9527d8",
+    "vulnerable_runtime_image": "sha256:1fc5896634147d8cac12310309def8742b4d0d80a6d874ca74537bcacf979d7e"
+  },
+  "experiment_id": "final-phase1-20261207-v2",
+  "fixture_manifest_sha256": "4352b8de2220a8b4daf782d1fdea7812a40c69a1aad133e5a8654d9cc8050c74",
+  "harness_sha256": "aba717eef271306e0e1e89e13498d5c190beeeffcc6fd853f2bcf459dfde45e6",
+  "runs_per_scenario": 5,
+  "scenario_ids": [
+    "committed_secret",
+    "vulnerable_dependency",
+    "unpinned_requirements",
+    "tampered_artifact",
+    "vulnerable_image",
+    "digest_mismatch",
+    "clean"
+  ],
+  "scope": "paired plain CI and real verification/admission-policy calls; not Kubernetes or runtime execution",
+  "smoke": false,
+  "started_at": "2026-12-07T15:14:36.156079+00:00"
+}

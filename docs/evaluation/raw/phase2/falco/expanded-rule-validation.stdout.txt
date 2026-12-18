@@ -1,0 +1,1 @@
+{"falco_load_results":[{"errors":[],"name":"/workspace/backend/app/policies/runtime_rules.yaml","schema_valid":true,"schema_warnings":[],"successful":true,"warnings":[]}]}

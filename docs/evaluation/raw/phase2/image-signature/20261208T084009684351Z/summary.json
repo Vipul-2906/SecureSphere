@@ -1,0 +1,72 @@
+{
+  "container_verifier_source_sha256": "06fbcc0e20a40cf07dc36fb51fd045c9eca4461f36897dc8b53485818e8a240b",
+  "controlled_rejections": [
+    {
+      "case": "changed_manifest_expected_original_digest",
+      "exception_type": "ArtifactRejected",
+      "reason": "image_manifest_digest_mismatch",
+      "rejected": true
+    },
+    {
+      "case": "changed_manifest_crypto_verification",
+      "exception_type": "ArtifactRejected",
+      "reason": "signature_or_attestation_not_trusted",
+      "rejected": true
+    },
+    {
+      "case": "wrong_independently_configured_public_key",
+      "exception_type": "ArtifactRejected",
+      "reason": "signature_or_attestation_not_trusted",
+      "rejected": true
+    },
+    {
+      "case": "missing_signature_bundle",
+      "exception_type": "ArtifactRejected",
+      "reason": "missing_or_oversized_metadata",
+      "rejected": true
+    }
+  ],
+  "image_archive_sha256": "02fc62dde956928b9f21eb69561e99a8d5f8fe5a7b2039dde4b17c8143eb0888",
+  "image_id": "sha256:73ea0e057111f75b4760f8c55c455224bb0fc5cbaba6e956e8e3e2ce8c9b7460",
+  "private_keys_exported": false,
+  "scope": "actual offline operator-key detached final OCI manifest signature; no registry/keyless/Kubernetes claim",
+  "signed": {
+    "keyless_identity_verified": false,
+    "registry_signature_verified": false,
+    "scope": "detached_local_oci_manifest",
+    "signature_bundle": "image-manifest.signature.sigstore.json",
+    "signature_bundle_sha256": "f2926691f9b6d83050cdd69507d19e87eb088f1b796e59ebc32f6761db99165b",
+    "status": "verified",
+    "subject": {
+      "config_digest": "sha256:291297ad08ac287012ba05893c9792d763a0e65f66fc75fbfd55140822652ee4",
+      "digest": "sha256:5f366e5cf4b7c53fa16fa9dacc8a4710d66d7262dd1918c5016dd4e68ca41d98",
+      "media_type": "application/vnd.oci.image.manifest.v1+json",
+      "name": "image-manifest.json"
+    },
+    "tool_name": "cosign",
+    "tool_version": "v3.1.6",
+    "transparency_log_verified": false,
+    "trust_mode": "operator_public_key",
+    "trusted_public_key_file_sha256": "5e38f3a9516ae72f52f30e47d919cce06bc53c773dd3e2608b38df952942910b"
+  },
+  "state_owner": "securesphere-phase2-image-signature",
+  "verified_with_public_key_only": {
+    "keyless_identity_verified": false,
+    "registry_signature_verified": false,
+    "scope": "detached_local_oci_manifest",
+    "signature_bundle": "image-manifest.signature.sigstore.json",
+    "signature_bundle_sha256": "f2926691f9b6d83050cdd69507d19e87eb088f1b796e59ebc32f6761db99165b",
+    "status": "verified",
+    "subject": {
+      "config_digest": "sha256:291297ad08ac287012ba05893c9792d763a0e65f66fc75fbfd55140822652ee4",
+      "digest": "sha256:5f366e5cf4b7c53fa16fa9dacc8a4710d66d7262dd1918c5016dd4e68ca41d98",
+      "media_type": "application/vnd.oci.image.manifest.v1+json",
+      "name": "image-manifest.json"
+    },
+    "tool_name": "cosign",
+    "tool_version": "v3.1.6",
+    "transparency_log_verified": false,
+    "trust_mode": "operator_public_key",
+    "trusted_public_key_file_sha256": "5e38f3a9516ae72f52f30e47d919cce06bc53c773dd3e2608b38df952942910b"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "command": [
+    "docker",
+    "run",
+    "--rm",
+    "--name",
+    "securesphere-evaluation-phase2-falco-help",
+    "--label",
+    "securesphere.evaluation=phase2-falco",
+    "--network",
+    "none",
+    "--read-only",
+    "--cap-drop",
+    "ALL",
+    "--security-opt",
+    "no-new-privileges",
+    "--entrypoint",
+    "/usr/bin/falco",
+    "falcosecurity/falco@sha256:1562a643953f938e02f47319b5214d93a235f11f646d60e9b8a516fd5a64698e",
+    "--help"
+  ],
+  "utc": "2026-12-08T08:31:57.721675+00:00",
+  "returncode": 0
+}

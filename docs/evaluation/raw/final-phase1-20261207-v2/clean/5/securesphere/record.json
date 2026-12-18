@@ -1,0 +1,92 @@
+{
+  "caught_stage": "",
+  "commit": "3c7a6b5106a31926a92c8b17ea4c762c482e4470",
+  "detected": false,
+  "experiment_id": "final-phase1-20261207-v2",
+  "gate_decision": "allow",
+  "kind": "clean",
+  "method": "securesphere",
+  "observed_at": "2026-12-07T15:54:02.073766+00:00",
+  "outcome": "completed",
+  "raw_record": "final-phase1-20261207-v2/clean/5/securesphere/record.json",
+  "reason_codes": [],
+  "replicate": 5,
+  "run_id": "run-b71bb4122a9a",
+  "scenario": "clean",
+  "scope": "real six-stage verification and database-backed admission policy; no Kubernetes request or runtime event",
+  "stage_timings": [
+    {
+      "duration_seconds": 1.2756594499987841,
+      "stage": "input_validation"
+    },
+    {
+      "duration_seconds": 4.554577761000473,
+      "stage": "source"
+    },
+    {
+      "duration_seconds": 0.22323365199918044,
+      "stage": "policy"
+    },
+    {
+      "duration_seconds": 1.791262218999691,
+      "stage": "dependency"
+    },
+    {
+      "duration_seconds": 0.2464041420007561,
+      "stage": "policy"
+    },
+    {
+      "duration_seconds": 2.89343589300006,
+      "stage": "sbom"
+    },
+    {
+      "duration_seconds": 0.24058485100067628,
+      "stage": "policy"
+    },
+    {
+      "duration_seconds": 1.7225730000009207,
+      "stage": "input_validation"
+    },
+    {
+      "duration_seconds": 4.890664100999857,
+      "stage": "build"
+    },
+    {
+      "duration_seconds": 1.598884552000527,
+      "stage": "input_validation"
+    },
+    {
+      "duration_seconds": 0.24937197499821195,
+      "stage": "policy"
+    },
+    {
+      "duration_seconds": 2.208852494000894,
+      "stage": "signing"
+    },
+    {
+      "duration_seconds": 1.5985570169978018,
+      "stage": "input_validation"
+    },
+    {
+      "duration_seconds": 0.2697714909991191,
+      "stage": "policy"
+    },
+    {
+      "duration_seconds": 86.80786817800254,
+      "stage": "container"
+    },
+    {
+      "duration_seconds": 0.906202548998408,
+      "stage": "input_validation"
+    },
+    {
+      "duration_seconds": 0.12939551800081972,
+      "stage": "policy"
+    },
+    {
+      "duration_seconds": 0.29115639299925533,
+      "stage": "deployment"
+    }
+  ],
+  "total_seconds": 112.78707293699881
+}

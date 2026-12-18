@@ -1,0 +1,22 @@
+[
+ {
+  "RuleID": "github-pat",
+  "Description": "Uncovered a GitHub Personal Access Token, potentially leading to unauthorized repository access and sensitive content exposure.",
+  "StartLine": 3,
+  "EndLine": 3,
+  "StartColumn": 26,
+  "EndColumn": 65,
+  "Match": "REDACTED",
+  "Secret": "REDACTED",
+  "File": "seeded-secret.env",
+  "SymlinkFile": "",
+  "Commit": "1ab1c63bf0557f551859fba93afb3a21eebdb04c",
+  "Entropy": 3.9537017,
+  "Author": "SecureSphere Evaluation Fixture",
+  "Email": "evaluation@invalid.invalid",
+  "Date": "2026-12-07T15:14:23Z",
+  "Message": "Synthetic evaluation fixture: committed_secret",
+  "Tags": [],
+  "Fingerprint": "1ab1c63bf0557f551859fba93afb3a21eebdb04c:seeded-secret.env:github-pat:3"
+ }
+]

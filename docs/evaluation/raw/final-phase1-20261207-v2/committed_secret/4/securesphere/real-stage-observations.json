@@ -1,0 +1,182 @@
+[
+  {
+    "duration_seconds": 0.9915506960005587,
+    "result": {
+      "commit_hash": "1ab1c63bf0557f551859fba93afb3a21eebdb04c",
+      "lockfile_sha256": "d1d4bf194572f1d467cbdd9b09aef63bacc854a4b18376e1cc291dcd7bac7abc",
+      "requirements_sha256": {
+        "requirements.txt": "d1d4bf194572f1d467cbdd9b09aef63bacc854a4b18376e1cc291dcd7bac7abc"
+      }
+    },
+    "stage": "input_validation",
+    "started_at": "2026-12-07T15:15:25.156389+00:00"
+  },
+  {
+    "duration_seconds": 2.9794352500011883,
+    "result": {
+      "checked_at": "2026-12-07T15:15:29.153381+00:00",
+      "details": {
+        "author_name": "SecureSphere Evaluation Fixture",
+        "commit_hash": "1ab1c63bf0557f551859fba93afb3a21eebdb04c",
+        "commit_subject": "Synthetic evaluation fixture: committed_secret",
+        "committed_at": "2026-12-07T15:14:23Z",
+        "failures": [
+          "1 secret finding(s) detected"
+        ],
+        "input_identity": {
+          "commit_hash": "1ab1c63bf0557f551859fba93afb3a21eebdb04c",
+          "lockfile_sha256": "d1d4bf194572f1d467cbdd9b09aef63bacc854a4b18376e1cc291dcd7bac7abc",
+          "requirements_sha256": {
+            "requirements.txt": "d1d4bf194572f1d467cbdd9b09aef63bacc854a4b18376e1cc291dcd7bac7abc"
+          }
+        },
+        "repository": "committed_secret",
+        "secret_scan": {
+          "findings_count": 1,
+          "status": "findings",
+          "tool": "gitleaks",
+          "version": "8.30.1"
+        },
+        "secret_scan_scope": "committed_history_only",
+        "signature_required": false,
+        "signature_status": "unsigned",
+        "warnings": [
+          "Commit signature is not confirmed as trusted: unsigned"
+        ],
+        "working_tree_status": "clean"
+      },
+      "evidence_id": "source-400d88178435",
+      "findings_count": 1,
+      "pipeline_run_id": "run-4cab235cf031",
+      "policy_decision": "not_evaluated",
+      "stage": "source",
+      "status": "fail",
+      "summary": "Commit 1ab1c63bf055; 1 secret finding(s); signature unsigned; working tree clean.",
+      "tool_name": "git+gitleaks"
+    },
+    "stage": "source",
+    "started_at": "2026-12-07T15:15:26.173975+00:00"
+  },
+  {
+    "duration_seconds": 0.14611937699919508,
+    "result": {
+      "checked_at": "2026-12-07T15:15:29.174427+00:00",
+      "decision": "deny",
+      "evidence_ids": [
+        "source-400d88178435"
+      ],
+      "input_sha256": "bc70c7e0795c7ca10569ea7f1dcadffb9e28e33cfedf1af5313d406a9e4f0a66",
+      "opa_version": "1.23.0",
+      "policy_id": "securesphere-stage-gate",
+      "policy_scope": "verification",
+      "policy_sha256": "4bccedeeb51c72e7df241430db823eb61a3cf4f9c5866ecf780aff39a46454ab",
+      "policy_version": "1.1.0",
+      "reasons": [
+        "failed_stage:source"
+      ],
+      "stage": "source"
+    },
+    "stage": "policy",
+    "started_at": "2026-12-07T15:15:29.174284+00:00"
+  },
+  {
+    "duration_seconds": 0.9142086780011596,
+    "result": {
+      "commit_hash": "1ab1c63bf0557f551859fba93afb3a21eebdb04c",
+      "lockfile_sha256": "d1d4bf194572f1d467cbdd9b09aef63bacc854a4b18376e1cc291dcd7bac7abc",
+      "requirements_sha256": {
+        "requirements.txt": "d1d4bf194572f1d467cbdd9b09aef63bacc854a4b18376e1cc291dcd7bac7abc"
+      }
+    },
+    "stage": "input_validation",
+    "started_at": "2026-12-07T15:15:29.344445+00:00"
+  },
+  {
+    "duration_seconds": 0.1459314549992996,
+    "result": {
+      "checked_at": "2026-12-07T15:15:30.279652+00:00",
+      "decision": "deny",
+      "evidence_ids": [
+        "source-400d88178435",
+        "build-ff177ce21e08"
+      ],
+      "input_sha256": "ad98fdffe0a32a8d9b32d90246d9cb2ae1693291b0752d56391430ef6bf3c054",
+      "opa_version": "1.23.0",
+      "policy_id": "securesphere-stage-gate",
+      "policy_scope": "verification",
+      "policy_sha256": "4bccedeeb51c72e7df241430db823eb61a3cf4f9c5866ecf780aff39a46454ab",
+      "policy_version": "1.1.0",
+      "reasons": [
+        "failed_stage:build",
+        "failed_stage:source",
+        "missing_evidence:dependency",
+        "missing_evidence:sbom"
+      ],
+      "stage": "build"
+    },
+    "stage": "policy",
+    "started_at": "2026-12-07T15:15:30.279508+00:00"
+  },
+  {
+    "duration_seconds": 0.14233975000024657,
+    "result": {
+      "checked_at": "2026-12-07T15:15:30.447163+00:00",
+      "decision": "deny",
+      "evidence_ids": [
+        "source-400d88178435",
+        "build-ff177ce21e08",
+        "signing-d2c2a04f38fe"
+      ],
+      "input_sha256": "83d08541a9201ab34b1876822f697019f2187a9ebedb8a0f6d02be5bf03f8d83",
+      "opa_version": "1.23.0",
+      "policy_id": "securesphere-stage-gate",
+      "policy_scope": "verification",
+      "policy_sha256": "4bccedeeb51c72e7df241430db823eb61a3cf4f9c5866ecf780aff39a46454ab",
+      "policy_version": "1.1.0",
+      "reasons": [
+        "artifact_signatures_not_verified",
+        "failed_stage:build",
+        "failed_stage:signing",
+        "failed_stage:source",
+        "missing_evidence:dependency",
+        "missing_evidence:sbom"
+      ],
+      "stage": "signing"
+    },
+    "stage": "policy",
+    "started_at": "2026-12-07T15:15:30.446845+00:00"
+  },
+  {
+    "duration_seconds": 0.13526323500082071,
+    "result": {
+      "checked_at": "2026-12-07T15:15:30.614031+00:00",
+      "decision": "deny",
+      "evidence_ids": [
+        "source-400d88178435",
+        "build-ff177ce21e08",
+        "signing-d2c2a04f38fe",
+        "container-312ed67476a0"
+      ],
+      "input_sha256": "c4744e8b503449f97d86cc83269142e737f10785c807e1caf09b0fb024f5230a",
+      "opa_version": "1.23.0",
+      "policy_id": "securesphere-stage-gate",
+      "policy_scope": "verification",
+      "policy_sha256": "4bccedeeb51c72e7df241430db823eb61a3cf4f9c5866ecf780aff39a46454ab",
+      "policy_version": "1.1.0",
+      "reasons": [
+        "artifact_signatures_not_verified",
+        "failed_stage:build",
+        "failed_stage:container",
+        "failed_stage:signing",
+        "failed_stage:source",
+        "image_artifact_binding_missing",
+        "invalid_container_counts",
+        "missing_evidence:dependency",
+        "missing_evidence:sbom"
+      ],
+      "stage": "container"
+    },
+    "stage": "policy",
+    "started_at": "2026-12-07T15:15:30.613828+00:00"
+  }
+]

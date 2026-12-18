@@ -1,0 +1,35 @@
+config_files: []
+watch_config_files: false
+rules_files:
+- /workspace/backend/app/policies/runtime_rules.yaml
+engine:
+  kind: modern_ebpf
+json_output: true
+json_include_output_fields_property: true
+stdout_output:
+  enabled: true
+syslog_output:
+  enabled: false
+log_syslog: false
+log_stderr: true
+load_plugins:
+- container
+plugins:
+- name: container
+  library_path: /usr/share/falco/plugins/libcontainer.so
+  init_config:
+    engines:
+      containerd:
+        enabled: false
+      cri:
+        enabled: false
+      docker:
+        enabled: false
+      podman:
+        enabled: false
+      lxc:
+        enabled: false
+      libvirt_lxc:
+        enabled: false
+      bpm:
+        enabled: false

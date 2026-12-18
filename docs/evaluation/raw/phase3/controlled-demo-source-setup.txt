@@ -1,0 +1,6 @@
+Demo repository created at D:\Project\SecureSphere\.securesphere-demo-app
+Clean commit: a650f516a31ccde4bfad036bbf5aa82f6e683e42
+Seeded-secret commit: e7d19dab2369a9310ee5f5d9cf9986e52b13a8a4
+Seeded commit hash file: D:\Project\SecureSphere\.securesphere-demo-app-seeded-commit.txt
+Current branch: demo-clean; seeded commit is unreferenced and can be checked out by its hash.
+The token is synthetic and never printed.

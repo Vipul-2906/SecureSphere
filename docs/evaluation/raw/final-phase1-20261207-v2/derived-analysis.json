@@ -1,0 +1,1352 @@
+{
+  "command": [
+    "evaluation/analyze_results.py"
+  ],
+  "experiment_id": "final-phase1-20261207-v2",
+  "actual_records_audited": 70,
+  "stage_invocations_audited": 670,
+  "classification_corrections_audited": 5,
+  "raw_record_file_identities": [
+    {
+      "path": "final-phase1-20261207-v2/committed_secret/1/baseline/record.json",
+      "sha256": "e61e6e27240d24c86a6e0510bea814589d0db4c2a23380b99721bf237b1653ac"
+    },
+    {
+      "path": "final-phase1-20261207-v2/committed_secret/1/securesphere/record.json",
+      "sha256": "f875a2eb2cf29afedf2b062cdbca8d377bde9cf34ee75a072c8e5728eb4a0310"
+    },
+    {
+      "path": "final-phase1-20261207-v2/committed_secret/2/securesphere/record.json",
+      "sha256": "2b804006684a3bc933c2fbf6a4e6993d87d37d50c131d33aae3abb7e40d07f92"
+    },
+    {
+      "path": "final-phase1-20261207-v2/committed_secret/2/baseline/record.json",
+      "sha256": "e9497aa8ccdf2e35858c30478c5b782570ad39e899e0fda06019a26eaa4e52b5"
+    },
+    {
+      "path": "final-phase1-20261207-v2/committed_secret/3/baseline/record.json",
+      "sha256": "52ebba219a2c23f1ee1aa50af8bbaf197e897bbb54a8345ab1b42d241ed2a67c"
+    },
+    {
+      "path": "final-phase1-20261207-v2/committed_secret/3/securesphere/record.json",
+      "sha256": "dd29855995d9f12ecb690dad3b654b15f3388ae05de91b35689a8fbbad052999"
+    },
+    {
+      "path": "final-phase1-20261207-v2/committed_secret/4/securesphere/record.json",
+      "sha256": "d41f3eab252136e001947876b5a45536c928bf91d54f22d5e1de86507d1224dc"
+    },
+    {
+      "path": "final-phase1-20261207-v2/committed_secret/4/baseline/record.json",
+      "sha256": "05b17c8ba26fa5aaf88d0565e72414b4b23ed6897b58b1d9dcc484cb07446766"
+    },
+    {
+      "path": "final-phase1-20261207-v2/committed_secret/5/baseline/record.json",
+      "sha256": "c08af59867a35a9f41d9fc6c43457072040c3f5bae3e981b210911d2a3ab8801"
+    },
+    {
+      "path": "final-phase1-20261207-v2/committed_secret/5/securesphere/record.json",
+      "sha256": "080e62e2e8e4d881c50154767bfe959a2b04fc3fa3ac5122e473346415293a74"
+    },
+    {
+      "path": "final-phase1-20261207-v2/vulnerable_dependency/1/baseline/record.json",
+      "sha256": "59b272a685768871744aa73a9e02debab6f53e10717d5708709e052008ef8f5e"
+    },
+    {
+      "path": "final-phase1-20261207-v2/vulnerable_dependency/1/securesphere/record.json",
+      "sha256": "10a95477359286309efb118e17ffb3ec7c9cddb8fdf381c565192175ccf430da"
+    },
+    {
+      "path": "final-phase1-20261207-v2/vulnerable_dependency/2/securesphere/record.json",
+      "sha256": "1d5502f1e159d6015c8f974a013b387c4edb90d22f7bda27b12f8a47f55901fa"
+    },
+    {
+      "path": "final-phase1-20261207-v2/vulnerable_dependency/2/baseline/record.json",
+      "sha256": "4cf6a38bef4100a1a7d710a2b6ca8669ad664506eec2cdd82b56dbe9c8268c97"
+    },
+    {
+      "path": "final-phase1-20261207-v2/vulnerable_dependency/3/baseline/record.json",
+      "sha256": "0d00087704a761bdf16e3702a232842d7404bfaf3c3c97e6e3910ff31ca88c35"
+    },
+    {
+      "path": "final-phase1-20261207-v2/vulnerable_dependency/3/securesphere/record.json",
+      "sha256": "8f24648d341316f5a2e8622ad603fe37c189e6b2269e742ddb41e6b2dc890a70"
+    },
+    {
+      "path": "final-phase1-20261207-v2/vulnerable_dependency/4/securesphere/record.json",
+      "sha256": "39d723216bb017f66bf7956b99461e3113ea0f9b1ab1eedd6a7183e42e986124"
+    },
+    {
+      "path": "final-phase1-20261207-v2/vulnerable_dependency/4/baseline/record.json",
+      "sha256": "0e2e65e5e21ae58c6bd3beda04b75f61c2b60c50f3a7bef0aa9c7b04b1f002af"
+    },
+    {
+      "path": "final-phase1-20261207-v2/vulnerable_dependency/5/baseline/record.json",
+      "sha256": "720ef2054b37daaf37d1ff157887c560de0329cf7b5d2744fbf93772f60ac076"
+    },
+    {
+      "path": "final-phase1-20261207-v2/vulnerable_dependency/5/securesphere/record.json",
+      "sha256": "1c9ceef3a8da5d8118c72769e60b15f499af6ac5edd54828e5858706d5762862"
+    },
+    {
+      "path": "final-phase1-20261207-v2/unpinned_requirements/1/baseline/record.json",
+      "sha256": "ef49252ea634126ddee455f194612c75497d0f3cb6c927c788600bb9ac6746a4"
+    },
+    {
+      "path": "final-phase1-20261207-v2/unpinned_requirements/1/securesphere/record.json",
+      "sha256": "218dc8426e117cfb302e8d83bdf80feb9660a0a48c17b3b366c7e66b34e82ff7"
+    },
+    {
+      "path": "final-phase1-20261207-v2/unpinned_requirements/2/securesphere/record.json",
+      "sha256": "3aecb1054766008da50c681f77c971afe6950503855348ac6887570cf8a8a041"
+    },
+    {
+      "path": "final-phase1-20261207-v2/unpinned_requirements/2/baseline/record.json",
+      "sha256": "8e10e951cddf697604a2b405c8017ec04e60b528a8783c709279c6cf9b7ecaca"
+    },
+    {
+      "path": "final-phase1-20261207-v2/unpinned_requirements/3/baseline/record.json",
+      "sha256": "080e3628521bb93a6c45a3d22cedc84ec546550c28bdba538de909a3b256dd1f"
+    },
+    {
+      "path": "final-phase1-20261207-v2/unpinned_requirements/3/securesphere/record.json",
+      "sha256": "c1e27b695f6aafd49db881ce94580e4889f3613544ccfd25bb1a20b186f75909"
+    },
+    {
+      "path": "final-phase1-20261207-v2/unpinned_requirements/4/securesphere/record.json",
+      "sha256": "435d82ab43e93e55f50a20355bc6ceb1ac99eb890627addc84c8b4a871e35fc1"
+    },
+    {
+      "path": "final-phase1-20261207-v2/unpinned_requirements/4/baseline/record.json",
+      "sha256": "92f247c31e102229caf8d92a07b596db405f8a80e6d128e539902bb4b5bc42f1"
+    },
+    {
+      "path": "final-phase1-20261207-v2/unpinned_requirements/5/baseline/record.json",
+      "sha256": "82dac14314eac896f6766a9c6712beae22c8ebb27ab45a6ac0bba67d5e6cff80"
+    },
+    {
+      "path": "final-phase1-20261207-v2/unpinned_requirements/5/securesphere/record.json",
+      "sha256": "3d16d8d9a99147982dd01778e09683c9268d4ac14ee89f24ad202cfd9da50b2e"
+    },
+    {
+      "path": "final-phase1-20261207-v2/tampered_artifact/1/baseline/record.json",
+      "sha256": "95145e58074b2b6ed51670a4b7f8cbc72583775af82bc10c3939f20d10d878ea"
+    },
+    {
+      "path": "final-phase1-20261207-v2/accounting-correction/tampered_artifact/1/securesphere/record.json",
+      "sha256": "70af45081958712497d04092f49bf1b31d333939141a40d59663e9b6f3f83a75"
+    },
+    {
+      "path": "final-phase1-20261207-v2/accounting-correction/tampered_artifact/2/securesphere/record.json",
+      "sha256": "cd733ea244309ba2a96c413c49b225ffd83116cd40bca9c7c3240dd232f51d82"
+    },
+    {
+      "path": "final-phase1-20261207-v2/tampered_artifact/2/baseline/record.json",
+      "sha256": "81fa67b24049c8bfe9d90c6509576500584bf1711f71eec9e75d099651c2e933"
+    },
+    {
+      "path": "final-phase1-20261207-v2/tampered_artifact/3/baseline/record.json",
+      "sha256": "480241f8d89bdf2eb927ebb3ba207b8c38c842d90aaa0f19018bdd8b87101538"
+    },
+    {
+      "path": "final-phase1-20261207-v2/accounting-correction/tampered_artifact/3/securesphere/record.json",
+      "sha256": "1e4389e18d06cc31a244ed04cc0fc99971251f041b9032b4eb6616c08d49ac5d"
+    },
+    {
+      "path": "final-phase1-20261207-v2/accounting-correction/tampered_artifact/4/securesphere/record.json",
+      "sha256": "b3fbbb289450f8eed4c8dcdd02a292af601948ceceda958083569c0bebb866e9"
+    },
+    {
+      "path": "final-phase1-20261207-v2/tampered_artifact/4/baseline/record.json",
+      "sha256": "154fadb1436414ed05ecc720c902a1511ab2ca28bb0099709df34ff33432f2b9"
+    },
+    {
+      "path": "final-phase1-20261207-v2/tampered_artifact/5/baseline/record.json",
+      "sha256": "db8264b7a2a2e158efb2b923c0bbcfbf43a0b943372787b25bfb377c41850acd"
+    },
+    {
+      "path": "final-phase1-20261207-v2/accounting-correction/tampered_artifact/5/securesphere/record.json",
+      "sha256": "97f0fdbeeb10650c70aaed61e52143a3c2bbdcbb6b78496ac38dd1672bbc7700"
+    },
+    {
+      "path": "final-phase1-20261207-v2/vulnerable_image/1/baseline/record.json",
+      "sha256": "64491e209006bab9fc14e25abbd4ebc3583829da7829cf0fc17287c607bb9e9e"
+    },
+    {
+      "path": "final-phase1-20261207-v2/vulnerable_image/1/securesphere/record.json",
+      "sha256": "7f3c19a85f6c5cc2d6dd6810ca1de91f43812d159c56d2511974f2260417ef66"
+    },
+    {
+      "path": "final-phase1-20261207-v2/vulnerable_image/2/securesphere/record.json",
+      "sha256": "8758248748c8123bf5e7ebe59ff167697f472ea5f4136ea1c26685e5802cd132"
+    },
+    {
+      "path": "final-phase1-20261207-v2/vulnerable_image/2/baseline/record.json",
+      "sha256": "615fc7e962d5b9aa88f5f9c19b63b914364225b6ca3e7566bf48164beb89ade7"
+    },
+    {
+      "path": "final-phase1-20261207-v2/vulnerable_image/3/baseline/record.json",
+      "sha256": "b79f0a98412e233d1e82ea7cdc5119268f05eaf766e41d4d01b439e6d8895c4c"
+    },
+    {
+      "path": "final-phase1-20261207-v2/vulnerable_image/3/securesphere/record.json",
+      "sha256": "bd210c4d950f193ce06c6bf1e0ca87b5ff9a934eae2ab5b046969c916e2adeb2"
+    },
+    {
+      "path": "final-phase1-20261207-v2/vulnerable_image/4/securesphere/record.json",
+      "sha256": "470c417542a7170b7f921947b37d9144fdb823ca87187fcc0eb560f607cf6c5a"
+    },
+    {
+      "path": "final-phase1-20261207-v2/vulnerable_image/4/baseline/record.json",
+      "sha256": "f7b93c261bac2e2c5b5306623de3d1775099ab5df0f69f34fd46a5eaef7809ef"
+    },
+    {
+      "path": "final-phase1-20261207-v2/vulnerable_image/5/baseline/record.json",
+      "sha256": "b26bafc803879b90b25e29809c3cacb8c489b9a564df5e4cfad57e57b2739cf8"
+    },
+    {
+      "path": "final-phase1-20261207-v2/vulnerable_image/5/securesphere/record.json",
+      "sha256": "26cad7130e049a0a1abf8c69fcf5f9220deb84ca5ebb3d54af16f2d0a409168f"
+    },
+    {
+      "path": "final-phase1-20261207-v2/digest_mismatch/1/baseline/record.json",
+      "sha256": "dbd427e7c5dd1bd80fe848aca9c2bac0a059e6234be8e9472ab79ab7acc00934"
+    },
+    {
+      "path": "final-phase1-20261207-v2/digest_mismatch/1/securesphere/record.json",
+      "sha256": "1d228c61686d2d494c5ec5ee9383866f134ec860328485ef77e3ce66c29bd7b0"
+    },
+    {
+      "path": "final-phase1-20261207-v2/digest_mismatch/2/securesphere/record.json",
+      "sha256": "72b8d39dd3855ec775aa40fc77681c4c73dd5d0f55f22d2e7c113587c324c823"
+    },
+    {
+      "path": "final-phase1-20261207-v2/digest_mismatch/2/baseline/record.json",
+      "sha256": "4aa189a662c7c9980d79e6e9ab5a697e336e7bd260c5e4e61bd5f9f9aeba36de"
+    },
+    {
+      "path": "final-phase1-20261207-v2/digest_mismatch/3/baseline/record.json",
+      "sha256": "b02ed63900e3041a0147f0cc3f0d1da96eda541e83b1743fcceb5412d5f19ef5"
+    },
+    {
+      "path": "final-phase1-20261207-v2/digest_mismatch/3/securesphere/record.json",
+      "sha256": "39e7662785f064b3a7631a0f51a09ce85950d6ce95ff11da086f485544d25325"
+    },
+    {
+      "path": "final-phase1-20261207-v2/digest_mismatch/4/securesphere/record.json",
+      "sha256": "f2c6fa381cac8b6d76bb58734e3ad0859aec140fa6232d91f92a6b065aa52696"
+    },
+    {
+      "path": "final-phase1-20261207-v2/digest_mismatch/4/baseline/record.json",
+      "sha256": "f7351792e59ae8e5a87ed22370d3381b7f9de0bccfcb6d85367ee740c7e51d1a"
+    },
+    {
+      "path": "final-phase1-20261207-v2/digest_mismatch/5/baseline/record.json",
+      "sha256": "173baa934ae5e73d03452b127c929d85d04b1fda591464326a49404e0918e8aa"
+    },
+    {
+      "path": "final-phase1-20261207-v2/digest_mismatch/5/securesphere/record.json",
+      "sha256": "e9b6502852b369262e4587d9eff18c5fcf5ccd274ed1691fee4c68f1fa5b4209"
+    },
+    {
+      "path": "final-phase1-20261207-v2/clean/1/baseline/record.json",
+      "sha256": "3e9973ce5341d92ee827d2036071fb7214669673be4fcabd6b6b8ba4f1afcc68"
+    },
+    {
+      "path": "final-phase1-20261207-v2/clean/1/securesphere/record.json",
+      "sha256": "226694bfbcbbd915ea0e5e5a60c0cb5b870a270793d8e30410e24622a9484d47"
+    },
+    {
+      "path": "final-phase1-20261207-v2/clean/2/securesphere/record.json",
+      "sha256": "ec63b5f4d34d245ae00f3b54c45decee72e3451ccfc9de1d49c474943fe4ca48"
+    },
+    {
+      "path": "final-phase1-20261207-v2/clean/2/baseline/record.json",
+      "sha256": "845ac0213390b1e18779fe61a890400afc47b87d3d12e491673f07d5f43d2345"
+    },
+    {
+      "path": "final-phase1-20261207-v2/clean/3/baseline/record.json",
+      "sha256": "042fdbaf4bd0d928175f7d3e15f4af19fd41fda06ab51e690b53d29245a2f0dc"
+    },
+    {
+      "path": "final-phase1-20261207-v2/clean/3/securesphere/record.json",
+      "sha256": "26d5db08cd5a48259d2298ebb9d38c9f260b907e8b9b0d5e159ecf0a483088c1"
+    },
+    {
+      "path": "final-phase1-20261207-v2/clean/4/securesphere/record.json",
+      "sha256": "b6a7ccc708f5672425532dfe31baa34a04e0de35c61a2090d2d22e978ea791cf"
+    },
+    {
+      "path": "final-phase1-20261207-v2/clean/4/baseline/record.json",
+      "sha256": "0dc1ebb9f9968b6651333b908e2c65977b7e3e09801f3cadeb4030918d43987c"
+    },
+    {
+      "path": "final-phase1-20261207-v2/clean/5/baseline/record.json",
+      "sha256": "7011bd639abec29ed378054124f5bbfb355272ac12d0c7d168a1aeef232108c9"
+    },
+    {
+      "path": "final-phase1-20261207-v2/clean/5/securesphere/record.json",
+      "sha256": "d2d1d4320baa5542a10e52535af16659fa3b216ed5db713dd11b9bb31aa557b2"
+    }
+  ],
+  "results_csv_sha256": "2580e8600c77073ebb6753b54d275fcd5622d0786750e0a581d58162ee133627",
+  "stage_timings_csv_sha256": "0c48925cf334b5920623acadb825098c50a628d4a108b3c5ad02ac04d389d2b3",
+  "paired_scenario_elapsed_differences": [
+    {
+      "scenario": "committed_secret",
+      "n": 5,
+      "mean": -3.4431363049992796,
+      "min": -4.828876300998672,
+      "max": -2.5654518859992095,
+      "sample_stddev": 0.8563096950646744,
+      "interpretation": "elapsed difference; early blocking includes avoided later work"
+    },
+    {
+      "scenario": "vulnerable_dependency",
+      "n": 5,
+      "mean": -1.4482026107994899,
+      "min": -5.866789338000672,
+      "max": 1.7891040619997511,
+      "sample_stddev": 2.7784077779064495,
+      "interpretation": "elapsed difference; early blocking includes avoided later work"
+    },
+    {
+      "scenario": "unpinned_requirements",
+      "n": 5,
+      "mean": -7.905025602199748,
+      "min": -8.314061212000524,
+      "max": -7.101532679000229,
+      "sample_stddev": 0.4692565918551765,
+      "interpretation": "elapsed difference; early blocking includes avoided later work"
+    },
+    {
+      "scenario": "tampered_artifact",
+      "n": 5,
+      "mean": 6.587629704400024,
+      "min": 5.633735023999179,
+      "max": 9.079360647001522,
+      "sample_stddev": 1.4073462649457074,
+      "interpretation": "elapsed difference; early blocking includes avoided later work"
+    },
+    {
+      "scenario": "vulnerable_image",
+      "n": 5,
+      "mean": 105.42608925580025,
+      "min": 97.41360493700085,
+      "max": 114.73279492000074,
+      "sample_stddev": 7.4903519139609065,
+      "interpretation": "elapsed difference; early blocking includes avoided later work"
+    },
+    {
+      "scenario": "digest_mismatch",
+      "n": 5,
+      "mean": 94.25182216100002,
+      "min": 83.34849434200078,
+      "max": 122.93623542999921,
+      "sample_stddev": 16.257704532861663,
+      "interpretation": "elapsed difference; early blocking includes avoided later work"
+    },
+    {
+      "scenario": "clean",
+      "n": 5,
+      "mean": 144.6788821742004,
+      "min": 100.06606857899897,
+      "max": 169.93220652200034,
+      "sample_stddev": 26.48108492174678,
+      "interpretation": "elapsed difference; early blocking includes avoided later work"
+    }
+  ],
+  "scenario_stage_statistics": [
+    {
+      "scenario": "clean",
+      "method": "baseline",
+      "stage": "build_profile",
+      "nested": false,
+      "n": 5,
+      "mean": 3.199299305199747,
+      "min": 2.966831863999687,
+      "max": 3.531508896001469,
+      "sample_stddev": 0.20837221958897642
+    },
+    {
+      "scenario": "clean",
+      "method": "baseline",
+      "stage": "checkout",
+      "nested": false,
+      "n": 5,
+      "mean": 5.9489596155995965,
+      "min": 4.786342874000184,
+      "max": 6.762814887999411,
+      "sample_stddev": 0.7837912759895945
+    },
+    {
+      "scenario": "clean",
+      "method": "baseline",
+      "stage": "cleanup",
+      "nested": false,
+      "n": 5,
+      "mean": 0.43977939639953545,
+      "min": 0.4102135630000703,
+      "max": 0.4685265280004387,
+      "sample_stddev": 0.024432838602404285
+    },
+    {
+      "scenario": "clean",
+      "method": "baseline",
+      "stage": "container_build",
+      "nested": false,
+      "n": 5,
+      "mean": 1.7921827211997878,
+      "min": 1.7134983689993533,
+      "max": 1.871173767000073,
+      "sample_stddev": 0.07204964903494449
+    },
+    {
+      "scenario": "clean",
+      "method": "baseline",
+      "stage": "profile_detail:build",
+      "nested": true,
+      "n": 5,
+      "mean": 1.026794165800311,
+      "min": 0.8382851709993702,
+      "max": 1.2421635660011816,
+      "sample_stddev": 0.14881585796741528
+    },
+    {
+      "scenario": "clean",
+      "method": "baseline",
+      "stage": "profile_detail:install",
+      "nested": true,
+      "n": 5,
+      "mean": 1.0512908832002723,
+      "min": 0.9069873730004474,
+      "max": 1.2434038890005468,
+      "sample_stddev": 0.13924756303022523
+    },
+    {
+      "scenario": "clean",
+      "method": "baseline",
+      "stage": "profile_detail:test",
+      "nested": true,
+      "n": 5,
+      "mean": 0.14230060799964123,
+      "min": 0.12196780499834858,
+      "max": 0.16731743600030313,
+      "sample_stddev": 0.02015361682674509
+    },
+    {
+      "scenario": "clean",
+      "method": "securesphere",
+      "stage": "build",
+      "nested": false,
+      "n": 5,
+      "mean": 4.56218357459984,
+      "min": 4.257684899999731,
+      "max": 4.890664100999857,
+      "sample_stddev": 0.25303093182289527
+    },
+    {
+      "scenario": "clean",
+      "method": "securesphere",
+      "stage": "container",
+      "nested": false,
+      "n": 5,
+      "mean": 131.31527146040025,
+      "min": 86.80786817800254,
+      "max": 154.88319398800013,
+      "sample_stddev": 26.10589862506488
+    },
+    {
+      "scenario": "clean",
+      "method": "securesphere",
+      "stage": "dependency",
+      "nested": false,
+      "n": 5,
+      "mean": 1.8584873697996955,
+      "min": 1.5438487419996818,
+      "max": 2.098003974999301,
+      "sample_stddev": 0.2291951520079406
+    },
+    {
+      "scenario": "clean",
+      "method": "securesphere",
+      "stage": "deployment",
+      "nested": false,
+      "n": 5,
+      "mean": 0.4334799149997707,
+      "min": 0.29115639299925533,
+      "max": 0.5710691519998363,
+      "sample_stddev": 0.13104146938386724
+    },
+    {
+      "scenario": "clean",
+      "method": "securesphere",
+      "stage": "input_validation",
+      "nested": false,
+      "n": 5,
+      "mean": 7.506101964000118,
+      "min": 6.833812607001164,
+      "max": 9.507544662001237,
+      "sample_stddev": 1.1296765936134154
+    },
+    {
+      "scenario": "clean",
+      "method": "securesphere",
+      "stage": "policy",
+      "nested": false,
+      "n": 5,
+      "mean": 1.5859872987985,
+      "min": 1.3242344520003826,
+      "max": 2.3646049609978945,
+      "sample_stddev": 0.4454134427381554
+    },
+    {
+      "scenario": "clean",
+      "method": "securesphere",
+      "stage": "sbom",
+      "nested": false,
+      "n": 5,
+      "mean": 2.3168874142000275,
+      "min": 2.1065188690008654,
+      "max": 2.89343589300006,
+      "sample_stddev": 0.3302733203388817
+    },
+    {
+      "scenario": "clean",
+      "method": "securesphere",
+      "stage": "signing",
+      "nested": false,
+      "n": 5,
+      "mean": 1.979951027000061,
+      "min": 1.7185565899999347,
+      "max": 2.208852494000894,
+      "sample_stddev": 0.18335180108737384
+    },
+    {
+      "scenario": "clean",
+      "method": "securesphere",
+      "stage": "source",
+      "nested": false,
+      "n": 5,
+      "mean": 4.809973153399914,
+      "min": 4.404000790000282,
+      "max": 5.102743786999781,
+      "sample_stddev": 0.31041475304612576
+    },
+    {
+      "scenario": "committed_secret",
+      "method": "baseline",
+      "stage": "build_profile",
+      "nested": false,
+      "n": 5,
+      "mean": 2.6863008854001236,
+      "min": 2.3819361030000437,
+      "max": 3.23669870500089,
+      "sample_stddev": 0.3494477172414894
+    },
+    {
+      "scenario": "committed_secret",
+      "method": "baseline",
+      "stage": "checkout",
+      "nested": false,
+      "n": 5,
+      "mean": 3.8955841942002736,
+      "min": 3.8261757279997255,
+      "max": 4.0561408560006385,
+      "sample_stddev": 0.0962039702381953
+    },
+    {
+      "scenario": "committed_secret",
+      "method": "baseline",
+      "stage": "cleanup",
+      "nested": false,
+      "n": 5,
+      "mean": 0.38142510020006737,
+      "min": 0.3471688650006399,
+      "max": 0.40794611500132305,
+      "sample_stddev": 0.02691093612094399
+    },
+    {
+      "scenario": "committed_secret",
+      "method": "baseline",
+      "stage": "container_build",
+      "nested": false,
+      "n": 5,
+      "mean": 1.5494544798006245,
+      "min": 1.3073666760010383,
+      "max": 1.7514434219992836,
+      "sample_stddev": 0.16992534771707432
+    },
+    {
+      "scenario": "committed_secret",
+      "method": "baseline",
+      "stage": "profile_detail:build",
+      "nested": true,
+      "n": 5,
+      "mean": 0.863046932799989,
+      "min": 0.783827145000032,
+      "max": 1.1066925979994267,
+      "sample_stddev": 0.13733679072905552
+    },
+    {
+      "scenario": "committed_secret",
+      "method": "baseline",
+      "stage": "profile_detail:install",
+      "nested": true,
+      "n": 5,
+      "mean": 0.9047501405999355,
+      "min": 0.7106447320002189,
+      "max": 1.1918972980001854,
+      "sample_stddev": 0.2058199487008089
+    },
+    {
+      "scenario": "committed_secret",
+      "method": "baseline",
+      "stage": "profile_detail:test",
+      "nested": true,
+      "n": 5,
+      "mean": 0.14674936540031921,
+      "min": 0.1111186109992559,
+      "max": 0.21671880400026566,
+      "sample_stddev": 0.043676945033300746
+    },
+    {
+      "scenario": "committed_secret",
+      "method": "securesphere",
+      "stage": "input_validation",
+      "nested": false,
+      "n": 5,
+      "mean": 1.8377832453999872,
+      "min": 1.7341706959996372,
+      "max": 1.9057593740017182,
+      "sample_stddev": 0.0629789710572581
+    },
+    {
+      "scenario": "committed_secret",
+      "method": "securesphere",
+      "stage": "policy",
+      "nested": false,
+      "n": 5,
+      "mean": 0.5773904831996333,
+      "min": 0.4946749950013327,
+      "max": 0.6268323839994991,
+      "sample_stddev": 0.052660091007053954
+    },
+    {
+      "scenario": "committed_secret",
+      "method": "securesphere",
+      "stage": "source",
+      "nested": false,
+      "n": 5,
+      "mean": 3.3074963014001697,
+      "min": 2.795813806998922,
+      "max": 3.7682473989989376,
+      "sample_stddev": 0.4069405250031564
+    },
+    {
+      "scenario": "digest_mismatch",
+      "method": "baseline",
+      "stage": "build_profile",
+      "nested": false,
+      "n": 5,
+      "mean": 2.571594712799924,
+      "min": 2.283272261998718,
+      "max": 2.9549367260005965,
+      "sample_stddev": 0.30002014918132236
+    },
+    {
+      "scenario": "digest_mismatch",
+      "method": "baseline",
+      "stage": "checkout",
+      "nested": false,
+      "n": 5,
+      "mean": 3.6186925183999845,
+      "min": 3.4273433630005457,
+      "max": 4.009307276999607,
+      "sample_stddev": 0.22839569030996146
+    },
+    {
+      "scenario": "digest_mismatch",
+      "method": "baseline",
+      "stage": "cleanup",
+      "nested": false,
+      "n": 5,
+      "mean": 0.42020541740021145,
+      "min": 0.35486249499990663,
+      "max": 0.6285088539989374,
+      "sample_stddev": 0.11712783130534124
+    },
+    {
+      "scenario": "digest_mismatch",
+      "method": "baseline",
+      "stage": "container_build",
+      "nested": false,
+      "n": 5,
+      "mean": 1.5306426857998303,
+      "min": 1.3326628200011328,
+      "max": 2.017412619999959,
+      "sample_stddev": 0.2792473733285313
+    },
+    {
+      "scenario": "digest_mismatch",
+      "method": "baseline",
+      "stage": "profile_detail:build",
+      "nested": true,
+      "n": 5,
+      "mean": 0.7989191192002181,
+      "min": 0.7456549880007515,
+      "max": 0.8222076390011352,
+      "sample_stddev": 0.031963567617808115
+    },
+    {
+      "scenario": "digest_mismatch",
+      "method": "baseline",
+      "stage": "profile_detail:install",
+      "nested": true,
+      "n": 5,
+      "mean": 0.8138190153997129,
+      "min": 0.7461240650009131,
+      "max": 0.9789059859995177,
+      "sample_stddev": 0.0955260389165347
+    },
+    {
+      "scenario": "digest_mismatch",
+      "method": "baseline",
+      "stage": "profile_detail:test",
+      "nested": true,
+      "n": 5,
+      "mean": 0.12326550820071133,
+      "min": 0.10529341400069825,
+      "max": 0.17861370100035856,
+      "sample_stddev": 0.03119488746127464
+    },
+    {
+      "scenario": "digest_mismatch",
+      "method": "securesphere",
+      "stage": "build",
+      "nested": false,
+      "n": 5,
+      "mean": 3.249706376199538,
+      "min": 3.1039245249994565,
+      "max": 3.4119342279991542,
+      "sample_stddev": 0.1249907061921095
+    },
+    {
+      "scenario": "digest_mismatch",
+      "method": "securesphere",
+      "stage": "container",
+      "nested": false,
+      "n": 5,
+      "mean": 86.26321642500007,
+      "min": 76.0717401919992,
+      "max": 114.32894972599934,
+      "sample_stddev": 15.857102286475259
+    },
+    {
+      "scenario": "digest_mismatch",
+      "method": "securesphere",
+      "stage": "dependency",
+      "nested": false,
+      "n": 5,
+      "mean": 1.35958507739997,
+      "min": 1.2742176880001352,
+      "max": 1.4741482610006642,
+      "sample_stddev": 0.07796377376848596
+    },
+    {
+      "scenario": "digest_mismatch",
+      "method": "securesphere",
+      "stage": "deployment",
+      "nested": false,
+      "n": 5,
+      "mean": 0.35153392319953125,
+      "min": 0.2743985489996703,
+      "max": 0.45849725599873636,
+      "sample_stddev": 0.07203579418622721
+    },
+    {
+      "scenario": "digest_mismatch",
+      "method": "securesphere",
+      "stage": "input_validation",
+      "nested": false,
+      "n": 5,
+      "mean": 4.5489831131988465,
+      "min": 4.11907131100088,
+      "max": 5.163152276996698,
+      "sample_stddev": 0.38784195000505295
+    },
+    {
+      "scenario": "digest_mismatch",
+      "method": "securesphere",
+      "stage": "policy",
+      "nested": false,
+      "n": 5,
+      "mean": 0.8444188870009384,
+      "min": 0.7805159990020911,
+      "max": 0.9629783230011526,
+      "sample_stddev": 0.07140791232590714
+    },
+    {
+      "scenario": "digest_mismatch",
+      "method": "securesphere",
+      "stage": "sbom",
+      "nested": false,
+      "n": 5,
+      "mean": 1.6873562794000463,
+      "min": 1.6027806750007585,
+      "max": 1.874383532000138,
+      "sample_stddev": 0.11521149457198497
+    },
+    {
+      "scenario": "digest_mismatch",
+      "method": "securesphere",
+      "stage": "signing",
+      "nested": false,
+      "n": 5,
+      "mean": 1.3420836463999877,
+      "min": 1.2793858479999471,
+      "max": 1.4454570119996788,
+      "sample_stddev": 0.06695031092295901
+    },
+    {
+      "scenario": "digest_mismatch",
+      "method": "securesphere",
+      "stage": "source",
+      "nested": false,
+      "n": 5,
+      "mean": 3.1183624742003304,
+      "min": 2.7812828499991156,
+      "max": 3.4809727470001235,
+      "sample_stddev": 0.31537707188987246
+    },
+    {
+      "scenario": "tampered_artifact",
+      "method": "baseline",
+      "stage": "build_profile",
+      "nested": false,
+      "n": 5,
+      "mean": 2.469676844800051,
+      "min": 2.295136303999243,
+      "max": 2.7989794530003564,
+      "sample_stddev": 0.19459974505728506
+    },
+    {
+      "scenario": "tampered_artifact",
+      "method": "baseline",
+      "stage": "checkout",
+      "nested": false,
+      "n": 5,
+      "mean": 3.6484221020000405,
+      "min": 2.978178609000679,
+      "max": 4.123343573999591,
+      "sample_stddev": 0.4388331414058482
+    },
+    {
+      "scenario": "tampered_artifact",
+      "method": "baseline",
+      "stage": "cleanup",
+      "nested": false,
+      "n": 5,
+      "mean": 0.44155713299987837,
+      "min": 0.35280848599904857,
+      "max": 0.7471941299991158,
+      "sample_stddev": 0.1711469395790743
+    },
+    {
+      "scenario": "tampered_artifact",
+      "method": "baseline",
+      "stage": "container_build",
+      "nested": false,
+      "n": 5,
+      "mean": 1.4413531934002095,
+      "min": 1.240863693999927,
+      "max": 1.9979652149995673,
+      "sample_stddev": 0.3133295607696155
+    },
+    {
+      "scenario": "tampered_artifact",
+      "method": "baseline",
+      "stage": "profile_detail:build",
+      "nested": true,
+      "n": 5,
+      "mean": 0.8393792687995301,
+      "min": 0.7486921109994,
+      "max": 1.0790662489998795,
+      "sample_stddev": 0.13553082245122272
+    },
+    {
+      "scenario": "tampered_artifact",
+      "method": "baseline",
+      "stage": "profile_detail:install",
+      "nested": true,
+      "n": 5,
+      "mean": 0.7532505769999261,
+      "min": 0.6921801309999864,
+      "max": 0.8050769019992003,
+      "sample_stddev": 0.05182321883903653
+    },
+    {
+      "scenario": "tampered_artifact",
+      "method": "baseline",
+      "stage": "profile_detail:test",
+      "nested": true,
+      "n": 5,
+      "mean": 0.12529861299990444,
+      "min": 0.10268037599962554,
+      "max": 0.19303509000019403,
+      "sample_stddev": 0.038258106621487986
+    },
+    {
+      "scenario": "tampered_artifact",
+      "method": "securesphere",
+      "stage": "build",
+      "nested": false,
+      "n": 5,
+      "mean": 3.2051020787996096,
+      "min": 2.884271278000597,
+      "max": 3.5973896979994606,
+      "sample_stddev": 0.3353025607201698
+    },
+    {
+      "scenario": "tampered_artifact",
+      "method": "securesphere",
+      "stage": "dependency",
+      "nested": false,
+      "n": 5,
+      "mean": 1.5089825533999828,
+      "min": 1.1211688929997763,
+      "max": 2.0290331249998417,
+      "sample_stddev": 0.3460607978841157
+    },
+    {
+      "scenario": "tampered_artifact",
+      "method": "securesphere",
+      "stage": "input_validation",
+      "nested": false,
+      "n": 5,
+      "mean": 3.2771971852002024,
+      "min": 2.955615010998372,
+      "max": 3.7665702239992243,
+      "sample_stddev": 0.3770029647667381
+    },
+    {
+      "scenario": "tampered_artifact",
+      "method": "securesphere",
+      "stage": "policy",
+      "nested": false,
+      "n": 5,
+      "mean": 0.8198215346001234,
+      "min": 0.75504788300168,
+      "max": 0.9032518069998332,
+      "sample_stddev": 0.05396691933715426
+    },
+    {
+      "scenario": "tampered_artifact",
+      "method": "securesphere",
+      "stage": "sbom",
+      "nested": false,
+      "n": 5,
+      "mean": 1.8095538547993784,
+      "min": 1.5612438259995542,
+      "max": 2.2104914920000738,
+      "sample_stddev": 0.2815517501216097
+    },
+    {
+      "scenario": "tampered_artifact",
+      "method": "securesphere",
+      "stage": "signing",
+      "nested": false,
+      "n": 5,
+      "mean": 1.5150943956003176,
+      "min": 1.3468818090004788,
+      "max": 1.6934956860004604,
+      "sample_stddev": 0.1444850610138136
+    },
+    {
+      "scenario": "tampered_artifact",
+      "method": "securesphere",
+      "stage": "source",
+      "nested": false,
+      "n": 5,
+      "mean": 2.9369052784000815,
+      "min": 2.493658965000577,
+      "max": 3.3664671700007602,
+      "sample_stddev": 0.3346265965006604
+    },
+    {
+      "scenario": "unpinned_requirements",
+      "method": "baseline",
+      "stage": "build_profile",
+      "nested": false,
+      "n": 5,
+      "mean": 2.2945549689997278,
+      "min": 2.1643417559989757,
+      "max": 2.5506793149997975,
+      "sample_stddev": 0.1520722965604217
+    },
+    {
+      "scenario": "unpinned_requirements",
+      "method": "baseline",
+      "stage": "checkout",
+      "nested": false,
+      "n": 5,
+      "mean": 3.7006223190001037,
+      "min": 2.698509116000423,
+      "max": 4.28258461599944,
+      "sample_stddev": 0.5953993151741315
+    },
+    {
+      "scenario": "unpinned_requirements",
+      "method": "baseline",
+      "stage": "cleanup",
+      "nested": false,
+      "n": 5,
+      "mean": 0.3599948918003065,
+      "min": 0.34816836699974374,
+      "max": 0.38096472400138737,
+      "sample_stddev": 0.012919057166543726
+    },
+    {
+      "scenario": "unpinned_requirements",
+      "method": "baseline",
+      "stage": "container_build",
+      "nested": false,
+      "n": 5,
+      "mean": 1.337364828200225,
+      "min": 1.286608927000998,
+      "max": 1.4271279250006046,
+      "sample_stddev": 0.055966643087548014
+    },
+    {
+      "scenario": "unpinned_requirements",
+      "method": "baseline",
+      "stage": "profile_detail:build",
+      "nested": true,
+      "n": 5,
+      "mean": 0.7647716513994964,
+      "min": 0.7230186839988164,
+      "max": 0.8332929819989658,
+      "sample_stddev": 0.04469324245847447
+    },
+    {
+      "scenario": "unpinned_requirements",
+      "method": "baseline",
+      "stage": "profile_detail:install",
+      "nested": true,
+      "n": 5,
+      "mean": 0.724350405399673,
+      "min": 0.6571946869989915,
+      "max": 0.8353904499999771,
+      "sample_stddev": 0.0675240807279641
+    },
+    {
+      "scenario": "unpinned_requirements",
+      "method": "baseline",
+      "stage": "profile_detail:test",
+      "nested": true,
+      "n": 5,
+      "mean": 0.1109178338003403,
+      "min": 0.10233372699985921,
+      "max": 0.13073375600106374,
+      "sample_stddev": 0.011542458772846471
+    },
+    {
+      "scenario": "unpinned_requirements",
+      "method": "securesphere",
+      "stage": "input_validation",
+      "nested": false,
+      "n": 5,
+      "mean": 0.6541936131998227,
+      "min": 0.6241558250003436,
+      "max": 0.700840066998353,
+      "sample_stddev": 0.028829851277787647
+    },
+    {
+      "scenario": "vulnerable_dependency",
+      "method": "baseline",
+      "stage": "build_profile",
+      "nested": false,
+      "n": 5,
+      "mean": 2.5508160022000084,
+      "min": 2.3232532210004138,
+      "max": 2.8328458800006047,
+      "sample_stddev": 0.23406580817392686
+    },
+    {
+      "scenario": "vulnerable_dependency",
+      "method": "baseline",
+      "stage": "checkout",
+      "nested": false,
+      "n": 5,
+      "mean": 4.257044761400539,
+      "min": 2.5492514630004734,
+      "max": 8.072925992000819,
+      "sample_stddev": 2.1974473977224807
+    },
+    {
+      "scenario": "vulnerable_dependency",
+      "method": "baseline",
+      "stage": "cleanup",
+      "nested": false,
+      "n": 5,
+      "mean": 0.4235116187999665,
+      "min": 0.34067195699935837,
+      "max": 0.5863398390010843,
+      "sample_stddev": 0.10279153853425078
+    },
+    {
+      "scenario": "vulnerable_dependency",
+      "method": "baseline",
+      "stage": "container_build",
+      "nested": false,
+      "n": 5,
+      "mean": 1.4051958251995529,
+      "min": 1.3269856090009853,
+      "max": 1.5733781129983981,
+      "sample_stddev": 0.10147698231636652
+    },
+    {
+      "scenario": "vulnerable_dependency",
+      "method": "baseline",
+      "stage": "profile_detail:build",
+      "nested": true,
+      "n": 5,
+      "mean": 0.8453144338000129,
+      "min": 0.7702965709995624,
+      "max": 1.0011109759998362,
+      "sample_stddev": 0.10067263667207263
+    },
+    {
+      "scenario": "vulnerable_dependency",
+      "method": "baseline",
+      "stage": "profile_detail:install",
+      "nested": true,
+      "n": 5,
+      "mean": 0.8050215491999552,
+      "min": 0.7414511499991931,
+      "max": 0.9488930949992209,
+      "sample_stddev": 0.08370486154522436
+    },
+    {
+      "scenario": "vulnerable_dependency",
+      "method": "baseline",
+      "stage": "profile_detail:test",
+      "nested": true,
+      "n": 5,
+      "mean": 0.12147254639930907,
+      "min": 0.1127989799988427,
+      "max": 0.134652382999775,
+      "sample_stddev": 0.008329957624809148
+    },
+    {
+      "scenario": "vulnerable_dependency",
+      "method": "securesphere",
+      "stage": "dependency",
+      "nested": false,
+      "n": 5,
+      "mean": 2.8466032639997136,
+      "min": 2.0959765989991865,
+      "max": 5.087027273999411,
+      "sample_stddev": 1.2666805115783324
+    },
+    {
+      "scenario": "vulnerable_dependency",
+      "method": "securesphere",
+      "stage": "input_validation",
+      "nested": false,
+      "n": 5,
+      "mean": 1.3912001778000558,
+      "min": 1.1427420190011617,
+      "max": 1.6723173420014064,
+      "sample_stddev": 0.21002561973996728
+    },
+    {
+      "scenario": "vulnerable_dependency",
+      "method": "securesphere",
+      "stage": "policy",
+      "nested": false,
+      "n": 5,
+      "mean": 0.5521974267994665,
+      "min": 0.49632575899886433,
+      "max": 0.6055492809991847,
+      "sample_stddev": 0.04363149850469568
+    },
+    {
+      "scenario": "vulnerable_dependency",
+      "method": "securesphere",
+      "stage": "source",
+      "nested": false,
+      "n": 5,
+      "mean": 3.0250655825999275,
+      "min": 2.441734271998939,
+      "max": 3.233594979001282,
+      "sample_stddev": 0.33212860258531174
+    },
+    {
+      "scenario": "vulnerable_image",
+      "method": "baseline",
+      "stage": "build_profile",
+      "nested": false,
+      "n": 5,
+      "mean": 2.410002044799694,
+      "min": 2.2516412810000475,
+      "max": 2.6827114909992815,
+      "sample_stddev": 0.16813477841263785
+    },
+    {
+      "scenario": "vulnerable_image",
+      "method": "baseline",
+      "stage": "checkout",
+      "nested": false,
+      "n": 5,
+      "mean": 3.307449610600088,
+      "min": 2.6909046259988827,
+      "max": 3.7531806290007808,
+      "sample_stddev": 0.40849355698305717
+    },
+    {
+      "scenario": "vulnerable_image",
+      "method": "baseline",
+      "stage": "cleanup",
+      "nested": false,
+      "n": 5,
+      "mean": 0.39536359640005686,
+      "min": 0.33702068400089047,
+      "max": 0.4691500419994554,
+      "sample_stddev": 0.04835435539807984
+    },
+    {
+      "scenario": "vulnerable_image",
+      "method": "baseline",
+      "stage": "container_build",
+      "nested": false,
+      "n": 5,
+      "mean": 1.507196438200117,
+      "min": 1.3266887930003577,
+      "max": 1.9119231929998932,
+      "sample_stddev": 0.24615754902863105
+    },
+    {
+      "scenario": "vulnerable_image",
+      "method": "baseline",
+      "stage": "profile_detail:build",
+      "nested": true,
+      "n": 5,
+      "mean": 0.8142963106001844,
+      "min": 0.7708287770001334,
+      "max": 0.9264094969985308,
+      "sample_stddev": 0.06555888063632355
+    },
+    {
+      "scenario": "vulnerable_image",
+      "method": "baseline",
+      "stage": "profile_detail:install",
+      "nested": true,
+      "n": 5,
+      "mean": 0.7695002119999117,
+      "min": 0.6987097439996433,
+      "max": 0.879807436000192,
+      "sample_stddev": 0.08277428055158337
+    },
+    {
+      "scenario": "vulnerable_image",
+      "method": "baseline",
+      "stage": "profile_detail:test",
+      "nested": true,
+      "n": 5,
+      "mean": 0.11743884520001302,
+      "min": 0.10528654799963988,
+      "max": 0.13268368900025962,
+      "sample_stddev": 0.010877511059960633
+    },
+    {
+      "scenario": "vulnerable_image",
+      "method": "securesphere",
+      "stage": "build",
+      "nested": false,
+      "n": 5,
+      "mean": 3.5475295503998496,
+      "min": 3.3176491649992386,
+      "max": 3.7256162369994854,
+      "sample_stddev": 0.16805787267235894
+    },
+    {
+      "scenario": "vulnerable_image",
+      "method": "securesphere",
+      "stage": "container",
+      "nested": false,
+      "n": 5,
+      "mean": 96.13757771140008,
+      "min": 89.29790926100031,
+      "max": 104.82796316999884,
+      "sample_stddev": 6.829497765904203
+    },
+    {
+      "scenario": "vulnerable_image",
+      "method": "securesphere",
+      "stage": "dependency",
+      "nested": false,
+      "n": 5,
+      "mean": 1.5228133793996677,
+      "min": 1.3001879789990198,
+      "max": 1.7197289940013434,
+      "sample_stddev": 0.15893166523194624
+    },
+    {
+      "scenario": "vulnerable_image",
+      "method": "securesphere",
+      "stage": "input_validation",
+      "nested": false,
+      "n": 5,
+      "mean": 4.542675967200194,
+      "min": 4.3600172080004995,
+      "max": 4.767020497001795,
+      "sample_stddev": 0.15605114866634434
+    },
+    {
+      "scenario": "vulnerable_image",
+      "method": "securesphere",
+      "stage": "policy",
+      "nested": false,
+      "n": 5,
+      "mean": 0.9203327311992325,
+      "min": 0.8782771849964774,
+      "max": 0.952573267999469,
+      "sample_stddev": 0.03448852690144571
+    },
+    {
+      "scenario": "vulnerable_image",
+      "method": "securesphere",
+      "stage": "sbom",
+      "nested": false,
+      "n": 5,
+      "mean": 1.8573373102000914,
+      "min": 1.630148387999725,
+      "max": 2.1985142570010794,
+      "sample_stddev": 0.23749766691432508
+    },
+    {
+      "scenario": "vulnerable_image",
+      "method": "securesphere",
+      "stage": "signing",
+      "nested": false,
+      "n": 5,
+      "mean": 1.40629962279927,
+      "min": 1.2819794509996427,
+      "max": 1.5051683539986698,
+      "sample_stddev": 0.08844921569671595
+    },
+    {
+      "scenario": "vulnerable_image",
+      "method": "securesphere",
+      "stage": "source",
+      "nested": false,
+      "n": 5,
+      "mean": 3.392784395200215,
+      "min": 2.829414468000323,
+      "max": 3.6497497170003044,
+      "sample_stddev": 0.3370443325107116
+    }
+  ],
+  "unavailable_records": 0,
+  "unexpected_control_signals": 0
+}

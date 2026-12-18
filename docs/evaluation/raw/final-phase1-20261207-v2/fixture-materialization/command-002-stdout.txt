@@ -1,0 +1,9 @@
+[main (root-commit) 1ab1c63] Synthetic evaluation fixture: committed_secret
+ 7 files changed, 77 insertions(+)
+ create mode 100644 .gitignore
+ create mode 100644 evaluation_fixture/__init__.py
+ create mode 100644 evaluation_fixture/__main__.py
+ create mode 100644 pyproject.toml
+ create mode 100644 requirements.txt
+ create mode 100644 seeded-secret.env
+ create mode 100644 tests/test_fixture.py

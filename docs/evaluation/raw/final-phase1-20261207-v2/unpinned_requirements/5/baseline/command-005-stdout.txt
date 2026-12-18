@@ -1,0 +1,2 @@
+Untagged: securesphere-evaluation-baseline-aaab75a2a2ed42769bdcd500b13c53b6:image
+Deleted: sha256:8558aa2a559a493108f807c086bb6b25263e24a9eda44918d10a152cdbd0450b

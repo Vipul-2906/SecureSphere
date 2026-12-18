@@ -1,0 +1,5 @@
+$ docker rm --force cb6ab88b96ac40bbab51155039af8bbf948ce815107d92fc158c1e99a11a7ca3
+cb6ab88b96ac40bbab51155039af8bbf948ce815107d92fc158c1e99a11a7ca3
+
+
+exit_code=0

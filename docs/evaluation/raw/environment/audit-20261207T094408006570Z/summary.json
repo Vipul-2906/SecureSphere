@@ -1,0 +1,397 @@
+{
+  "observed_at_utc": "2026-12-07T09:44:08.006570+00:00",
+  "read_only": true,
+  "raw_directory": "docs\\evaluation\\raw\\environment\\audit-20261207T094408006570Z",
+  "commands": {
+    "python": {
+      "returncode": 0,
+      "raw_file": "docs\\evaluation\\raw\\environment\\audit-20261207T094408006570Z\\python.json"
+    },
+    "host_opa": {
+      "returncode": 0,
+      "raw_file": "docs\\evaluation\\raw\\environment\\audit-20261207T094408006570Z\\host_opa.json"
+    },
+    "host_cosign": {
+      "returncode": 0,
+      "raw_file": "docs\\evaluation\\raw\\environment\\audit-20261207T094408006570Z\\host_cosign.json"
+    },
+    "host_kind": {
+      "returncode": 0,
+      "raw_file": "docs\\evaluation\\raw\\environment\\audit-20261207T094408006570Z\\host_kind.json"
+    },
+    "git": {
+      "returncode": 0,
+      "raw_file": "docs\\evaluation\\raw\\environment\\audit-20261207T094408006570Z\\git.json"
+    },
+    "docker_version": {
+      "returncode": 0,
+      "raw_file": "docs\\evaluation\\raw\\environment\\audit-20261207T094408006570Z\\docker_version.json"
+    },
+    "docker_daemon": {
+      "returncode": 0,
+      "raw_file": "docs\\evaluation\\raw\\environment\\audit-20261207T094408006570Z\\docker_daemon.json"
+    },
+    "docker_compose": {
+      "returncode": 0,
+      "raw_file": "docs\\evaluation\\raw\\environment\\audit-20261207T094408006570Z\\docker_compose.json"
+    },
+    "docker_containers": {
+      "returncode": 0,
+      "raw_file": "docs\\evaluation\\raw\\environment\\audit-20261207T094408006570Z\\docker_containers.json"
+    },
+    "docker_images": {
+      "returncode": 0,
+      "raw_file": "docs\\evaluation\\raw\\environment\\audit-20261207T094408006570Z\\docker_images.json"
+    },
+    "cached_image_platforms": {
+      "returncode": 0,
+      "raw_file": "docs\\evaluation\\raw\\environment\\audit-20261207T094408006570Z\\cached_image_platforms.json"
+    }
+  },
+  "network": {
+    "github": {
+      "url": "https://api.github.com/repos/OWASP/NodeGoat",
+      "status": 200,
+      "elapsed_seconds": 0.712438900000052,
+      "bytes": 6301,
+      "body_sha256": "504bdad410da9c67c860aea575f96090dd693982ff9d8d0a4845985fcae07ef8",
+      "content_type": "application/json; charset=utf-8"
+    },
+    "osv": {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-23hp-3jrh-7fpw",
+      "status": 200,
+      "elapsed_seconds": 0.4831881999998586,
+      "bytes": 4670,
+      "body_sha256": "1ea803b1f4e4abaf3aec0112218429ee71ea01b391f9e1e2276b9a74c1f9a53e",
+      "content_type": "application/json"
+    }
+  },
+  "cached_relevant_images": [
+    {
+      "Containers": "1",
+      "CreatedAt": "2026-12-06 15:19:24 +0530 IST",
+      "CreatedSince": "24 hours ago",
+      "Digest": "<none>",
+      "ID": "sha256:ee5ce9e82af8744b82f394c2dd77c4e0caa329a7dedfa511cb1378a938866f11",
+      "Repository": "securesphere-controller",
+      "SharedSize": "N/A",
+      "Size": "1.38GB",
+      "Tag": "1.0.0",
+      "UniqueSize": "N/A"
+    },
+    {
+      "Containers": "2",
+      "CreatedAt": "2026-12-06 15:19:18 +0530 IST",
+      "CreatedSince": "24 hours ago",
+      "Digest": "<none>",
+      "ID": "sha256:4c977ee1f200faae5c32fe81eeea5cf8ff1fb0158ad985031a720a876e1aa181",
+      "Repository": "securesphere-api",
+      "SharedSize": "N/A",
+      "Size": "1.24GB",
+      "Tag": "1.0.0",
+      "UniqueSize": "N/A"
+    },
+    {
+      "Containers": "0",
+      "CreatedAt": "2026-12-06 15:05:56 +0530 IST",
+      "CreatedSince": "24 hours ago",
+      "Digest": "<none>",
+      "ID": "sha256:3b4730af8c43cb26b7c6d7c5c00e33d61c42e3637f317eddee88a3a405a2f672",
+      "Repository": "securesphere-assessment-smoke",
+      "SharedSize": "N/A",
+      "Size": "1.24GB",
+      "Tag": "1.0.0",
+      "UniqueSize": "N/A"
+    },
+    {
+      "Containers": "0",
+      "CreatedAt": "2026-12-06 09:34:40 +0530 IST",
+      "CreatedSince": "30 hours ago",
+      "Digest": "<none>",
+      "ID": "sha256:0e3fa1d5a0c055d9942c614e57deaf5d2dfcbac542588b7a31ef3885b617ce8b",
+      "Repository": "securesphere-controller",
+      "SharedSize": "N/A",
+      "Size": "1.38GB",
+      "Tag": "0.8.0",
+      "UniqueSize": "N/A"
+    },
+    {
+      "Containers": "0",
+      "CreatedAt": "2026-12-06 07:24:17 +0530 IST",
+      "CreatedSince": "32 hours ago",
+      "Digest": "<none>",
+      "ID": "sha256:5bd0fc18412a4428a4c93c288368024fc08e7d58cca1ba30e4fe72c8c9cbb45f",
+      "Repository": "securesphere-runtime",
+      "SharedSize": "N/A",
+      "Size": "205MB",
+      "Tag": "1.0.0",
+      "UniqueSize": "N/A"
+    },
+    {
+      "Containers": "0",
+      "CreatedAt": "2026-12-06 07:24:17 +0530 IST",
+      "CreatedSince": "32 hours ago",
+      "Digest": "<none>",
+      "ID": "sha256:bf16a2d29ff4d8d026649194a0c1c067abad3ec39f5c8a0f27c60adec834a516",
+      "Repository": "securesphere-runtime",
+      "SharedSize": "N/A",
+      "Size": "205MB",
+      "Tag": "0.8.0",
+      "UniqueSize": "N/A"
+    },
+    {
+      "Containers": "0",
+      "CreatedAt": "2026-12-06 07:23:34 +0530 IST",
+      "CreatedSince": "32 hours ago",
+      "Digest": "<none>",
+      "ID": "sha256:cb7498dd5db6914640c5e6d36b8d9ad951fb123e2c5f0e45c618ffae0d4a9e06",
+      "Repository": "securesphere-api",
+      "SharedSize": "N/A",
+      "Size": "1.24GB",
+      "Tag": "0.8.0",
+      "UniqueSize": "N/A"
+    },
+    {
+      "Containers": "0",
+      "CreatedAt": "2026-12-06 06:59:02 +0530 IST",
+      "CreatedSince": "32 hours ago",
+      "Digest": "<none>",
+      "ID": "sha256:19f277aef1b00291e4100b8709710e0e3e33b51ee2f9961e59e055ea4a34cf69",
+      "Repository": "securesphere-base-0cb05008f9814eaf9726202e812beafc",
+      "SharedSize": "N/A",
+      "Size": "223MB",
+      "Tag": "trusted",
+      "UniqueSize": "N/A"
+    },
+    {
+      "Containers": "0",
+      "CreatedAt": "2026-12-06 06:59:02 +0530 IST",
+      "CreatedSince": "32 hours ago",
+      "Digest": "<none>",
+      "ID": "sha256:19f277aef1b00291e4100b8709710e0e3e33b51ee2f9961e59e055ea4a34cf69",
+      "Repository": "securesphere-base-29b80f118e8d419bb8f0d52ded757cb3",
+      "SharedSize": "N/A",
+      "Size": "223MB",
+      "Tag": "trusted",
+      "UniqueSize": "N/A"
+    },
+    {
+      "Containers": "0",
+      "CreatedAt": "2026-12-06 06:59:02 +0530 IST",
+      "CreatedSince": "32 hours ago",
+      "Digest": "<none>",
+      "ID": "sha256:19f277aef1b00291e4100b8709710e0e3e33b51ee2f9961e59e055ea4a34cf69",
+      "Repository": "securesphere-base-fea16fd3569d447d930b99ce1a23203f",
+      "SharedSize": "N/A",
+      "Size": "223MB",
+      "Tag": "trusted",
+      "UniqueSize": "N/A"
+    },
+    {
+      "Containers": "0",
+      "CreatedAt": "2026-12-06 05:53:34 +0530 IST",
+      "CreatedSince": "33 hours ago",
+      "Digest": "<none>",
+      "ID": "sha256:4e258c343bd8931be5b59b0d0c891445e684b49d3139ee9e02d924f97b3312f3",
+      "Repository": "securesphere-api",
+      "SharedSize": "N/A",
+      "Size": "1.24GB",
+      "Tag": "0.7.0",
+      "UniqueSize": "N/A"
+    },
+    {
+      "Containers": "0",
+      "CreatedAt": "2026-12-06 05:03:55 +0530 IST",
+      "CreatedSince": "34 hours ago",
+      "Digest": "<none>",
+      "ID": "sha256:2916ca118aa78830d55c2512efed4d3b91aa00d69fcdd186baf7ed1ac8457c4c",
+      "Repository": "securesphere-stage8-api",
+      "SharedSize": "N/A",
+      "Size": "1.24GB",
+      "Tag": "0.6.0",
+      "UniqueSize": "N/A"
+    },
+    {
+      "Containers": "0",
+      "CreatedAt": "2026-12-06 04:29:39 +0530 IST",
+      "CreatedSince": "35 hours ago",
+      "Digest": "<none>",
+      "ID": "sha256:44b43ce144f4cac0b2af1cdb73fc048190cb3cc5cf3791ba93f76512445a45fe",
+      "Repository": "securesphere-stage7-api",
+      "SharedSize": "N/A",
+      "Size": "1.24GB",
+      "Tag": "0.5.0",
+      "UniqueSize": "N/A"
+    },
+    {
+      "Containers": "0",
+      "CreatedAt": "2026-12-06 03:30:56 +0530 IST",
+      "CreatedSince": "36 hours ago",
+      "Digest": "<none>",
+      "ID": "sha256:4f6782a6fb70693e09180c4a6e4892ce62fd34afb5fcb48ad1634bc2a9213a29",
+      "Repository": "securesphere-stage6-api",
+      "SharedSize": "N/A",
+      "Size": "1.24GB",
+      "Tag": "0.4.0",
+      "UniqueSize": "N/A"
+    },
+    {
+      "Containers": "0",
+      "CreatedAt": "2026-12-06 03:18:59 +0530 IST",
+      "CreatedSince": "36 hours ago",
+      "Digest": "<none>",
+      "ID": "sha256:6be8d8aa051bf219251726a1a276a88d96abbbe0fa6639b2fec8d96b64bb7c7e",
+      "Repository": "securesphere-stage6-runtime",
+      "SharedSize": "N/A",
+      "Size": "320MB",
+      "Tag": "0.4.0",
+      "UniqueSize": "N/A"
+    },
+    {
+      "Containers": "0",
+      "CreatedAt": "2026-12-06 03:06:31 +0530 IST",
+      "CreatedSince": "36 hours ago",
+      "Digest": "<none>",
+      "ID": "sha256:eb067332aabfe1a9a2381bc906c9da3670a631e5d8dda9a6a08382bf8a001bfe",
+      "Repository": "securesphere-stage6-tools",
+      "SharedSize": "N/A",
+      "Size": "1.24GB",
+      "Tag": "0.4.0",
+      "UniqueSize": "N/A"
+    },
+    {
+      "Containers": "0",
+      "CreatedAt": "2026-12-05 23:31:28 +0530 IST",
+      "CreatedSince": "40 hours ago",
+      "Digest": "<none>",
+      "ID": "sha256:7cb7cf428074ad348f2015bbe238452e969250db7f8e4fcd00211f0b73557ff4",
+      "Repository": "securesphere-stage5-api",
+      "SharedSize": "N/A",
+      "Size": "915MB",
+      "Tag": "0.3.0",
+      "UniqueSize": "N/A"
+    },
+    {
+      "Containers": "0",
+      "CreatedAt": "2026-12-05 11:11:04 +0530 IST",
+      "CreatedSince": "2 days ago",
+      "Digest": "<none>",
+      "ID": "sha256:01e481028b5b129126c4ce0abb5f1349e6b60597f5ba350a95c05982041bbe93",
+      "Repository": "securesphere-stage4-api",
+      "SharedSize": "N/A",
+      "Size": "706MB",
+      "Tag": "0.2.0",
+      "UniqueSize": "N/A"
+    },
+    {
+      "Containers": "0",
+      "CreatedAt": "2026-12-04 22:44:01 +0530 IST",
+      "CreatedSince": "2 days ago",
+      "Digest": "<none>",
+      "ID": "sha256:7aa0c10b8f44fe3b6da18d229a7f895c3515602211c05caf55a3d898402ebdee",
+      "Repository": "securesphere-builder",
+      "SharedSize": "N/A",
+      "Size": "207MB",
+      "Tag": "0.8.0",
+      "UniqueSize": "N/A"
+    },
+    {
+      "Containers": "0",
+      "CreatedAt": "2026-12-04 22:44:01 +0530 IST",
+      "CreatedSince": "2 days ago",
+      "Digest": "<none>",
+      "ID": "sha256:62bf27670d88391d87a80ae8c33877b0368cd0c61199455be33fb2d21674baab",
+      "Repository": "securesphere-builder",
+      "SharedSize": "N/A",
+      "Size": "207MB",
+      "Tag": "0.2.0",
+      "UniqueSize": "N/A"
+    },
+    {
+      "Containers": "0",
+      "CreatedAt": "2026-12-04 22:44:01 +0530 IST",
+      "CreatedSince": "2 days ago",
+      "Digest": "<none>",
+      "ID": "sha256:a9a6cac5eb7c40704419bc17db9076bbf99ac7efd2a2cf52a71de9cec05e24a8",
+      "Repository": "securesphere-builder",
+      "SharedSize": "N/A",
+      "Size": "207MB",
+      "Tag": "1.0.0",
+      "UniqueSize": "N/A"
+    },
+    {
+      "Containers": "0",
+      "CreatedAt": "2026-12-04 19:39:35 +0530 IST",
+      "CreatedSince": "2 days ago",
+      "Digest": "<none>",
+      "ID": "sha256:7de0225cfdee0a0232b2c675323667e9fd948b55230a839fee16729565d34a14",
+      "Repository": "securesphere-review",
+      "SharedSize": "N/A",
+      "Size": "706MB",
+      "Tag": "20261204",
+      "UniqueSize": "N/A"
+    },
+    {
+      "Containers": "0",
+      "CreatedAt": "2026-10-29 22:39:24 +0530 IST",
+      "CreatedSince": "5 weeks ago",
+      "Digest": "<none>",
+      "ID": "sha256:1562a643953f938e02f47319b5214d93a235f11f646d60e9b8a516fd5a64698e",
+      "Repository": "falcosecurity/falco",
+      "SharedSize": "N/A",
+      "Size": "155MB",
+      "Tag": "0.45.2",
+      "UniqueSize": "N/A"
+    },
+    {
+      "Containers": "0",
+      "CreatedAt": "2026-09-22 15:49:44 +0530 IST",
+      "CreatedSince": "2 months ago",
+      "Digest": "<none>",
+      "ID": "sha256:c5232e25b4f5374f8e345b85c18af96f432a8b51043924c316a99dd4add7eeba",
+      "Repository": "securesphere-test-app",
+      "SharedSize": "N/A",
+      "Size": "227MB",
+      "Tag": "dev",
+      "UniqueSize": "N/A"
+    },
+    {
+      "Containers": "3",
+      "CreatedAt": "2026-09-19 06:06:54 +0530 IST",
+      "CreatedSince": "2 months ago",
+      "Digest": "<none>",
+      "ID": "sha256:a3b7f434b2dc57ce85a67e171163eb8ab1a1ebcb39d27484661f26b1dfbe30d6",
+      "Repository": "postgres",
+      "SharedSize": "N/A",
+      "Size": "642MB",
+      "Tag": "16",
+      "UniqueSize": "N/A"
+    },
+    {
+      "Containers": "2",
+      "CreatedAt": "2025-08-27 22:50:56 +0530 IST",
+      "CreatedSince": "15 months ago",
+      "Digest": "",
+      "ID": "sha256:7416a61b42b1662ca6ca89f02028ac133a309a2a30ba309614e8ec94d976dc5a",
+      "Repository": "kindest/node",
+      "SharedSize": "N/A",
+      "Size": "1.45GB",
+      "Tag": "<none>",
+      "UniqueSize": "N/A"
+    }
+  ],
+  "integration_named_containers": [],
+  "kind_control_planes": [
+    {
+      "name": "securesphere-local-control-plane",
+      "status": "Up About a minute",
+      "image": "kindest/node:v1.34.0@sha256:7416a61b42b1662ca6ca89f02028ac133a309a2a30ba309614e8ec94d976dc5a"
+    },
+    {
+      "name": "securesphere-control-plane",
+      "status": "Up About a minute",
+      "image": "kindest/node:v1.34.0@sha256:7416a61b42b1662ca6ca89f02028ac133a309a2a30ba309614e8ec94d976dc5a"
+    }
+  ],
+  "tool_version_limitation": "Only host tool versions were executed. Cached container image inspection is metadata-only; image tool binaries were not executed because this audit must not start or exec any container."
+}

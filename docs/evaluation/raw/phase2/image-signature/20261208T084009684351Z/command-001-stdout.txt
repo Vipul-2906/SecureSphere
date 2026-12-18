@@ -1,0 +1,2 @@
+processed file: D:\Project\SecureSphere\.securesphere-phase2-image-signature
+Successfully processed 1 files; Failed processing 0 files

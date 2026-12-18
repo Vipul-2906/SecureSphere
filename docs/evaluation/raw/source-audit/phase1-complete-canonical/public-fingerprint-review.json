@@ -1,0 +1,780 @@
+{
+  "reported_matches": 110,
+  "verified_public_fingerprint_matches": 110,
+  "all_reported_matches_verified": true,
+  "method": "Read the actual Git blob/line identified by each native redacted finding and compare its public verification-key identifier with the saved official Docker Python template.",
+  "reference": "docs/evaluation/raw/source-audit/python-image-public-key-reference/request.json",
+  "gate_unchanged": "The source gate remains denied. No findings were removed and no exclusion, allowlist or rule was changed.",
+  "findings": [
+    {
+      "file": "docs/evaluation/raw/experiment-20261207T144552Z-980a3a63/clean/1/securesphere/command-053-raw-inspect.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 17,
+      "native_file_sha256": "69644c570641dc382524a0d8dbd5c36b231bacc1d727280f8d5c86d5b9d48567",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/experiment-20261207T144552Z-980a3a63/clean/1/securesphere/command-056-raw-inspect.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 17,
+      "native_file_sha256": "59241219278bbde30c78d714cd09482d6f399134d8215a5c7183a7c0bdb10a42",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/experiment-20261207T144552Z-980a3a63/clean/1/securesphere/command-060-raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 64,
+      "native_file_sha256": "f9a6b4a025cbfc008a32907763565b2a7460a67d4b03077b0ac0c241ae313bf8",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/experiment-20261207T144552Z-980a3a63/clean/1/securesphere/command-060-raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 200,
+      "native_file_sha256": "f9a6b4a025cbfc008a32907763565b2a7460a67d4b03077b0ac0c241ae313bf8",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/experiment-20261207T144552Z-980a3a63/clean/1/securesphere/raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 64,
+      "native_file_sha256": "f9a6b4a025cbfc008a32907763565b2a7460a67d4b03077b0ac0c241ae313bf8",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/experiment-20261207T144552Z-980a3a63/clean/1/securesphere/raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 200,
+      "native_file_sha256": "f9a6b4a025cbfc008a32907763565b2a7460a67d4b03077b0ac0c241ae313bf8",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/clean/1/securesphere/command-056-raw-inspect.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 17,
+      "native_file_sha256": "d563ba37e4f672292fd0c60783b3064be4eb063bb1723110c515e7bd42375e1a",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/clean/1/securesphere/command-053-raw-inspect.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 17,
+      "native_file_sha256": "7bba035a3432dc8dc04828f00f753e1dd01256ba4e475939d616d4d6f7b444b3",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/clean/1/securesphere/command-060-raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 64,
+      "native_file_sha256": "1a11fe147e7b57857506233926daaad9281946e5e578733bd31b057493ce2f18",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/clean/1/securesphere/command-060-raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 200,
+      "native_file_sha256": "1a11fe147e7b57857506233926daaad9281946e5e578733bd31b057493ce2f18",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/clean/1/securesphere/raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 64,
+      "native_file_sha256": "1a11fe147e7b57857506233926daaad9281946e5e578733bd31b057493ce2f18",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/clean/1/securesphere/raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 200,
+      "native_file_sha256": "1a11fe147e7b57857506233926daaad9281946e5e578733bd31b057493ce2f18",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/clean/2/securesphere/command-056-raw-inspect.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 17,
+      "native_file_sha256": "8c93a2d71d5016e68452c8f4b8003cd8d7ba3f1ce5d1aa55463314bf26dbebc0",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/clean/2/securesphere/command-053-raw-inspect.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 17,
+      "native_file_sha256": "9db90d7d6fe3cfb206bab8d5b9abf200fd74523a52793e7b39ab07a6a8ab1c21",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/clean/2/securesphere/command-060-raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 64,
+      "native_file_sha256": "c7848cb201a15bdfd25fe0009b2f409ba3dbb242cef8f82f29da2b15f1d2f9ed",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/clean/2/securesphere/command-060-raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 200,
+      "native_file_sha256": "c7848cb201a15bdfd25fe0009b2f409ba3dbb242cef8f82f29da2b15f1d2f9ed",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/clean/2/securesphere/raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 64,
+      "native_file_sha256": "c7848cb201a15bdfd25fe0009b2f409ba3dbb242cef8f82f29da2b15f1d2f9ed",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/clean/2/securesphere/raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 200,
+      "native_file_sha256": "c7848cb201a15bdfd25fe0009b2f409ba3dbb242cef8f82f29da2b15f1d2f9ed",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/clean/3/securesphere/command-053-raw-inspect.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 17,
+      "native_file_sha256": "ae4654d9d86909c15971e018234cc751d38fbbd17b326e587bd01f345fcf1ad0",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/clean/3/securesphere/command-056-raw-inspect.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 17,
+      "native_file_sha256": "59edef9e9ef715a88542160413b6fc50a0e13a0bc2330c8fa199a28cc3c6dd1d",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/clean/3/securesphere/command-060-raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 64,
+      "native_file_sha256": "dc9b47707998d2827be2af56fb21c33f12b18f0689ca13089a0bc1ef242993ff",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/clean/3/securesphere/command-060-raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 200,
+      "native_file_sha256": "dc9b47707998d2827be2af56fb21c33f12b18f0689ca13089a0bc1ef242993ff",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/clean/3/securesphere/raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 64,
+      "native_file_sha256": "dc9b47707998d2827be2af56fb21c33f12b18f0689ca13089a0bc1ef242993ff",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/clean/3/securesphere/raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 200,
+      "native_file_sha256": "dc9b47707998d2827be2af56fb21c33f12b18f0689ca13089a0bc1ef242993ff",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/clean/4/securesphere/command-053-raw-inspect.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 17,
+      "native_file_sha256": "8272259df727978aaf7009ba90648b8ba3a65f487da48dd28450e453c33c67d2",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/clean/4/securesphere/command-056-raw-inspect.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 17,
+      "native_file_sha256": "602fbe38a75e0e52cadb681294ce8d2afa8de75e5cfdafe1863c467b84444408",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/clean/4/securesphere/command-060-raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 64,
+      "native_file_sha256": "d12befaf4cf0ff0511d4a06c090d72ac4fc9ddcc71ef220ac49c1e777c949897",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/clean/4/securesphere/command-060-raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 200,
+      "native_file_sha256": "d12befaf4cf0ff0511d4a06c090d72ac4fc9ddcc71ef220ac49c1e777c949897",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/clean/4/securesphere/raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 64,
+      "native_file_sha256": "d12befaf4cf0ff0511d4a06c090d72ac4fc9ddcc71ef220ac49c1e777c949897",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/clean/4/securesphere/raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 200,
+      "native_file_sha256": "d12befaf4cf0ff0511d4a06c090d72ac4fc9ddcc71ef220ac49c1e777c949897",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/clean/5/securesphere/command-056-raw-inspect.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 17,
+      "native_file_sha256": "ff59feef0d81b83e520a74e863f81b176006de17c4e75b43c1d816f1a8d014ce",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/clean/5/securesphere/command-053-raw-inspect.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 17,
+      "native_file_sha256": "0ce43860564b6f7f013ce08569b4c45b9f1bc42458205239832504d5b6cdc2ad",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/clean/5/securesphere/raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 64,
+      "native_file_sha256": "db1b083782d8a690a5d50978ce343bd40b6657c27a7dd977b7bd6f3ec30d005b",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/clean/5/securesphere/raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 200,
+      "native_file_sha256": "db1b083782d8a690a5d50978ce343bd40b6657c27a7dd977b7bd6f3ec30d005b",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/clean/5/securesphere/command-060-raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 64,
+      "native_file_sha256": "db1b083782d8a690a5d50978ce343bd40b6657c27a7dd977b7bd6f3ec30d005b",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/clean/5/securesphere/command-060-raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 200,
+      "native_file_sha256": "db1b083782d8a690a5d50978ce343bd40b6657c27a7dd977b7bd6f3ec30d005b",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/digest_mismatch/1/securesphere/command-053-raw-inspect.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 17,
+      "native_file_sha256": "74f60e446f662b11334e813139b6c8a65d2e022295a48fdf1d11870ad497565b",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/digest_mismatch/1/securesphere/command-056-raw-inspect.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 17,
+      "native_file_sha256": "10572063775a435741dc36e154ce765c061cf1a28d2b65a5ed2cecead47e01c1",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/digest_mismatch/1/securesphere/raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 64,
+      "native_file_sha256": "ffb4530f9cad69884b9d76d32460660f6141c48566ab7214d22cc39b80d722f0",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/digest_mismatch/1/securesphere/raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 200,
+      "native_file_sha256": "ffb4530f9cad69884b9d76d32460660f6141c48566ab7214d22cc39b80d722f0",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/digest_mismatch/1/securesphere/command-060-raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 64,
+      "native_file_sha256": "ffb4530f9cad69884b9d76d32460660f6141c48566ab7214d22cc39b80d722f0",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/digest_mismatch/1/securesphere/command-060-raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 200,
+      "native_file_sha256": "ffb4530f9cad69884b9d76d32460660f6141c48566ab7214d22cc39b80d722f0",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/digest_mismatch/2/securesphere/command-056-raw-inspect.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 17,
+      "native_file_sha256": "10e4564ec1af00199d9906d9628fc3405a6fb9b761391a94dc81c393f38514b7",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/digest_mismatch/2/securesphere/command-053-raw-inspect.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 17,
+      "native_file_sha256": "a0515739a44208121d14628c1519348e1144895c96578597dcffc8c52a48b104",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/digest_mismatch/2/securesphere/command-060-raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 64,
+      "native_file_sha256": "6ce9aa1d80aeecde4bc99de81908a2d58faace82706ce4574b1bfa1e26450c20",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/digest_mismatch/2/securesphere/command-060-raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 200,
+      "native_file_sha256": "6ce9aa1d80aeecde4bc99de81908a2d58faace82706ce4574b1bfa1e26450c20",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/digest_mismatch/2/securesphere/raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 64,
+      "native_file_sha256": "6ce9aa1d80aeecde4bc99de81908a2d58faace82706ce4574b1bfa1e26450c20",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/digest_mismatch/2/securesphere/raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 200,
+      "native_file_sha256": "6ce9aa1d80aeecde4bc99de81908a2d58faace82706ce4574b1bfa1e26450c20",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/digest_mismatch/3/securesphere/command-056-raw-inspect.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 17,
+      "native_file_sha256": "4b6836529226be5bf9832d882af003ab858c3fc76e5287be212f724941944e17",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/digest_mismatch/3/securesphere/command-053-raw-inspect.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 17,
+      "native_file_sha256": "03801be0aa7f23b2d5d4f34c73fbb760d3265a7dd22cd4fd24bb1a402bc67831",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/digest_mismatch/3/securesphere/command-060-raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 64,
+      "native_file_sha256": "b23fe591ce754bda9998fe911e09ce6a458dc7ae503b4fc39045311fcf9d19df",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/digest_mismatch/3/securesphere/command-060-raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 200,
+      "native_file_sha256": "b23fe591ce754bda9998fe911e09ce6a458dc7ae503b4fc39045311fcf9d19df",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/digest_mismatch/3/securesphere/raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 64,
+      "native_file_sha256": "b23fe591ce754bda9998fe911e09ce6a458dc7ae503b4fc39045311fcf9d19df",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/digest_mismatch/3/securesphere/raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 200,
+      "native_file_sha256": "b23fe591ce754bda9998fe911e09ce6a458dc7ae503b4fc39045311fcf9d19df",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/digest_mismatch/4/securesphere/command-056-raw-inspect.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 17,
+      "native_file_sha256": "182ecf801a740f7d5bcceedb963c4cc555ac1c0aafaa598f8845906c495977a5",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/digest_mismatch/4/securesphere/command-053-raw-inspect.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 17,
+      "native_file_sha256": "8e2b4743013bd10e323aea3e6070cdaaa4d338ce5ef036832886fb1f459c16f2",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/digest_mismatch/4/securesphere/command-060-raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 64,
+      "native_file_sha256": "3a04a971a96dac8304887b0eb8590a20d5f3a66a3def7a7efcbee3664379c7ae",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/digest_mismatch/4/securesphere/command-060-raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 200,
+      "native_file_sha256": "3a04a971a96dac8304887b0eb8590a20d5f3a66a3def7a7efcbee3664379c7ae",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/digest_mismatch/4/securesphere/raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 64,
+      "native_file_sha256": "3a04a971a96dac8304887b0eb8590a20d5f3a66a3def7a7efcbee3664379c7ae",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/digest_mismatch/4/securesphere/raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 200,
+      "native_file_sha256": "3a04a971a96dac8304887b0eb8590a20d5f3a66a3def7a7efcbee3664379c7ae",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/digest_mismatch/5/securesphere/command-056-raw-inspect.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 17,
+      "native_file_sha256": "2eca2514aaa93bf95d0777a6e7f8b60b37aa83425882b391f5d523d1e233ed50",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/digest_mismatch/5/securesphere/command-053-raw-inspect.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 17,
+      "native_file_sha256": "a162841546dd989ebd3d1b163a683db8878b272e5cdcc7ffa5bd87f29f03adfe",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/digest_mismatch/5/securesphere/command-060-raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 64,
+      "native_file_sha256": "09d7616a4b328513a349e84b382fa3054a856b2f16192336c822e95058fe0214",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/digest_mismatch/5/securesphere/command-060-raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 200,
+      "native_file_sha256": "09d7616a4b328513a349e84b382fa3054a856b2f16192336c822e95058fe0214",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/digest_mismatch/5/securesphere/raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 64,
+      "native_file_sha256": "09d7616a4b328513a349e84b382fa3054a856b2f16192336c822e95058fe0214",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/digest_mismatch/5/securesphere/raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 200,
+      "native_file_sha256": "09d7616a4b328513a349e84b382fa3054a856b2f16192336c822e95058fe0214",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/vulnerable_image/1/securesphere/command-056-raw-inspect.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 17,
+      "native_file_sha256": "8bbe17e39c0f9c94a179b400063648c3718e6da8e08bbf89bb2e145c210cc579",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/vulnerable_image/1/securesphere/command-053-raw-inspect.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 17,
+      "native_file_sha256": "9a47a2ea7db42b4b0923332c96b39cdd09668c330a7ff9db0e1a1911f8504b68",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/vulnerable_image/2/securesphere/command-053-raw-inspect.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 17,
+      "native_file_sha256": "2fd9f24bad42cea468de49f0252e78f3c1d9cc897da9b4dd1b37813b5cd9abad",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/vulnerable_image/2/securesphere/command-056-raw-inspect.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 17,
+      "native_file_sha256": "f0a9e1d144c74830f2c4deb9e7eae109c9a3f3296301ec9272e782aa51aa891f",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/vulnerable_image/3/securesphere/command-053-raw-inspect.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 17,
+      "native_file_sha256": "5dc9b1ccaf487d371e659bd0fad48d84e3a4bbff1abd1ef9e27d7258443ea96b",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/vulnerable_image/3/securesphere/command-056-raw-inspect.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 17,
+      "native_file_sha256": "ebf853ec749faafe556686193a52e7e3776b3c24bd4fbe82728b7069c1375515",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/vulnerable_image/1/securesphere/command-060-raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 66,
+      "native_file_sha256": "9d97884358b51e7f082ab20a2777ea61452d2acad801672e910c360e891bafdb",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/vulnerable_image/1/securesphere/command-060-raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 232,
+      "native_file_sha256": "9d97884358b51e7f082ab20a2777ea61452d2acad801672e910c360e891bafdb",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/vulnerable_image/1/securesphere/raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 66,
+      "native_file_sha256": "9d97884358b51e7f082ab20a2777ea61452d2acad801672e910c360e891bafdb",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/vulnerable_image/1/securesphere/raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 232,
+      "native_file_sha256": "9d97884358b51e7f082ab20a2777ea61452d2acad801672e910c360e891bafdb",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/vulnerable_image/4/securesphere/command-056-raw-inspect.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 17,
+      "native_file_sha256": "474d325b74a64a3e5a301c251051be789d3e159258c93a7da20648bb3c0761ac",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/vulnerable_image/4/securesphere/command-053-raw-inspect.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 17,
+      "native_file_sha256": "f88bb7965958fc12dcbe362e4452003b71a2d3180f736a5e1478b20eb6388da8",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/vulnerable_image/2/securesphere/command-060-raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 66,
+      "native_file_sha256": "a343406a2c83b99c1575660b3ac6d461ad654bb10e7771dcb78d776f5c989b48",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/vulnerable_image/2/securesphere/command-060-raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 232,
+      "native_file_sha256": "a343406a2c83b99c1575660b3ac6d461ad654bb10e7771dcb78d776f5c989b48",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/vulnerable_image/2/securesphere/raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 66,
+      "native_file_sha256": "a343406a2c83b99c1575660b3ac6d461ad654bb10e7771dcb78d776f5c989b48",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/vulnerable_image/2/securesphere/raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 232,
+      "native_file_sha256": "a343406a2c83b99c1575660b3ac6d461ad654bb10e7771dcb78d776f5c989b48",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/vulnerable_image/5/securesphere/command-056-raw-inspect.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 17,
+      "native_file_sha256": "380bc6f7addf315f553fd6e9a3097dd21d4de6b0706ff66eb3c274fb0aeb8aab",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/vulnerable_image/5/securesphere/command-053-raw-inspect.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 17,
+      "native_file_sha256": "6e5222e2395f9efcd668ae8512f583510677da482b1e1d81c31eb24787f868ae",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/vulnerable_image/3/securesphere/raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 66,
+      "native_file_sha256": "335d98e217f846840d6e7c4346a96206ca9edc591ec5da589725df3a59fc879e",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/vulnerable_image/3/securesphere/raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 232,
+      "native_file_sha256": "335d98e217f846840d6e7c4346a96206ca9edc591ec5da589725df3a59fc879e",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/vulnerable_image/3/securesphere/command-060-raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 66,
+      "native_file_sha256": "335d98e217f846840d6e7c4346a96206ca9edc591ec5da589725df3a59fc879e",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/vulnerable_image/3/securesphere/command-060-raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 232,
+      "native_file_sha256": "335d98e217f846840d6e7c4346a96206ca9edc591ec5da589725df3a59fc879e",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/vulnerable_image/4/securesphere/command-060-raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 66,
+      "native_file_sha256": "ade3ebbd6f8835b6a6b9642d731a34fd49ba28eba781d45237b6af1b23d6c500",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/vulnerable_image/4/securesphere/command-060-raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 232,
+      "native_file_sha256": "ade3ebbd6f8835b6a6b9642d731a34fd49ba28eba781d45237b6af1b23d6c500",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/vulnerable_image/4/securesphere/raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 66,
+      "native_file_sha256": "ade3ebbd6f8835b6a6b9642d731a34fd49ba28eba781d45237b6af1b23d6c500",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/vulnerable_image/4/securesphere/raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 232,
+      "native_file_sha256": "ade3ebbd6f8835b6a6b9642d731a34fd49ba28eba781d45237b6af1b23d6c500",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/vulnerable_image/5/securesphere/raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 66,
+      "native_file_sha256": "b9ff2b4b7cc13458869708de1cd1f0a051010cc00b769aaad5f12882047a389a",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/vulnerable_image/5/securesphere/raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 232,
+      "native_file_sha256": "b9ff2b4b7cc13458869708de1cd1f0a051010cc00b769aaad5f12882047a389a",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/vulnerable_image/5/securesphere/command-060-raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 66,
+      "native_file_sha256": "b9ff2b4b7cc13458869708de1cd1f0a051010cc00b769aaad5f12882047a389a",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/final-phase1-20261207-v2/vulnerable_image/5/securesphere/command-060-raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 232,
+      "native_file_sha256": "b9ff2b4b7cc13458869708de1cd1f0a051010cc00b769aaad5f12882047a389a",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/v2-preflight-clean-20261207/clean/1/securesphere/command-053-raw-inspect.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 17,
+      "native_file_sha256": "7a79713dd443e3f10d781d73bf2b3ae4b968b3082b5a4eb5792789e366693e2f",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/v2-preflight-clean-20261207/clean/1/securesphere/command-056-raw-inspect.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 17,
+      "native_file_sha256": "b7de1eaead7fcbc08ac3436b04d51d3bdcecc8b37cf32479746d4d28e3450e3b",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/v2-preflight-clean-20261207/clean/1/securesphere/command-060-raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 64,
+      "native_file_sha256": "2f948243936139c2a22eeddc7ebfec9d720013166fc86d6bf51cae28b0cb8adf",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/v2-preflight-clean-20261207/clean/1/securesphere/command-060-raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 200,
+      "native_file_sha256": "2f948243936139c2a22eeddc7ebfec9d720013166fc86d6bf51cae28b0cb8adf",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/v2-preflight-clean-20261207/clean/1/securesphere/raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 64,
+      "native_file_sha256": "2f948243936139c2a22eeddc7ebfec9d720013166fc86d6bf51cae28b0cb8adf",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/v2-preflight-clean-20261207/clean/1/securesphere/raw-trivy-report.json",
+      "commit": "938b75eb5113a81f238e2cb71301cca98ccda76c",
+      "line": 200,
+      "native_file_sha256": "2f948243936139c2a22eeddc7ebfec9d720013166fc86d6bf51cae28b0cb8adf",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/provisioning/runtime-scan-20261207T100035515864Z/03-clean-runtime-trivy.stdout.txt",
+      "commit": "961a31f5b6c3a6fdb88f98985bbc08d3463b909e",
+      "line": 61,
+      "native_file_sha256": "fdb16dc427a55ad29c2bc0ce6624536a3f96de266b627fd59f9fa80e9b18ad82",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/provisioning/runtime-scan-20261207T100035515864Z/03-clean-runtime-trivy.stdout.txt",
+      "commit": "961a31f5b6c3a6fdb88f98985bbc08d3463b909e",
+      "line": 160,
+      "native_file_sha256": "fdb16dc427a55ad29c2bc0ce6624536a3f96de266b627fd59f9fa80e9b18ad82",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/provisioning/runtime-scan-20261207T100035515864Z/05-vulnerable-runtime-trivy.stdout.txt",
+      "commit": "961a31f5b6c3a6fdb88f98985bbc08d3463b909e",
+      "line": 63,
+      "native_file_sha256": "e84752680afe6894c1daaf7ab290a0721721e3b9c91af51aa537d38a2fa09f8d",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/provisioning/runtime-scan-20261207T100035515864Z/05-vulnerable-runtime-trivy.stdout.txt",
+      "commit": "961a31f5b6c3a6fdb88f98985bbc08d3463b909e",
+      "line": 192,
+      "native_file_sha256": "e84752680afe6894c1daaf7ab290a0721721e3b9c91af51aa537d38a2fa09f8d",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/provisioning/runtime-scan-20261207T145202660262Z/03-clean-runtime-trivy.stdout.txt",
+      "commit": "961a31f5b6c3a6fdb88f98985bbc08d3463b909e",
+      "line": 61,
+      "native_file_sha256": "620d75f8a3a955ca14b8e28809bcfe5d2f3fae77aad658a6a09e8caf6221c9fe",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/provisioning/runtime-scan-20261207T145202660262Z/03-clean-runtime-trivy.stdout.txt",
+      "commit": "961a31f5b6c3a6fdb88f98985bbc08d3463b909e",
+      "line": 160,
+      "native_file_sha256": "620d75f8a3a955ca14b8e28809bcfe5d2f3fae77aad658a6a09e8caf6221c9fe",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/provisioning/runtime-scan-20261207T145202660262Z/05-vulnerable-runtime-trivy.stdout.txt",
+      "commit": "961a31f5b6c3a6fdb88f98985bbc08d3463b909e",
+      "line": 63,
+      "native_file_sha256": "d52a0ddbf52f615f7a7b5c7f8918f319bf506fd658c8b749ab8441488937917a",
+      "matches_official_public_python_verification_key": true
+    },
+    {
+      "file": "docs/evaluation/raw/provisioning/runtime-scan-20261207T145202660262Z/05-vulnerable-runtime-trivy.stdout.txt",
+      "commit": "961a31f5b6c3a6fdb88f98985bbc08d3463b909e",
+      "line": 192,
+      "native_file_sha256": "d52a0ddbf52f615f7a7b5c7f8918f319bf506fd658c8b749ab8441488937917a",
+      "matches_official_public_python_verification_key": true
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "command": [
+    "docker",
+    "info",
+    "--format",
+    "{{json .ServerVersion}} {{json .OSType}} {{json .Architecture}} {{json .OperatingSystem}}"
+  ],
+  "returncode": 0,
+  "stdout": "\"29.8.2\" \"linux\" \"x86_64\" \"Docker Desktop\"\n",
+  "stderr": "",
+  "elapsed_seconds": 0.6414495999997598
+}

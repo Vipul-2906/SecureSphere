@@ -1,0 +1,1 @@
+Synthetic evaluation fixture: committed_secret

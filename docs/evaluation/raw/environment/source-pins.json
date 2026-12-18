@@ -1,0 +1,35 @@
+[
+  {
+    "source": "Dockerfile",
+    "lines": [
+      "FROM python:3.12-slim-trixie AS tools",
+      "ARG GITLEAKS_VERSION=8.30.1",
+      "ARG OSV_SCANNER_VERSION=2.7.1",
+      "ARG SYFT_VERSION=1.57.1",
+      "ARG COSIGN_VERSION=3.1.6",
+      "ARG TRIVY_VERSION=0.77.0",
+      "ARG OPA_VERSION=1.23.0",
+      "FROM python:3.12-slim-trixie",
+      "RUN python -m pip install --no-cache-dir --timeout 120 --retries 10 --upgrade pip==26.3 \\",
+      "    && python -m pip install --no-cache-dir --timeout 120 --retries 10 -r /app/requirements.txt \\"
+    ],
+    "sha256": "4ca6716015632205e06338c11ee0edeedad67f45057593116567534cc99c0da9"
+  },
+  {
+    "source": "build/Dockerfile",
+    "lines": [
+      "FROM python:3.12-slim-trixie@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016",
+      "RUN python -m pip install --no-cache-dir build==1.3.0 setuptools==80.9.0 wheel==0.45.1 packaging==26.3 pyproject-hooks==1.2.0"
+    ],
+    "sha256": "704395c2a4363253973e52f138ebbe62214d62116c9d419ee9eaa9be4f2e897f"
+  },
+  {
+    "source": "runtime/Dockerfile",
+    "lines": [
+      "FROM python:3.12-alpine@sha256:c5ba3deef00c7758561a0f03c26f44f10589263d40e732b8748e0d1f38f6dd89",
+      "    && python -m pip install --no-cache-dir pip==26.3 \\",
+      "    && python -m pip install --no-cache-dir -r /tmp/requirements.txt \\"
+    ],
+    "sha256": "71d8634883ecf038632d0f042b4f9ae73ae7ab92cbec1d51e3380bb9a17ced0b"
+  }
+]

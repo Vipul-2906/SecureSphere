@@ -1,0 +1,3 @@
+Using payload from: /tmp/securesphere-sign-syeui41j/artifacts/securesphere_evaluation_fixture-0.0.1-py3-none-any.whl
+Signing artifact...
+Wrote bundle to file /tmp/securesphere-sign-syeui41j/artifacts/securesphere-signatures/0000.signature.sigstore.json

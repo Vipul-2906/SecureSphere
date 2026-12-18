@@ -1,0 +1,8 @@
+{
+  "url": "https://api.osv.dev/v1/vulns/GHSA-23hp-3jrh-7fpw",
+  "status": 200,
+  "elapsed_seconds": 0.4831881999998586,
+  "bytes": 4670,
+  "body_sha256": "1ea803b1f4e4abaf3aec0112218429ee71ea01b391f9e1e2276b9a74c1f9a53e",
+  "content_type": "application/json"
+}

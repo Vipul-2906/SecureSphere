@@ -1,0 +1,5 @@
+tree 8ae9aac66f76d4330526022aa5ad27051bd6a4d1
+author SecureSphere Evaluation Fixture <evaluation@invalid.invalid> 1796656469 +0000
+committer SecureSphere Evaluation Fixture <evaluation@invalid.invalid> 1796656469 +0000
+
+Synthetic evaluation fixture: tampered_artifact

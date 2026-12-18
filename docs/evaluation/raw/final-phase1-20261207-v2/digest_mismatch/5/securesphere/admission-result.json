@@ -1,0 +1,60 @@
+{
+  "deployment_executed": false,
+  "dry_run": false,
+  "evidence": {
+    "checked_at": "2026-12-07T15:39:50.180156+00:00",
+    "details": {
+      "deployment_authorized": false,
+      "dry_run": false,
+      "image": "localhost:15010/securesphere/evaluation@sha256:0a99dcdd4e20747b90db2cd8988f7098adf792affe39537b32fd68d452fdf283",
+      "image_digest": "sha256:0a99dcdd4e20747b90db2cd8988f7098adf792affe39537b32fd68d452fdf283",
+      "namespace": "securesphere-evaluation",
+      "reasons": [
+        "image_digest_not_approved"
+      ],
+      "request": {
+        "controlled_digest_mutation": true,
+        "evaluation": true,
+        "method": "policy_preflight"
+      },
+      "verification_decision_id": "a9f2a716-aafb-47c0-a5c9-6f30b4c10d4b"
+    },
+    "evidence_id": "deployment-33ddb8e455e6",
+    "findings_count": 1,
+    "pipeline_run_id": "run-bd1e03a80402",
+    "stage": "deployment",
+    "status": "fail",
+    "summary": "Deployment digest denied.",
+    "tool_name": "securesphere-admission"
+  },
+  "persisted": true,
+  "pipeline_run_id": "run-bd1e03a80402",
+  "policy_decision": "deny",
+  "policy_decision_id": "0fc6d644-e814-4f77-a742-f653a64d43a0",
+  "policy_evaluation": {
+    "checked_at": "2026-12-07T15:39:50.384164+00:00",
+    "decision": "deny",
+    "evidence_ids": [
+      "source-fb4ac1a146a5",
+      "dependency-fc9e0d60842d",
+      "sbom-871fbd905027",
+      "build-98952917a632",
+      "signing-2cbec1c79693",
+      "container-6b224eaf2956",
+      "deployment-33ddb8e455e6"
+    ],
+    "input_sha256": "05a14b13bc50fa8a162a8a17172486833797c5da14d9b8865a56507d2707b79c",
+    "opa_version": "1.23.0",
+    "policy_id": "securesphere-deployment-gate",
+    "policy_scope": "deployment-admission",
+    "policy_sha256": "4bccedeeb51c72e7df241430db823eb61a3cf4f9c5866ecf780aff39a46454ab",
+    "policy_version": "1.1.0",
+    "reasons": [
+      "deployment_authority_missing",
+      "failed_stage:deployment",
+      "image_digest_not_approved"
+    ],
+    "stage": "deployment"
+  },
+  "scope": "exact-image-admission"
+}

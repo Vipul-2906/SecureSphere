@@ -1,0 +1,269 @@
+[
+  {
+    "argv": [
+      "whoami"
+    ],
+    "cwd": null,
+    "duration_seconds": 0.043325800012098625,
+    "returncode": 0,
+    "started_at": "2026-12-08T08:40:09.687505+00:00",
+    "stderr_file": "command-000-stderr.txt",
+    "stdout_file": "command-000-stdout.txt"
+  },
+  {
+    "argv": [
+      "icacls",
+      "D:\\Project\\SecureSphere\\.securesphere-phase2-image-signature",
+      "/inheritance:r",
+      "/grant:r",
+      "vipul\\vipul:(OI)(CI)F",
+      "SYSTEM:(OI)(CI)F"
+    ],
+    "cwd": null,
+    "duration_seconds": 0.02883070000098087,
+    "returncode": 0,
+    "started_at": "2026-12-08T08:40:09.732500+00:00",
+    "stderr_file": "command-001-stderr.txt",
+    "stdout_file": "command-001-stdout.txt"
+  },
+  {
+    "argv": [
+      "D:\\Project\\SecureSphere\\.verification\\tools\\cosign-windows-amd64.exe",
+      "version",
+      "--json"
+    ],
+    "cwd": null,
+    "duration_seconds": 0.13282620000245515,
+    "returncode": 0,
+    "started_at": "2026-12-08T08:40:09.765833+00:00",
+    "stderr_file": "command-002-stderr.txt",
+    "stdout_file": "command-002-stdout.txt"
+  },
+  {
+    "argv": [
+      "D:\\Project\\SecureSphere\\.verification\\tools\\cosign-windows-amd64.exe",
+      "generate-key-pair",
+      "--output-key-prefix",
+      "D:\\Project\\SecureSphere\\.securesphere-phase2-image-signature\\trusted"
+    ],
+    "cwd": null,
+    "duration_seconds": 0.4912116000050446,
+    "returncode": 0,
+    "started_at": "2026-12-08T08:40:09.901751+00:00",
+    "stderr_file": "command-003-stderr.txt",
+    "stdout_file": "command-003-stdout.txt"
+  },
+  {
+    "argv": [
+      "D:\\Project\\SecureSphere\\.verification\\tools\\cosign-windows-amd64.exe",
+      "generate-key-pair",
+      "--output-key-prefix",
+      "D:\\Project\\SecureSphere\\.securesphere-phase2-image-signature\\other"
+    ],
+    "cwd": null,
+    "duration_seconds": 0.46873510000295937,
+    "returncode": 0,
+    "started_at": "2026-12-08T08:40:10.395215+00:00",
+    "stderr_file": "command-004-stderr.txt",
+    "stdout_file": "command-004-stdout.txt"
+  },
+  {
+    "argv": [
+      "docker",
+      "image",
+      "inspect",
+      "--format",
+      "{\"id\":{{json .Id}},\"size\":{{json .Size}}}",
+      "sha256:73ea0e057111f75b4760f8c55c455224bb0fc5cbaba6e956e8e3e2ce8c9b7460"
+    ],
+    "cwd": null,
+    "duration_seconds": 0.17092889999912586,
+    "returncode": 0,
+    "started_at": "2026-12-08T08:40:10.867294+00:00",
+    "stderr_file": "command-005-stderr.txt",
+    "stdout_file": "command-005-stdout.txt"
+  },
+  {
+    "argv": [
+      "docker",
+      "image",
+      "save",
+      "--output",
+      "D:\\Project\\SecureSphere\\.securesphere-phase2-image-signature\\image.tar",
+      "sha256:73ea0e057111f75b4760f8c55c455224bb0fc5cbaba6e956e8e3e2ce8c9b7460"
+    ],
+    "cwd": null,
+    "duration_seconds": 3.120544300007168,
+    "returncode": 0,
+    "started_at": "2026-12-08T08:40:11.041028+00:00",
+    "stderr_file": "command-006-stderr.txt",
+    "stdout_file": "command-006-stdout.txt"
+  },
+  {
+    "argv": [
+      "D:\\Project\\SecureSphere\\.verification\\tools\\cosign-windows-amd64.exe",
+      "version",
+      "--json"
+    ],
+    "duration_seconds": 0.1278396999987308,
+    "observer": "app.services.signing_verifier",
+    "reports": [],
+    "returncode": 0,
+    "started_at": "2026-12-08T08:40:14.203804+00:00",
+    "stderr_file": "command-007-stderr.txt",
+    "stdout_file": "command-007-stdout.txt"
+  },
+  {
+    "argv": [
+      "D:\\Project\\SecureSphere\\.verification\\tools\\cosign-windows-amd64.exe",
+      "sign-blob",
+      "--yes",
+      "--key",
+      "C:\\Users\\vipul\\AppData\\Local\\Temp\\securesphere-image-sign-emd6r9_d\\signer.key",
+      "--signing-config",
+      "C:\\Users\\vipul\\AppData\\Local\\Temp\\securesphere-image-sign-emd6r9_d\\offline-signing.json",
+      "--bundle",
+      "C:\\Users\\vipul\\AppData\\Local\\Temp\\securesphere-image-sign-emd6r9_d\\image-manifest.signature.sigstore.json",
+      "C:\\Users\\vipul\\AppData\\Local\\Temp\\securesphere-image-sign-emd6r9_d\\image-manifest.json"
+    ],
+    "duration_seconds": 0.5459376000071643,
+    "observer": "app.services.signing_verifier",
+    "reports": [],
+    "returncode": 0,
+    "started_at": "2026-12-08T08:40:14.333349+00:00",
+    "stderr_file": "command-008-stderr.txt",
+    "stdout_file": "command-008-stdout.txt"
+  },
+  {
+    "argv": [
+      "D:\\Project\\SecureSphere\\.verification\\tools\\cosign-windows-amd64.exe",
+      "version",
+      "--json"
+    ],
+    "duration_seconds": 0.13025219998962712,
+    "observer": "app.services.signing_verifier",
+    "reports": [],
+    "returncode": 0,
+    "started_at": "2026-12-08T08:40:14.921843+00:00",
+    "stderr_file": "command-009-stderr.txt",
+    "stdout_file": "command-009-stdout.txt"
+  },
+  {
+    "argv": [
+      "D:\\Project\\SecureSphere\\.verification\\tools\\cosign-windows-amd64.exe",
+      "verify-blob",
+      "--key",
+      "C:\\Users\\vipul\\AppData\\Local\\Temp\\securesphere-image-verify-ar3jq67j\\trusted.pub",
+      "--bundle",
+      "C:\\Users\\vipul\\AppData\\Local\\Temp\\securesphere-image-verify-ar3jq67j\\image-manifest.signature.sigstore.json",
+      "--insecure-ignore-tlog=true",
+      "C:\\Users\\vipul\\AppData\\Local\\Temp\\securesphere-image-verify-ar3jq67j\\image-manifest.json"
+    ],
+    "duration_seconds": 0.16062940000847448,
+    "observer": "app.services.signing_verifier",
+    "reports": [],
+    "returncode": 0,
+    "started_at": "2026-12-08T08:40:15.052752+00:00",
+    "stderr_file": "command-010-stderr.txt",
+    "stdout_file": "command-010-stdout.txt"
+  },
+  {
+    "argv": [
+      "D:\\Project\\SecureSphere\\.verification\\tools\\cosign-windows-amd64.exe",
+      "version",
+      "--json"
+    ],
+    "duration_seconds": 0.12409089998982381,
+    "observer": "app.services.signing_verifier",
+    "reports": [],
+    "returncode": 0,
+    "started_at": "2026-12-08T08:40:15.231601+00:00",
+    "stderr_file": "command-011-stderr.txt",
+    "stdout_file": "command-011-stdout.txt"
+  },
+  {
+    "argv": [
+      "D:\\Project\\SecureSphere\\.verification\\tools\\cosign-windows-amd64.exe",
+      "verify-blob",
+      "--key",
+      "C:\\Users\\vipul\\AppData\\Local\\Temp\\securesphere-image-verify-a5546n_l\\trusted.pub",
+      "--bundle",
+      "C:\\Users\\vipul\\AppData\\Local\\Temp\\securesphere-image-verify-a5546n_l\\image-manifest.signature.sigstore.json",
+      "--insecure-ignore-tlog=true",
+      "C:\\Users\\vipul\\AppData\\Local\\Temp\\securesphere-image-verify-a5546n_l\\image-manifest.json"
+    ],
+    "duration_seconds": 0.13401690000318922,
+    "observer": "app.services.signing_verifier",
+    "reports": [],
+    "returncode": 0,
+    "started_at": "2026-12-08T08:40:15.357020+00:00",
+    "stderr_file": "command-012-stderr.txt",
+    "stdout_file": "command-012-stdout.txt"
+  },
+  {
+    "argv": [
+      "D:\\Project\\SecureSphere\\.verification\\tools\\cosign-windows-amd64.exe",
+      "version",
+      "--json"
+    ],
+    "duration_seconds": 0.12484279999625869,
+    "observer": "app.services.signing_verifier",
+    "reports": [],
+    "returncode": 0,
+    "started_at": "2026-12-08T08:40:15.546085+00:00",
+    "stderr_file": "command-013-stderr.txt",
+    "stdout_file": "command-013-stdout.txt"
+  },
+  {
+    "argv": [
+      "D:\\Project\\SecureSphere\\.verification\\tools\\cosign-windows-amd64.exe",
+      "verify-blob",
+      "--key",
+      "C:\\Users\\vipul\\AppData\\Local\\Temp\\securesphere-image-verify-87sl3oi5\\trusted.pub",
+      "--bundle",
+      "C:\\Users\\vipul\\AppData\\Local\\Temp\\securesphere-image-verify-87sl3oi5\\image-manifest.signature.sigstore.json",
+      "--insecure-ignore-tlog=true",
+      "C:\\Users\\vipul\\AppData\\Local\\Temp\\securesphere-image-verify-87sl3oi5\\image-manifest.json"
+    ],
+    "duration_seconds": 0.14748339999641757,
+    "observer": "app.services.signing_verifier",
+    "reports": [],
+    "returncode": 1,
+    "started_at": "2026-12-08T08:40:15.672981+00:00",
+    "stderr_file": "command-014-stderr.txt",
+    "stdout_file": "command-014-stdout.txt"
+  },
+  {
+    "argv": [
+      "D:\\Project\\SecureSphere\\.verification\\tools\\cosign-windows-amd64.exe",
+      "version",
+      "--json"
+    ],
+    "duration_seconds": 0.128212399999029,
+    "observer": "app.services.signing_verifier",
+    "reports": [],
+    "returncode": 0,
+    "started_at": "2026-12-08T08:40:15.837830+00:00",
+    "stderr_file": "command-015-stderr.txt",
+    "stdout_file": "command-015-stdout.txt"
+  },
+  {
+    "argv": [
+      "D:\\Project\\SecureSphere\\.verification\\tools\\cosign-windows-amd64.exe",
+      "verify-blob",
+      "--key",
+      "C:\\Users\\vipul\\AppData\\Local\\Temp\\securesphere-image-verify-fegnj_kl\\trusted.pub",
+      "--bundle",
+      "C:\\Users\\vipul\\AppData\\Local\\Temp\\securesphere-image-verify-fegnj_kl\\image-manifest.signature.sigstore.json",
+      "--insecure-ignore-tlog=true",
+      "C:\\Users\\vipul\\AppData\\Local\\Temp\\securesphere-image-verify-fegnj_kl\\image-manifest.json"
+    ],
+    "duration_seconds": 0.15807410000707023,
+    "observer": "app.services.signing_verifier",
+    "reports": [],
+    "returncode": 1,
+    "started_at": "2026-12-08T08:40:15.967862+00:00",
+    "stderr_file": "command-016-stderr.txt",
+    "stdout_file": "command-016-stdout.txt"
+  }
+]

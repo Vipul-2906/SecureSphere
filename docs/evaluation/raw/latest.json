@@ -1,0 +1,8 @@
+{
+  "experiment_id": "v2-artifact-classifier-validation-20261208",
+  "results_csv": "v2-artifact-classifier-validation-20261208/results.csv",
+  "results_md": "v2-artifact-classifier-validation-20261208/results.md",
+  "smoke": false,
+  "stage_timings_csv": "v2-artifact-classifier-validation-20261208/stage_timings.csv",
+  "summary_json": "v2-artifact-classifier-validation-20261208/summary.json"
+}

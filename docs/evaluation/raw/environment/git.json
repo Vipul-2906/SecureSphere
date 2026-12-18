@@ -1,0 +1,10 @@
+{
+  "command": [
+    "git",
+    "--version"
+  ],
+  "returncode": 0,
+  "stdout": "git version 2.55.0.windows.5\n",
+  "stderr": "",
+  "elapsed_seconds": 0.04231380000055651
+}

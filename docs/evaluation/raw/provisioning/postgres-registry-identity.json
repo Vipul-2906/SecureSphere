@@ -1,0 +1,13 @@
+{
+  "command": [
+    "docker",
+    "image",
+    "inspect",
+    "--format",
+    "{{json .RepoDigests}} {{json .Id}}",
+    "postgres:16"
+  ],
+  "returncode": 0,
+  "stdout": "[\"postgres@sha256:a3b7f434b2dc57ce85a67e171163eb8ab1a1ebcb39d27484661f26b1dfbe30d6\"] \"sha256:a3b7f434b2dc57ce85a67e171163eb8ab1a1ebcb39d27484661f26b1dfbe30d6\"\n",
+  "stderr": ""
+}

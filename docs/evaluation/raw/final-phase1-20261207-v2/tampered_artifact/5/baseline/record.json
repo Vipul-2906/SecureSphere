@@ -1,0 +1,47 @@
+{
+  "caught_stage": "",
+  "commit": "e216e649e16300acdedb8a6724ed10a6fa61eaee",
+  "detected": false,
+  "experiment_id": "final-phase1-20261207-v2",
+  "gate_decision": "not_configured",
+  "kind": "tampered_artifact",
+  "method": "baseline",
+  "observed_at": "2026-12-07T15:19:58.013389+00:00",
+  "outcome": "completed",
+  "raw_record": "final-phase1-20261207-v2/tampered_artifact/5/baseline/record.json",
+  "reason_codes": [],
+  "replicate": 5,
+  "scenario": "tampered_artifact",
+  "scope": "checkout/install/test/build/image assembly only; no security or admission verifier configured",
+  "stage_timings": [
+    {
+      "duration_seconds": 3.7023195790006866,
+      "stage": "checkout"
+    },
+    {
+      "duration_seconds": 2.7989794530003564,
+      "stage": "build_profile"
+    },
+    {
+      "duration_seconds": 1.0790662489998795,
+      "stage": "profile_detail:build"
+    },
+    {
+      "duration_seconds": 0.8050769019992003,
+      "stage": "profile_detail:install"
+    },
+    {
+      "duration_seconds": 0.19303509000019403,
+      "stage": "profile_detail:test"
+    },
+    {
+      "duration_seconds": 1.9979652149995673,
+      "stage": "container_build"
+    },
+    {
+      "duration_seconds": 0.7471941299991158,
+      "stage": "cleanup"
+    }
+  ],
+  "total_seconds": 10.102850183000555
+}

@@ -1,0 +1,4282 @@
+[
+  {
+    "caught_stage": "",
+    "commit": "1ab1c63bf0557f551859fba93afb3a21eebdb04c",
+    "detected": false,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "not_configured",
+    "kind": "committed_secret",
+    "method": "baseline",
+    "observed_at": "2026-12-07T15:14:45.848091+00:00",
+    "outcome": "completed",
+    "raw_record": "final-phase1-20261207-v2/committed_secret/1/baseline/record.json",
+    "reason_codes": [],
+    "replicate": 1,
+    "scenario": "committed_secret",
+    "scope": "checkout/install/test/build/image assembly only; no security or admission verifier configured",
+    "stage_timings": [
+      {
+        "duration_seconds": 3.832411859999411,
+        "stage": "checkout"
+      },
+      {
+        "duration_seconds": 2.7557184170000255,
+        "stage": "build_profile"
+      },
+      {
+        "duration_seconds": 0.7865997190001508,
+        "stage": "profile_detail:build"
+      },
+      {
+        "duration_seconds": 1.018280730000697,
+        "stage": "profile_detail:install"
+      },
+      {
+        "duration_seconds": 0.11217857500014361,
+        "stage": "profile_detail:test"
+      },
+      {
+        "duration_seconds": 1.7514434219992836,
+        "stage": "container_build"
+      },
+      {
+        "duration_seconds": 0.40794611500132305,
+        "stage": "cleanup"
+      }
+    ],
+    "total_seconds": 9.631370572999003
+  },
+  {
+    "caught_stage": "source",
+    "commit": "1ab1c63bf0557f551859fba93afb3a21eebdb04c",
+    "detected": true,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "deny",
+    "kind": "committed_secret",
+    "method": "securesphere",
+    "observed_at": "2026-12-07T15:14:53.143123+00:00",
+    "outcome": "security_detected",
+    "raw_record": "final-phase1-20261207-v2/committed_secret/1/securesphere/record.json",
+    "reason_codes": [
+      "artifact_signatures_not_verified",
+      "failed_stage:build",
+      "failed_stage:container",
+      "failed_stage:signing",
+      "failed_stage:source",
+      "image_artifact_binding_missing",
+      "invalid_container_counts",
+      "missing_evidence:dependency",
+      "missing_evidence:sbom"
+    ],
+    "replicate": 1,
+    "run_id": "run-704f1bc55ac7",
+    "scenario": "committed_secret",
+    "scope": "real six-stage verification and database-backed admission policy; no Kubernetes request or runtime event",
+    "stage_timings": [
+      {
+        "duration_seconds": 0.9010544789998676,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 3.430471389001468,
+        "stage": "source"
+      },
+      {
+        "duration_seconds": 0.20016119299907587,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.8331162169997697,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.14620168700093927,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.1433928759997798,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.13707662799970421,
+        "stage": "policy"
+      }
+    ],
+    "total_seconds": 6.134021112999108
+  },
+  {
+    "caught_stage": "source",
+    "commit": "1ab1c63bf0557f551859fba93afb3a21eebdb04c",
+    "detected": true,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "deny",
+    "kind": "committed_secret",
+    "method": "securesphere",
+    "observed_at": "2026-12-07T15:14:59.776000+00:00",
+    "outcome": "security_detected",
+    "raw_record": "final-phase1-20261207-v2/committed_secret/2/securesphere/record.json",
+    "reason_codes": [
+      "artifact_signatures_not_verified",
+      "failed_stage:build",
+      "failed_stage:container",
+      "failed_stage:signing",
+      "failed_stage:source",
+      "image_artifact_binding_missing",
+      "invalid_container_counts",
+      "missing_evidence:dependency",
+      "missing_evidence:sbom"
+    ],
+    "replicate": 2,
+    "run_id": "run-a2e352a05dca",
+    "scenario": "committed_secret",
+    "scope": "real six-stage verification and database-backed admission policy; no Kubernetes request or runtime event",
+    "stage_timings": [
+      {
+        "duration_seconds": 0.8303246859995852,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 3.7682473989989376,
+        "stage": "source"
+      },
+      {
+        "duration_seconds": 0.15887879399997473,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.0255516209999769,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.14902425199943536,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.1485744639994664,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.16269262400055595,
+        "stage": "policy"
+      }
+    ],
+    "total_seconds": 6.5159142070006055
+  },
+  {
+    "caught_stage": "",
+    "commit": "1ab1c63bf0557f551859fba93afb3a21eebdb04c",
+    "detected": false,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "not_configured",
+    "kind": "committed_secret",
+    "method": "baseline",
+    "observed_at": "2026-12-07T15:15:09.325676+00:00",
+    "outcome": "completed",
+    "raw_record": "final-phase1-20261207-v2/committed_secret/2/baseline/record.json",
+    "reason_codes": [],
+    "replicate": 2,
+    "scenario": "committed_secret",
+    "scope": "checkout/install/test/build/image assembly only; no security or admission verifier configured",
+    "stage_timings": [
+      {
+        "duration_seconds": 4.0561408560006385,
+        "stage": "checkout"
+      },
+      {
+        "duration_seconds": 2.6669696459994157,
+        "stage": "build_profile"
+      },
+      {
+        "duration_seconds": 0.8122645060011564,
+        "stage": "profile_detail:build"
+      },
+      {
+        "duration_seconds": 0.8883309539996844,
+        "stage": "profile_detail:install"
+      },
+      {
+        "duration_seconds": 0.21671880400026566,
+        "stage": "profile_detail:test"
+      },
+      {
+        "duration_seconds": 1.473495851001644,
+        "stage": "container_build"
+      },
+      {
+        "duration_seconds": 0.36266908799916564,
+        "stage": "cleanup"
+      }
+    ],
+    "total_seconds": 9.476114547998804
+  },
+  {
+    "caught_stage": "",
+    "commit": "1ab1c63bf0557f551859fba93afb3a21eebdb04c",
+    "detected": false,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "not_configured",
+    "kind": "committed_secret",
+    "method": "baseline",
+    "observed_at": "2026-12-07T15:15:19.623400+00:00",
+    "outcome": "completed",
+    "raw_record": "final-phase1-20261207-v2/committed_secret/3/baseline/record.json",
+    "reason_codes": [],
+    "replicate": 3,
+    "scenario": "committed_secret",
+    "scope": "checkout/install/test/build/image assembly only; no security or admission verifier configured",
+    "stage_timings": [
+      {
+        "duration_seconds": 3.849637145000088,
+        "stage": "checkout"
+      },
+      {
+        "duration_seconds": 3.23669870500089,
+        "stage": "build_profile"
+      },
+      {
+        "duration_seconds": 1.1066925979994267,
+        "stage": "profile_detail:build"
+      },
+      {
+        "duration_seconds": 1.1918972980001854,
+        "stage": "profile_detail:install"
+      },
+      {
+        "duration_seconds": 0.15849001800052065,
+        "stage": "profile_detail:test"
+      },
+      {
+        "duration_seconds": 1.6498392980010976,
+        "stage": "container_build"
+      },
+      {
+        "duration_seconds": 0.3820758889996796,
+        "stage": "cleanup"
+      }
+    ],
+    "total_seconds": 10.204110464999758
+  },
+  {
+    "caught_stage": "source",
+    "commit": "1ab1c63bf0557f551859fba93afb3a21eebdb04c",
+    "detected": true,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "deny",
+    "kind": "committed_secret",
+    "method": "securesphere",
+    "observed_at": "2026-12-07T15:15:25.075820+00:00",
+    "outcome": "security_detected",
+    "raw_record": "final-phase1-20261207-v2/committed_secret/3/securesphere/record.json",
+    "reason_codes": [
+      "artifact_signatures_not_verified",
+      "failed_stage:build",
+      "failed_stage:container",
+      "failed_stage:signing",
+      "failed_stage:source",
+      "image_artifact_binding_missing",
+      "invalid_container_counts",
+      "missing_evidence:dependency",
+      "missing_evidence:sbom"
+    ],
+    "replicate": 3,
+    "run_id": "run-8a18e502ca96",
+    "scenario": "committed_secret",
+    "scope": "real six-stage verification and database-backed admission policy; no Kubernetes request or runtime event",
+    "stage_timings": [
+      {
+        "duration_seconds": 0.9969468849994882,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 2.795813806998922,
+        "stage": "source"
+      },
+      {
+        "duration_seconds": 0.09781848800048465,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.8533393350007827,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.12431200700120826,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.13546495599985064,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.13707954399978917,
+        "stage": "policy"
+      }
+    ],
+    "total_seconds": 5.3752341640010854
+  },
+  {
+    "caught_stage": "source",
+    "commit": "1ab1c63bf0557f551859fba93afb3a21eebdb04c",
+    "detected": true,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "deny",
+    "kind": "committed_secret",
+    "method": "securesphere",
+    "observed_at": "2026-12-07T15:15:30.864400+00:00",
+    "outcome": "security_detected",
+    "raw_record": "final-phase1-20261207-v2/committed_secret/4/securesphere/record.json",
+    "reason_codes": [
+      "artifact_signatures_not_verified",
+      "failed_stage:build",
+      "failed_stage:container",
+      "failed_stage:signing",
+      "failed_stage:source",
+      "image_artifact_binding_missing",
+      "invalid_container_counts",
+      "missing_evidence:dependency",
+      "missing_evidence:sbom"
+    ],
+    "replicate": 4,
+    "run_id": "run-4cab235cf031",
+    "scenario": "committed_secret",
+    "scope": "real six-stage verification and database-backed admission policy; no Kubernetes request or runtime event",
+    "stage_timings": [
+      {
+        "duration_seconds": 0.9915506960005587,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 2.9794352500011883,
+        "stage": "source"
+      },
+      {
+        "duration_seconds": 0.14611937699919508,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.9142086780011596,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.1459314549992996,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.14233975000024657,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.13526323500082071,
+        "stage": "policy"
+      }
+    ],
+    "total_seconds": 5.708044453000184
+  },
+  {
+    "caught_stage": "",
+    "commit": "1ab1c63bf0557f551859fba93afb3a21eebdb04c",
+    "detected": false,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "not_configured",
+    "kind": "committed_secret",
+    "method": "baseline",
+    "observed_at": "2026-12-07T15:15:40.002403+00:00",
+    "outcome": "completed",
+    "raw_record": "final-phase1-20261207-v2/committed_secret/4/baseline/record.json",
+    "reason_codes": [],
+    "replicate": 4,
+    "scenario": "committed_secret",
+    "scope": "checkout/install/test/build/image assembly only; no security or admission verifier configured",
+    "stage_timings": [
+      {
+        "duration_seconds": 3.8261757279997255,
+        "stage": "checkout"
+      },
+      {
+        "duration_seconds": 2.3819361030000437,
+        "stage": "build_profile"
+      },
+      {
+        "duration_seconds": 0.783827145000032,
+        "stage": "profile_detail:build"
+      },
+      {
+        "duration_seconds": 0.7145969889988919,
+        "stage": "profile_detail:install"
+      },
+      {
+        "duration_seconds": 0.1111186109992559,
+        "stage": "profile_detail:test"
+      },
+      {
+        "duration_seconds": 1.5651271520000591,
+        "stage": "container_build"
+      },
+      {
+        "duration_seconds": 0.40726554399952875,
+        "stage": "cleanup"
+      }
+    ],
+    "total_seconds": 9.071847990000606
+  },
+  {
+    "caught_stage": "",
+    "commit": "1ab1c63bf0557f551859fba93afb3a21eebdb04c",
+    "detected": false,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "not_configured",
+    "kind": "committed_secret",
+    "method": "baseline",
+    "observed_at": "2026-12-07T15:15:48.881812+00:00",
+    "outcome": "completed",
+    "raw_record": "final-phase1-20261207-v2/committed_secret/5/baseline/record.json",
+    "reason_codes": [],
+    "replicate": 5,
+    "scenario": "committed_secret",
+    "scope": "checkout/install/test/build/image assembly only; no security or admission verifier configured",
+    "stage_timings": [
+      {
+        "duration_seconds": 3.9135553820015048,
+        "stage": "checkout"
+      },
+      {
+        "duration_seconds": 2.3901815560002433,
+        "stage": "build_profile"
+      },
+      {
+        "duration_seconds": 0.8258506959991792,
+        "stage": "profile_detail:build"
+      },
+      {
+        "duration_seconds": 0.7106447320002189,
+        "stage": "profile_detail:install"
+      },
+      {
+        "duration_seconds": 0.13524081900141027,
+        "stage": "profile_detail:test"
+      },
+      {
+        "duration_seconds": 1.3073666760010383,
+        "stage": "container_build"
+      },
+      {
+        "duration_seconds": 0.3471688650006399,
+        "stage": "cleanup"
+      }
+    ],
+    "total_seconds": 8.806048292000924
+  },
+  {
+    "caught_stage": "source",
+    "commit": "1ab1c63bf0557f551859fba93afb3a21eebdb04c",
+    "detected": true,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "deny",
+    "kind": "committed_secret",
+    "method": "securesphere",
+    "observed_at": "2026-12-07T15:15:55.186703+00:00",
+    "outcome": "security_detected",
+    "raw_record": "final-phase1-20261207-v2/committed_secret/5/securesphere/record.json",
+    "reason_codes": [
+      "artifact_signatures_not_verified",
+      "failed_stage:build",
+      "failed_stage:container",
+      "failed_stage:signing",
+      "failed_stage:source",
+      "image_artifact_binding_missing",
+      "invalid_container_counts",
+      "missing_evidence:dependency",
+      "missing_evidence:sbom"
+    ],
+    "replicate": 5,
+    "run_id": "run-7c1d552cf31c",
+    "scenario": "committed_secret",
+    "scope": "real six-stage verification and database-backed admission policy; no Kubernetes request or runtime event",
+    "stage_timings": [
+      {
+        "duration_seconds": 0.9137687829988863,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 3.5635136620003323,
+        "stage": "source"
+      },
+      {
+        "duration_seconds": 0.14087764999931096,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.9290548469998612,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.1593634889995883,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.12881809400096245,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.14756185299847857,
+        "stage": "policy"
+      }
+    ],
+    "total_seconds": 6.240596406001714
+  },
+  {
+    "caught_stage": "",
+    "commit": "4296595c9486c8edf7d720e889d84f2367e67cbf",
+    "detected": false,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "not_configured",
+    "kind": "vulnerable_dependency",
+    "method": "baseline",
+    "observed_at": "2026-12-07T15:16:04.139652+00:00",
+    "outcome": "completed",
+    "raw_record": "final-phase1-20261207-v2/vulnerable_dependency/1/baseline/record.json",
+    "reason_codes": [],
+    "replicate": 1,
+    "scenario": "vulnerable_dependency",
+    "scope": "checkout/install/test/build/image assembly only; no security or admission verifier configured",
+    "stage_timings": [
+      {
+        "duration_seconds": 3.8547042200007127,
+        "stage": "checkout"
+      },
+      {
+        "duration_seconds": 2.4269153449986334,
+        "stage": "build_profile"
+      },
+      {
+        "duration_seconds": 0.7920575309999549,
+        "stage": "profile_detail:build"
+      },
+      {
+        "duration_seconds": 0.800399046000166,
+        "stage": "profile_detail:install"
+      },
+      {
+        "duration_seconds": 0.11747358299908228,
+        "stage": "profile_detail:test"
+      },
+      {
+        "duration_seconds": 1.3473484669993923,
+        "stage": "container_build"
+      },
+      {
+        "duration_seconds": 0.37350250400049845,
+        "stage": "cleanup"
+      }
+    ],
+    "total_seconds": 8.853024572999857
+  },
+  {
+    "caught_stage": "dependency",
+    "commit": "4296595c9486c8edf7d720e889d84f2367e67cbf",
+    "detected": true,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "deny",
+    "kind": "vulnerable_dependency",
+    "method": "securesphere",
+    "observed_at": "2026-12-07T15:16:14.851421+00:00",
+    "outcome": "security_detected",
+    "raw_record": "final-phase1-20261207-v2/vulnerable_dependency/1/securesphere/record.json",
+    "reason_codes": [
+      "artifact_signatures_not_verified",
+      "failed_stage:build",
+      "failed_stage:container",
+      "failed_stage:dependency",
+      "failed_stage:signing",
+      "image_artifact_binding_missing",
+      "invalid_container_counts",
+      "missing_evidence:sbom"
+    ],
+    "replicate": 1,
+    "run_id": "run-661b22c79c40",
+    "scenario": "vulnerable_dependency",
+    "scope": "real six-stage verification and database-backed admission policy; no Kubernetes request or runtime event",
+    "stage_timings": [
+      {
+        "duration_seconds": 0.8847984730000462,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 3.233594979001282,
+        "stage": "source"
+      },
+      {
+        "duration_seconds": 0.14926218199980212,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 5.087027273999411,
+        "stage": "dependency"
+      },
+      {
+        "duration_seconds": 0.10250412200002756,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.5785767639990809,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.1098212249999051,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.1296083119996183,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.11435343999983161,
+        "stage": "policy"
+      }
+    ],
+    "total_seconds": 10.642128634999608
+  },
+  {
+    "caught_stage": "dependency",
+    "commit": "4296595c9486c8edf7d720e889d84f2367e67cbf",
+    "detected": true,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "deny",
+    "kind": "vulnerable_dependency",
+    "method": "securesphere",
+    "observed_at": "2026-12-07T15:16:22.195030+00:00",
+    "outcome": "security_detected",
+    "raw_record": "final-phase1-20261207-v2/vulnerable_dependency/2/securesphere/record.json",
+    "reason_codes": [
+      "artifact_signatures_not_verified",
+      "failed_stage:build",
+      "failed_stage:container",
+      "failed_stage:dependency",
+      "failed_stage:signing",
+      "image_artifact_binding_missing",
+      "invalid_container_counts",
+      "missing_evidence:sbom"
+    ],
+    "replicate": 2,
+    "run_id": "run-e529407a4ec0",
+    "scenario": "vulnerable_dependency",
+    "scope": "real six-stage verification and database-backed admission policy; no Kubernetes request or runtime event",
+    "stage_timings": [
+      {
+        "duration_seconds": 0.7281185479987471,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 3.069513301999905,
+        "stage": "source"
+      },
+      {
+        "duration_seconds": 0.1277639959989756,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 2.1008025339997403,
+        "stage": "dependency"
+      },
+      {
+        "duration_seconds": 0.1078880589993787,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.49890503999995417,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.1259420879996469,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.10214870900017559,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.1169823459986219,
+        "stage": "policy"
+      }
+    ],
+    "total_seconds": 7.279826231000698
+  },
+  {
+    "caught_stage": "",
+    "commit": "4296595c9486c8edf7d720e889d84f2367e67cbf",
+    "detected": false,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "not_configured",
+    "kind": "vulnerable_dependency",
+    "method": "baseline",
+    "observed_at": "2026-12-07T15:16:30.255220+00:00",
+    "outcome": "completed",
+    "raw_record": "final-phase1-20261207-v2/vulnerable_dependency/2/baseline/record.json",
+    "reason_codes": [],
+    "replicate": 2,
+    "scenario": "vulnerable_dependency",
+    "scope": "checkout/install/test/build/image assembly only; no security or admission verifier configured",
+    "stage_timings": [
+      {
+        "duration_seconds": 3.0718100009999034,
+        "stage": "checkout"
+      },
+      {
+        "duration_seconds": 2.3983702109999285,
+        "stage": "build_profile"
+      },
+      {
+        "duration_seconds": 0.7702965709995624,
+        "stage": "profile_detail:build"
+      },
+      {
+        "duration_seconds": 0.7530259220002335,
+        "stage": "profile_detail:install"
+      },
+      {
+        "duration_seconds": 0.1127989799988427,
+        "stage": "profile_detail:test"
+      },
+      {
+        "duration_seconds": 1.3269856090009853,
+        "stage": "container_build"
+      },
+      {
+        "duration_seconds": 0.35403030299858074,
+        "stage": "cleanup"
+      }
+    ],
+    "total_seconds": 8.016641029000311
+  },
+  {
+    "caught_stage": "",
+    "commit": "4296595c9486c8edf7d720e889d84f2367e67cbf",
+    "detected": false,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "not_configured",
+    "kind": "vulnerable_dependency",
+    "method": "baseline",
+    "observed_at": "2026-12-07T15:16:38.981714+00:00",
+    "outcome": "completed",
+    "raw_record": "final-phase1-20261207-v2/vulnerable_dependency/3/baseline/record.json",
+    "reason_codes": [],
+    "replicate": 3,
+    "scenario": "vulnerable_dependency",
+    "scope": "checkout/install/test/build/image assembly only; no security or admission verifier configured",
+    "stage_timings": [
+      {
+        "duration_seconds": 3.7365321310007857,
+        "stage": "checkout"
+      },
+      {
+        "duration_seconds": 2.3232532210004138,
+        "stage": "build_profile"
+      },
+      {
+        "duration_seconds": 0.7706246730012936,
+        "stage": "profile_detail:build"
+      },
+      {
+        "duration_seconds": 0.7414511499991931,
+        "stage": "profile_detail:install"
+      },
+      {
+        "duration_seconds": 0.11871953899935761,
+        "stage": "profile_detail:test"
+      },
+      {
+        "duration_seconds": 1.350885092999306,
+        "stage": "container_build"
+      },
+      {
+        "duration_seconds": 0.34067195699935837,
+        "stage": "cleanup"
+      }
+    ],
+    "total_seconds": 8.63458563599852
+  },
+  {
+    "caught_stage": "dependency",
+    "commit": "4296595c9486c8edf7d720e889d84f2367e67cbf",
+    "detected": true,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "deny",
+    "kind": "vulnerable_dependency",
+    "method": "securesphere",
+    "observed_at": "2026-12-07T15:16:46.123457+00:00",
+    "outcome": "security_detected",
+    "raw_record": "final-phase1-20261207-v2/vulnerable_dependency/3/securesphere/record.json",
+    "reason_codes": [
+      "artifact_signatures_not_verified",
+      "failed_stage:build",
+      "failed_stage:container",
+      "failed_stage:dependency",
+      "failed_stage:signing",
+      "image_artifact_binding_missing",
+      "invalid_container_counts",
+      "missing_evidence:sbom"
+    ],
+    "replicate": 3,
+    "run_id": "run-8ccdfe121df2",
+    "scenario": "vulnerable_dependency",
+    "scope": "real six-stage verification and database-backed admission policy; no Kubernetes request or runtime event",
+    "stage_timings": [
+      {
+        "duration_seconds": 0.8886084480000136,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 2.441734271998939,
+        "stage": "source"
+      },
+      {
+        "duration_seconds": 0.10539204300039273,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 2.443031799999517,
+        "stage": "dependency"
+      },
+      {
+        "duration_seconds": 0.0897408879991417,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.5619342549998692,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.09073216099932324,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.09286237100059225,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.1175982959994144,
+        "stage": "policy"
+      }
+    ],
+    "total_seconds": 7.062397409999903
+  },
+  {
+    "caught_stage": "dependency",
+    "commit": "4296595c9486c8edf7d720e889d84f2367e67cbf",
+    "detected": true,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "deny",
+    "kind": "vulnerable_dependency",
+    "method": "securesphere",
+    "observed_at": "2026-12-07T15:16:53.752174+00:00",
+    "outcome": "security_detected",
+    "raw_record": "final-phase1-20261207-v2/vulnerable_dependency/4/securesphere/record.json",
+    "reason_codes": [
+      "artifact_signatures_not_verified",
+      "failed_stage:build",
+      "failed_stage:container",
+      "failed_stage:dependency",
+      "failed_stage:signing",
+      "image_artifact_binding_missing",
+      "invalid_container_counts",
+      "missing_evidence:sbom"
+    ],
+    "replicate": 4,
+    "run_id": "run-f085a4135ca4",
+    "scenario": "vulnerable_dependency",
+    "scope": "real six-stage verification and database-backed admission policy; no Kubernetes request or runtime event",
+    "stage_timings": [
+      {
+        "duration_seconds": 0.5522737080009392,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 3.168619072999718,
+        "stage": "source"
+      },
+      {
+        "duration_seconds": 0.14744267400055833,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 2.506178113000715,
+        "stage": "dependency"
+      },
+      {
+        "duration_seconds": 0.10145966900017811,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.5904683110002225,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.09130418499989901,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.09349524900062534,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.08976388700102689,
+        "stage": "policy"
+      }
+    ],
+    "total_seconds": 7.568379592001293
+  },
+  {
+    "caught_stage": "",
+    "commit": "4296595c9486c8edf7d720e889d84f2367e67cbf",
+    "detected": false,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "not_configured",
+    "kind": "vulnerable_dependency",
+    "method": "baseline",
+    "observed_at": "2026-12-07T15:17:02.226296+00:00",
+    "outcome": "completed",
+    "raw_record": "final-phase1-20261207-v2/vulnerable_dependency/4/baseline/record.json",
+    "reason_codes": [],
+    "replicate": 4,
+    "scenario": "vulnerable_dependency",
+    "scope": "checkout/install/test/build/image assembly only; no security or admission verifier configured",
+    "stage_timings": [
+      {
+        "duration_seconds": 2.5492514630004734,
+        "stage": "checkout"
+      },
+      {
+        "duration_seconds": 2.8328458800006047,
+        "stage": "build_profile"
+      },
+      {
+        "duration_seconds": 1.0011109759998362,
+        "stage": "profile_detail:build"
+      },
+      {
+        "duration_seconds": 0.9488930949992209,
+        "stage": "profile_detail:install"
+      },
+      {
+        "duration_seconds": 0.12371824699948775,
+        "stage": "profile_detail:test"
+      },
+      {
+        "duration_seconds": 1.5733781129983981,
+        "stage": "container_build"
+      },
+      {
+        "duration_seconds": 0.5863398390010843,
+        "stage": "cleanup"
+      }
+    ],
+    "total_seconds": 8.422704345999591
+  },
+  {
+    "caught_stage": "",
+    "commit": "4296595c9486c8edf7d720e889d84f2367e67cbf",
+    "detected": false,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "not_configured",
+    "kind": "vulnerable_dependency",
+    "method": "baseline",
+    "observed_at": "2026-12-07T15:17:16.042018+00:00",
+    "outcome": "completed",
+    "raw_record": "final-phase1-20261207-v2/vulnerable_dependency/5/baseline/record.json",
+    "reason_codes": [],
+    "replicate": 5,
+    "scenario": "vulnerable_dependency",
+    "scope": "checkout/install/test/build/image assembly only; no security or admission verifier configured",
+    "stage_timings": [
+      {
+        "duration_seconds": 8.072925992000819,
+        "stage": "checkout"
+      },
+      {
+        "duration_seconds": 2.7726953540004615,
+        "stage": "build_profile"
+      },
+      {
+        "duration_seconds": 0.8924824179994175,
+        "stage": "profile_detail:build"
+      },
+      {
+        "duration_seconds": 0.7813385330009623,
+        "stage": "profile_detail:install"
+      },
+      {
+        "duration_seconds": 0.134652382999775,
+        "stage": "profile_detail:test"
+      },
+      {
+        "duration_seconds": 1.427381843999683,
+        "stage": "container_build"
+      },
+      {
+        "duration_seconds": 0.46301349100031075,
+        "stage": "cleanup"
+      }
+    ],
+    "total_seconds": 13.657236093000392
+  },
+  {
+    "caught_stage": "dependency",
+    "commit": "4296595c9486c8edf7d720e889d84f2367e67cbf",
+    "detected": true,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "deny",
+    "kind": "vulnerable_dependency",
+    "method": "securesphere",
+    "observed_at": "2026-12-07T15:17:24.022813+00:00",
+    "outcome": "security_detected",
+    "raw_record": "final-phase1-20261207-v2/vulnerable_dependency/5/securesphere/record.json",
+    "reason_codes": [
+      "artifact_signatures_not_verified",
+      "failed_stage:build",
+      "failed_stage:container",
+      "failed_stage:dependency",
+      "failed_stage:signing",
+      "image_artifact_binding_missing",
+      "invalid_container_counts",
+      "missing_evidence:sbom"
+    ],
+    "replicate": 5,
+    "run_id": "run-1ef640effa9a",
+    "scenario": "vulnerable_dependency",
+    "scope": "real six-stage verification and database-backed admission policy; no Kubernetes request or runtime event",
+    "stage_timings": [
+      {
+        "duration_seconds": 1.0221183150006254,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 3.2118662869997934,
+        "stage": "source"
+      },
+      {
+        "duration_seconds": 0.13964772200051812,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 2.0959765989991865,
+        "stage": "dependency"
+      },
+      {
+        "duration_seconds": 0.10447798799941665,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.6501990270007809,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.10087672800000291,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.10241605400005938,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.10750274000019999,
+        "stage": "policy"
+      }
+    ],
+    "total_seconds": 7.790446754999721
+  },
+  {
+    "caught_stage": "",
+    "commit": "736207dc0f5f579b52199fdc8c8bd89274231442",
+    "detected": false,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "not_configured",
+    "kind": "unpinned_requirements",
+    "method": "baseline",
+    "observed_at": "2026-12-07T15:17:31.960185+00:00",
+    "outcome": "completed",
+    "raw_record": "final-phase1-20261207-v2/unpinned_requirements/1/baseline/record.json",
+    "reason_codes": [],
+    "replicate": 1,
+    "scenario": "unpinned_requirements",
+    "scope": "checkout/install/test/build/image assembly only; no security or admission verifier configured",
+    "stage_timings": [
+      {
+        "duration_seconds": 2.698509116000423,
+        "stage": "checkout"
+      },
+      {
+        "duration_seconds": 2.5506793149997975,
+        "stage": "build_profile"
+      },
+      {
+        "duration_seconds": 0.8332929819989658,
+        "stage": "profile_detail:build"
+      },
+      {
+        "duration_seconds": 0.8353904499999771,
+        "stage": "profile_detail:install"
+      },
+      {
+        "duration_seconds": 0.13073375600106374,
+        "stage": "profile_detail:test"
+      },
+      {
+        "duration_seconds": 1.4271279250006046,
+        "stage": "container_build"
+      },
+      {
+        "duration_seconds": 0.35257158300009905,
+        "stage": "cleanup"
+      }
+    ],
+    "total_seconds": 7.855139125000278
+  },
+  {
+    "caught_stage": "input_validation",
+    "commit": "736207dc0f5f579b52199fdc8c8bd89274231442",
+    "detected": true,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "input_rejected",
+    "kind": "unpinned_requirements",
+    "method": "securesphere",
+    "observed_at": "2026-12-07T15:17:32.805755+00:00",
+    "outcome": "security_detected",
+    "raw_record": "final-phase1-20261207-v2/unpinned_requirements/1/securesphere/record.json",
+    "reason_codes": [
+      "PipelineExecutionError",
+      "SBOMVerificationError"
+    ],
+    "replicate": 1,
+    "run_id": "",
+    "scenario": "unpinned_requirements",
+    "scope": "real six-stage verification and database-backed admission policy; no Kubernetes request or runtime event",
+    "stage_timings": [
+      {
+        "duration_seconds": 0.700840066998353,
+        "stage": "input_validation"
+      }
+    ],
+    "total_seconds": 0.7536064460000489
+  },
+  {
+    "caught_stage": "input_validation",
+    "commit": "736207dc0f5f579b52199fdc8c8bd89274231442",
+    "detected": true,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "input_rejected",
+    "kind": "unpinned_requirements",
+    "method": "securesphere",
+    "observed_at": "2026-12-07T15:17:33.592250+00:00",
+    "outcome": "security_detected",
+    "raw_record": "final-phase1-20261207-v2/unpinned_requirements/2/securesphere/record.json",
+    "reason_codes": [
+      "PipelineExecutionError",
+      "SBOMVerificationError"
+    ],
+    "replicate": 2,
+    "run_id": "",
+    "scenario": "unpinned_requirements",
+    "scope": "real six-stage verification and database-backed admission policy; no Kubernetes request or runtime event",
+    "stage_timings": [
+      {
+        "duration_seconds": 0.6241558250003436,
+        "stage": "input_validation"
+      }
+    ],
+    "total_seconds": 0.6812652179996803
+  },
+  {
+    "caught_stage": "",
+    "commit": "736207dc0f5f579b52199fdc8c8bd89274231442",
+    "detected": false,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "not_configured",
+    "kind": "unpinned_requirements",
+    "method": "baseline",
+    "observed_at": "2026-12-07T15:17:42.662326+00:00",
+    "outcome": "completed",
+    "raw_record": "final-phase1-20261207-v2/unpinned_requirements/2/baseline/record.json",
+    "reason_codes": [],
+    "replicate": 2,
+    "scenario": "unpinned_requirements",
+    "scope": "checkout/install/test/build/image assembly only; no security or admission verifier configured",
+    "stage_timings": [
+      {
+        "duration_seconds": 4.28258461599944,
+        "stage": "checkout"
+      },
+      {
+        "duration_seconds": 2.1643417559989757,
+        "stage": "build_profile"
+      },
+      {
+        "duration_seconds": 0.7264462220009591,
+        "stage": "profile_detail:build"
+      },
+      {
+        "duration_seconds": 0.6571946869989915,
+        "stage": "profile_detail:install"
+      },
+      {
+        "duration_seconds": 0.10332649700103502,
+        "stage": "profile_detail:test"
+      },
+      {
+        "duration_seconds": 1.330501999000262,
+        "stage": "container_build"
+      },
+      {
+        "duration_seconds": 0.34816836699974374,
+        "stage": "cleanup"
+      }
+    ],
+    "total_seconds": 8.995326430000205
+  },
+  {
+    "caught_stage": "",
+    "commit": "736207dc0f5f579b52199fdc8c8bd89274231442",
+    "detected": false,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "not_configured",
+    "kind": "unpinned_requirements",
+    "method": "baseline",
+    "observed_at": "2026-12-07T15:17:51.424931+00:00",
+    "outcome": "completed",
+    "raw_record": "final-phase1-20261207-v2/unpinned_requirements/3/baseline/record.json",
+    "reason_codes": [],
+    "replicate": 3,
+    "scenario": "unpinned_requirements",
+    "scope": "checkout/install/test/build/image assembly only; no security or admission verifier configured",
+    "stage_timings": [
+      {
+        "duration_seconds": 3.7431069199992635,
+        "stage": "checkout"
+      },
+      {
+        "duration_seconds": 2.2020368249995954,
+        "stage": "build_profile"
+      },
+      {
+        "duration_seconds": 0.7230186839988164,
+        "stage": "profile_detail:build"
+      },
+      {
+        "duration_seconds": 0.7219562139998743,
+        "stage": "profile_detail:install"
+      },
+      {
+        "duration_seconds": 0.10802502300066408,
+        "stage": "profile_detail:test"
+      },
+      {
+        "duration_seconds": 1.3470972659997642,
+        "stage": "container_build"
+      },
+      {
+        "duration_seconds": 0.38096472400138737,
+        "stage": "cleanup"
+      }
+    ],
+    "total_seconds": 8.68452435799918
+  },
+  {
+    "caught_stage": "input_validation",
+    "commit": "736207dc0f5f579b52199fdc8c8bd89274231442",
+    "detected": true,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "input_rejected",
+    "kind": "unpinned_requirements",
+    "method": "securesphere",
+    "observed_at": "2026-12-07T15:17:52.232698+00:00",
+    "outcome": "security_detected",
+    "raw_record": "final-phase1-20261207-v2/unpinned_requirements/3/securesphere/record.json",
+    "reason_codes": [
+      "PipelineExecutionError",
+      "SBOMVerificationError"
+    ],
+    "replicate": 3,
+    "run_id": "",
+    "scenario": "unpinned_requirements",
+    "scope": "real six-stage verification and database-backed admission policy; no Kubernetes request or runtime event",
+    "stage_timings": [
+      {
+        "duration_seconds": 0.6587662910005747,
+        "stage": "input_validation"
+      }
+    ],
+    "total_seconds": 0.7020456440004637
+  },
+  {
+    "caught_stage": "input_validation",
+    "commit": "736207dc0f5f579b52199fdc8c8bd89274231442",
+    "detected": true,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "input_rejected",
+    "kind": "unpinned_requirements",
+    "method": "securesphere",
+    "observed_at": "2026-12-07T15:17:52.999357+00:00",
+    "outcome": "security_detected",
+    "raw_record": "final-phase1-20261207-v2/unpinned_requirements/4/securesphere/record.json",
+    "reason_codes": [
+      "PipelineExecutionError",
+      "SBOMVerificationError"
+    ],
+    "replicate": 4,
+    "run_id": "",
+    "scenario": "unpinned_requirements",
+    "scope": "real six-stage verification and database-backed admission policy; no Kubernetes request or runtime event",
+    "stage_timings": [
+      {
+        "duration_seconds": 0.6443925269995816,
+        "stage": "input_validation"
+      }
+    ],
+    "total_seconds": 0.6845323970010213
+  },
+  {
+    "caught_stage": "",
+    "commit": "736207dc0f5f579b52199fdc8c8bd89274231442",
+    "detected": false,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "not_configured",
+    "kind": "unpinned_requirements",
+    "method": "baseline",
+    "observed_at": "2026-12-07T15:18:01.892080+00:00",
+    "outcome": "completed",
+    "raw_record": "final-phase1-20261207-v2/unpinned_requirements/4/baseline/record.json",
+    "reason_codes": [],
+    "replicate": 4,
+    "scenario": "unpinned_requirements",
+    "scope": "checkout/install/test/build/image assembly only; no security or admission verifier configured",
+    "stage_timings": [
+      {
+        "duration_seconds": 3.8580744980008603,
+        "stage": "checkout"
+      },
+      {
+        "duration_seconds": 2.2982498849996773,
+        "stage": "build_profile"
+      },
+      {
+        "duration_seconds": 0.7677360039997438,
+        "stage": "profile_detail:build"
+      },
+      {
+        "duration_seconds": 0.7199114119994192,
+        "stage": "profile_detail:install"
+      },
+      {
+        "duration_seconds": 0.10233372699985921,
+        "stage": "profile_detail:test"
+      },
+      {
+        "duration_seconds": 1.2954880239994964,
+        "stage": "container_build"
+      },
+      {
+        "duration_seconds": 0.36309865900148,
+        "stage": "cleanup"
+      }
+    ],
+    "total_seconds": 8.82438562599964
+  },
+  {
+    "caught_stage": "",
+    "commit": "736207dc0f5f579b52199fdc8c8bd89274231442",
+    "detected": false,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "not_configured",
+    "kind": "unpinned_requirements",
+    "method": "baseline",
+    "observed_at": "2026-12-07T15:18:10.679555+00:00",
+    "outcome": "completed",
+    "raw_record": "final-phase1-20261207-v2/unpinned_requirements/5/baseline/record.json",
+    "reason_codes": [],
+    "replicate": 5,
+    "scenario": "unpinned_requirements",
+    "scope": "checkout/install/test/build/image assembly only; no security or admission verifier configured",
+    "stage_timings": [
+      {
+        "duration_seconds": 3.920836445000532,
+        "stage": "checkout"
+      },
+      {
+        "duration_seconds": 2.2574670640005934,
+        "stage": "build_profile"
+      },
+      {
+        "duration_seconds": 0.7733643649989972,
+        "stage": "profile_detail:build"
+      },
+      {
+        "duration_seconds": 0.687299264000103,
+        "stage": "profile_detail:install"
+      },
+      {
+        "duration_seconds": 0.11017016599907947,
+        "stage": "profile_detail:test"
+      },
+      {
+        "duration_seconds": 1.286608927000998,
+        "stage": "container_build"
+      },
+      {
+        "duration_seconds": 0.3551711259988224,
+        "stage": "cleanup"
+      }
+    ],
+    "total_seconds": 8.664500054999735
+  },
+  {
+    "caught_stage": "input_validation",
+    "commit": "736207dc0f5f579b52199fdc8c8bd89274231442",
+    "detected": true,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "input_rejected",
+    "kind": "unpinned_requirements",
+    "method": "securesphere",
+    "observed_at": "2026-12-07T15:18:11.427235+00:00",
+    "outcome": "security_detected",
+    "raw_record": "final-phase1-20261207-v2/unpinned_requirements/5/securesphere/record.json",
+    "reason_codes": [
+      "PipelineExecutionError",
+      "SBOMVerificationError"
+    ],
+    "replicate": 5,
+    "run_id": "",
+    "scenario": "unpinned_requirements",
+    "scope": "real six-stage verification and database-backed admission policy; no Kubernetes request or runtime event",
+    "stage_timings": [
+      {
+        "duration_seconds": 0.6428133560002607,
+        "stage": "input_validation"
+      }
+    ],
+    "total_seconds": 0.6772978779990808
+  },
+  {
+    "caught_stage": "",
+    "commit": "e216e649e16300acdedb8a6724ed10a6fa61eaee",
+    "detected": false,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "not_configured",
+    "kind": "tampered_artifact",
+    "method": "baseline",
+    "observed_at": "2026-12-07T15:18:20.434074+00:00",
+    "outcome": "completed",
+    "raw_record": "final-phase1-20261207-v2/tampered_artifact/1/baseline/record.json",
+    "reason_codes": [],
+    "replicate": 1,
+    "scenario": "tampered_artifact",
+    "scope": "checkout/install/test/build/image assembly only; no security or admission verifier configured",
+    "stage_timings": [
+      {
+        "duration_seconds": 3.9223780339998484,
+        "stage": "checkout"
+      },
+      {
+        "duration_seconds": 2.295136303999243,
+        "stage": "build_profile"
+      },
+      {
+        "duration_seconds": 0.7733901829997194,
+        "stage": "profile_detail:build"
+      },
+      {
+        "duration_seconds": 0.6921801309999864,
+        "stage": "profile_detail:install"
+      },
+      {
+        "duration_seconds": 0.10358158199960599,
+        "stage": "profile_detail:test"
+      },
+      {
+        "duration_seconds": 1.3373741499999596,
+        "stage": "container_build"
+      },
+      {
+        "duration_seconds": 0.3716533789993264,
+        "stage": "cleanup"
+      }
+    ],
+    "total_seconds": 8.910728942999413
+  },
+  {
+    "caught_stage": "signing",
+    "classification_correction": {
+      "native_rejection_reason": "artifact_size_mismatch",
+      "original_caught_stage": "",
+      "original_detected": null,
+      "original_outcome": "operational_error",
+      "reason": "Native size/digest binding rejection was not recognized by the former evaluator classifier."
+    },
+    "classification_revision": "artifact-integrity-accounting-v1",
+    "commit": "e216e649e16300acdedb8a6724ed10a6fa61eaee",
+    "detected": true,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "deny",
+    "kind": "tampered_artifact",
+    "method": "securesphere",
+    "observed_at": "2026-12-07T15:18:38.502837+00:00",
+    "original_record": "final-phase1-20261207-v2/tampered_artifact/1/securesphere/record.json",
+    "original_record_sha256": "69c6e4b6dc8dc4f315e97cb90bb6e7dec7dabd417fe7a84a0b851b8aef0cf6a8",
+    "outcome": "security_detected",
+    "raw_record": "final-phase1-20261207-v2/accounting-correction/tampered_artifact/1/securesphere/record.json",
+    "reason_codes": [
+      "artifact_signatures_not_verified",
+      "artifact_size_mismatch",
+      "failed_stage:container",
+      "failed_stage:signing",
+      "image_artifact_binding_missing",
+      "invalid_container_counts"
+    ],
+    "replicate": 1,
+    "run_id": "run-65f7345667a6",
+    "scenario": "tampered_artifact",
+    "scope": "real six-stage verification and database-backed admission policy; no Kubernetes request or runtime event",
+    "stage_timings": [
+      {
+        "duration_seconds": 0.9282510779994482,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 3.3664671700007602,
+        "stage": "source"
+      },
+      {
+        "duration_seconds": 0.15064212099969154,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 2.0290331249998417,
+        "stage": "dependency"
+      },
+      {
+        "duration_seconds": 0.17257890200016845,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 2.2104914920000738,
+        "stage": "sbom"
+      },
+      {
+        "duration_seconds": 0.14658439300001191,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.9096627859998989,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 3.5357033729997056,
+        "stage": "build"
+      },
+      {
+        "duration_seconds": 0.9540826369993738,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.15734140399945318,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.6934956860004604,
+        "stage": "signing"
+      },
+      {
+        "duration_seconds": 0.9745737230005034,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.1377041370014922,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.13840084999901592,
+        "stage": "policy"
+      }
+    ],
+    "total_seconds": 17.990089590000935
+  },
+  {
+    "caught_stage": "signing",
+    "classification_correction": {
+      "native_rejection_reason": "artifact_size_mismatch",
+      "original_caught_stage": "",
+      "original_detected": null,
+      "original_outcome": "operational_error",
+      "reason": "Native size/digest binding rejection was not recognized by the former evaluator classifier."
+    },
+    "classification_revision": "artifact-integrity-accounting-v1",
+    "commit": "e216e649e16300acdedb8a6724ed10a6fa61eaee",
+    "detected": true,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "deny",
+    "kind": "tampered_artifact",
+    "method": "securesphere",
+    "observed_at": "2026-12-07T15:18:53.360969+00:00",
+    "original_record": "final-phase1-20261207-v2/tampered_artifact/2/securesphere/record.json",
+    "original_record_sha256": "2c9404078865c970ff71192c341958c078c35667140ac43b99981a16a925b88f",
+    "outcome": "security_detected",
+    "raw_record": "final-phase1-20261207-v2/accounting-correction/tampered_artifact/2/securesphere/record.json",
+    "reason_codes": [
+      "artifact_signatures_not_verified",
+      "artifact_size_mismatch",
+      "failed_stage:container",
+      "failed_stage:signing",
+      "image_artifact_binding_missing",
+      "invalid_container_counts"
+    ],
+    "replicate": 2,
+    "run_id": "run-ab38e151cd97",
+    "scenario": "tampered_artifact",
+    "scope": "real six-stage verification and database-backed admission policy; no Kubernetes request or runtime event",
+    "stage_timings": [
+      {
+        "duration_seconds": 0.6840022619999218,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 2.9585631749996537,
+        "stage": "source"
+      },
+      {
+        "duration_seconds": 0.09369096099908347,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.1211688929997763,
+        "stage": "dependency"
+      },
+      {
+        "duration_seconds": 0.1029745300002105,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.7207163129987748,
+        "stage": "sbom"
+      },
+      {
+        "duration_seconds": 0.15823614799955976,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.6404232830009278,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 3.0412662429989723,
+        "stage": "build"
+      },
+      {
+        "duration_seconds": 0.9140680849995988,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.1574587730010535,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.617909492999388,
+        "stage": "signing"
+      },
+      {
+        "duration_seconds": 0.8144954519993917,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.13520168099967123,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.15736385899981542,
+        "stage": "policy"
+      }
+    ],
+    "total_seconds": 14.755254010999124
+  },
+  {
+    "caught_stage": "",
+    "commit": "e216e649e16300acdedb8a6724ed10a6fa61eaee",
+    "detected": false,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "not_configured",
+    "kind": "tampered_artifact",
+    "method": "baseline",
+    "observed_at": "2026-12-07T15:19:02.048997+00:00",
+    "outcome": "completed",
+    "raw_record": "final-phase1-20261207-v2/tampered_artifact/2/baseline/record.json",
+    "reason_codes": [],
+    "replicate": 2,
+    "scenario": "tampered_artifact",
+    "scope": "checkout/install/test/build/image assembly only; no security or admission verifier configured",
+    "stage_timings": [
+      {
+        "duration_seconds": 3.515890713999397,
+        "stage": "checkout"
+      },
+      {
+        "duration_seconds": 2.4412974839997332,
+        "stage": "build_profile"
+      },
+      {
+        "duration_seconds": 0.7973966009994911,
+        "stage": "profile_detail:build"
+      },
+      {
+        "duration_seconds": 0.8026404880001792,
+        "stage": "profile_detail:install"
+      },
+      {
+        "duration_seconds": 0.11142106099941884,
+        "stage": "profile_detail:test"
+      },
+      {
+        "duration_seconds": 1.3219471960001101,
+        "stage": "container_build"
+      },
+      {
+        "duration_seconds": 0.3777093380012957,
+        "stage": "cleanup"
+      }
+    ],
+    "total_seconds": 8.613380580000012
+  },
+  {
+    "caught_stage": "",
+    "commit": "e216e649e16300acdedb8a6724ed10a6fa61eaee",
+    "detected": false,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "not_configured",
+    "kind": "tampered_artifact",
+    "method": "baseline",
+    "observed_at": "2026-12-07T15:19:11.143727+00:00",
+    "outcome": "completed",
+    "raw_record": "final-phase1-20261207-v2/tampered_artifact/3/baseline/record.json",
+    "reason_codes": [],
+    "replicate": 3,
+    "scenario": "tampered_artifact",
+    "scope": "checkout/install/test/build/image assembly only; no security or admission verifier configured",
+    "stage_timings": [
+      {
+        "duration_seconds": 4.123343573999591,
+        "stage": "checkout"
+      },
+      {
+        "duration_seconds": 2.363011634000941,
+        "stage": "build_profile"
+      },
+      {
+        "duration_seconds": 0.7486921109994,
+        "stage": "profile_detail:build"
+      },
+      {
+        "duration_seconds": 0.7564350590000686,
+        "stage": "profile_detail:install"
+      },
+      {
+        "duration_seconds": 0.10268037599962554,
+        "stage": "profile_detail:test"
+      },
+      {
+        "duration_seconds": 1.240863693999927,
+        "stage": "container_build"
+      },
+      {
+        "duration_seconds": 0.35280848599904857,
+        "stage": "cleanup"
+      }
+    ],
+    "total_seconds": 8.996900944001027
+  },
+  {
+    "caught_stage": "signing",
+    "classification_correction": {
+      "native_rejection_reason": "artifact_size_mismatch",
+      "original_caught_stage": "",
+      "original_detected": null,
+      "original_outcome": "operational_error",
+      "reason": "Native size/digest binding rejection was not recognized by the former evaluator classifier."
+    },
+    "classification_revision": "artifact-integrity-accounting-v1",
+    "commit": "e216e649e16300acdedb8a6724ed10a6fa61eaee",
+    "detected": true,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "deny",
+    "kind": "tampered_artifact",
+    "method": "securesphere",
+    "observed_at": "2026-12-07T15:19:25.860063+00:00",
+    "original_record": "final-phase1-20261207-v2/tampered_artifact/3/securesphere/record.json",
+    "original_record_sha256": "195ebfe8788e0ed3f82f93a95407e09bfe7f028dbc6f9025ee812beacefc7129",
+    "outcome": "security_detected",
+    "raw_record": "final-phase1-20261207-v2/accounting-correction/tampered_artifact/3/securesphere/record.json",
+    "reason_codes": [
+      "artifact_signatures_not_verified",
+      "artifact_size_mismatch",
+      "failed_stage:container",
+      "failed_stage:signing",
+      "image_artifact_binding_missing",
+      "invalid_container_counts"
+    ],
+    "replicate": 3,
+    "run_id": "run-4cf2eb2779c1",
+    "scenario": "tampered_artifact",
+    "scope": "real six-stage verification and database-backed admission policy; no Kubernetes request or runtime event",
+    "stage_timings": [
+      {
+        "duration_seconds": 0.8270158949999313,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 2.7506985219988564,
+        "stage": "source"
+      },
+      {
+        "duration_seconds": 0.13836732399977336,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.6508525469998858,
+        "stage": "dependency"
+      },
+      {
+        "duration_seconds": 0.10919368200120516,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.5718069359991205,
+        "stage": "sbom"
+      },
+      {
+        "duration_seconds": 0.11652414099989983,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.4960419519993593,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 2.966879801999312,
+        "stage": "build"
+      },
+      {
+        "duration_seconds": 0.951093335999758,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.15037370299978647,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.5152730160007195,
+        "stage": "signing"
+      },
+      {
+        "duration_seconds": 0.6814638279993233,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.16813242500029446,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.1468503090000013,
+        "stage": "policy"
+      }
+    ],
+    "total_seconds": 14.630635968000206
+  },
+  {
+    "caught_stage": "signing",
+    "classification_correction": {
+      "native_rejection_reason": "artifact_size_mismatch",
+      "original_caught_stage": "",
+      "original_detected": null,
+      "original_outcome": "operational_error",
+      "reason": "Native size/digest binding rejection was not recognized by the former evaluator classifier."
+    },
+    "classification_revision": "artifact-integrity-accounting-v1",
+    "commit": "e216e649e16300acdedb8a6724ed10a6fa61eaee",
+    "detected": true,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "deny",
+    "kind": "tampered_artifact",
+    "method": "securesphere",
+    "observed_at": "2026-12-07T15:19:39.825959+00:00",
+    "original_record": "final-phase1-20261207-v2/tampered_artifact/4/securesphere/record.json",
+    "original_record_sha256": "6dfd3eb96a62d1d281caa1bc42de1aeb3cb9a84074b763758336f1ee37e22f6b",
+    "outcome": "security_detected",
+    "raw_record": "final-phase1-20261207-v2/accounting-correction/tampered_artifact/4/securesphere/record.json",
+    "reason_codes": [
+      "artifact_signatures_not_verified",
+      "artifact_size_mismatch",
+      "failed_stage:container",
+      "failed_stage:signing",
+      "image_artifact_binding_missing",
+      "invalid_container_counts"
+    ],
+    "replicate": 4,
+    "run_id": "run-afa5a7c5c68d",
+    "scenario": "tampered_artifact",
+    "scope": "real six-stage verification and database-backed admission policy; no Kubernetes request or runtime event",
+    "stage_timings": [
+      {
+        "duration_seconds": 0.6790678720008145,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 2.493658965000577,
+        "stage": "source"
+      },
+      {
+        "duration_seconds": 0.11467777799953183,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.3875156080011948,
+        "stage": "dependency"
+      },
+      {
+        "duration_seconds": 0.10908694200043101,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.5612438259995542,
+        "stage": "sbom"
+      },
+      {
+        "duration_seconds": 0.10207898900080181,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.5503125699997327,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 2.884271278000597,
+        "stage": "build"
+      },
+      {
+        "duration_seconds": 1.0106033379997825,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.1591878050003288,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.4019119740005408,
+        "stage": "signing"
+      },
+      {
+        "duration_seconds": 0.7706652180004312,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.1499886060009885,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.12002776299959805,
+        "stage": "policy"
+      }
+    ],
+    "total_seconds": 13.879818203000468
+  },
+  {
+    "caught_stage": "",
+    "commit": "e216e649e16300acdedb8a6724ed10a6fa61eaee",
+    "detected": false,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "not_configured",
+    "kind": "tampered_artifact",
+    "method": "baseline",
+    "observed_at": "2026-12-07T15:19:47.798731+00:00",
+    "outcome": "completed",
+    "raw_record": "final-phase1-20261207-v2/tampered_artifact/4/baseline/record.json",
+    "reason_codes": [],
+    "replicate": 4,
+    "scenario": "tampered_artifact",
+    "scope": "checkout/install/test/build/image assembly only; no security or admission verifier configured",
+    "stage_timings": [
+      {
+        "duration_seconds": 2.978178609000679,
+        "stage": "checkout"
+      },
+      {
+        "duration_seconds": 2.4499593489999825,
+        "stage": "build_profile"
+      },
+      {
+        "duration_seconds": 0.7983511999991606,
+        "stage": "profile_detail:build"
+      },
+      {
+        "duration_seconds": 0.7099203050001961,
+        "stage": "profile_detail:install"
+      },
+      {
+        "duration_seconds": 0.11577495600067778,
+        "stage": "profile_detail:test"
+      },
+      {
+        "duration_seconds": 1.3086157120014832,
+        "stage": "container_build"
+      },
+      {
+        "duration_seconds": 0.3584203320006054,
+        "stage": "cleanup"
+      }
+    ],
+    "total_seconds": 7.90470360099971
+  },
+  {
+    "caught_stage": "",
+    "commit": "e216e649e16300acdedb8a6724ed10a6fa61eaee",
+    "detected": false,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "not_configured",
+    "kind": "tampered_artifact",
+    "method": "baseline",
+    "observed_at": "2026-12-07T15:19:58.013389+00:00",
+    "outcome": "completed",
+    "raw_record": "final-phase1-20261207-v2/tampered_artifact/5/baseline/record.json",
+    "reason_codes": [],
+    "replicate": 5,
+    "scenario": "tampered_artifact",
+    "scope": "checkout/install/test/build/image assembly only; no security or admission verifier configured",
+    "stage_timings": [
+      {
+        "duration_seconds": 3.7023195790006866,
+        "stage": "checkout"
+      },
+      {
+        "duration_seconds": 2.7989794530003564,
+        "stage": "build_profile"
+      },
+      {
+        "duration_seconds": 1.0790662489998795,
+        "stage": "profile_detail:build"
+      },
+      {
+        "duration_seconds": 0.8050769019992003,
+        "stage": "profile_detail:install"
+      },
+      {
+        "duration_seconds": 0.19303509000019403,
+        "stage": "profile_detail:test"
+      },
+      {
+        "duration_seconds": 1.9979652149995673,
+        "stage": "container_build"
+      },
+      {
+        "duration_seconds": 0.7471941299991158,
+        "stage": "cleanup"
+      }
+    ],
+    "total_seconds": 10.102850183000555
+  },
+  {
+    "caught_stage": "signing",
+    "classification_correction": {
+      "native_rejection_reason": "artifact_size_mismatch",
+      "original_caught_stage": "",
+      "original_detected": null,
+      "original_outcome": "operational_error",
+      "reason": "Native size/digest binding rejection was not recognized by the former evaluator classifier."
+    },
+    "classification_revision": "artifact-integrity-accounting-v1",
+    "commit": "e216e649e16300acdedb8a6724ed10a6fa61eaee",
+    "detected": true,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "deny",
+    "kind": "tampered_artifact",
+    "method": "securesphere",
+    "observed_at": "2026-12-07T15:20:14.379707+00:00",
+    "original_record": "final-phase1-20261207-v2/tampered_artifact/5/securesphere/record.json",
+    "original_record_sha256": "1eac685924aaf3fa8341bcd8d939a4e1aac248fce168e944a047bf550aa864f6",
+    "outcome": "security_detected",
+    "raw_record": "final-phase1-20261207-v2/accounting-correction/tampered_artifact/5/securesphere/record.json",
+    "reason_codes": [
+      "artifact_signatures_not_verified",
+      "artifact_size_mismatch",
+      "failed_stage:container",
+      "failed_stage:signing",
+      "image_artifact_binding_missing",
+      "invalid_container_counts"
+    ],
+    "replicate": 5,
+    "run_id": "run-735d0ed58d23",
+    "scenario": "tampered_artifact",
+    "scope": "real six-stage verification and database-backed admission policy; no Kubernetes request or runtime event",
+    "stage_timings": [
+      {
+        "duration_seconds": 1.2220878260013706,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 3.1151385600005597,
+        "stage": "source"
+      },
+      {
+        "duration_seconds": 0.1409280839998246,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.3563425939992158,
+        "stage": "dependency"
+      },
+      {
+        "duration_seconds": 0.16629601400018146,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.9835107069993683,
+        "stage": "sbom"
+      },
+      {
+        "duration_seconds": 0.1268394430007902,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.7560215339999559,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 3.5973896979994606,
+        "stage": "build"
+      },
+      {
+        "duration_seconds": 0.8486659290010721,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.12853136400008225,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.3468818090004788,
+        "stage": "signing"
+      },
+      {
+        "duration_seconds": 0.773387322000417,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.1228903649989661,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.12095517699890479,
+        "stage": "policy"
+      }
+    ],
+    "total_seconds": 16.210915001000103
+  },
+  {
+    "caught_stage": "",
+    "commit": "e93b00da3f99f5ad0447bc2fd46c4ca083fee98e",
+    "detected": false,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "not_configured",
+    "kind": "vulnerable_image",
+    "method": "baseline",
+    "observed_at": "2026-12-07T15:20:22.738213+00:00",
+    "outcome": "completed",
+    "raw_record": "final-phase1-20261207-v2/vulnerable_image/1/baseline/record.json",
+    "reason_codes": [],
+    "replicate": 1,
+    "scenario": "vulnerable_image",
+    "scope": "checkout/install/test/build/image assembly only; no security or admission verifier configured",
+    "stage_timings": [
+      {
+        "duration_seconds": 3.1654682780008443,
+        "stage": "checkout"
+      },
+      {
+        "duration_seconds": 2.2516412810000475,
+        "stage": "build_profile"
+      },
+      {
+        "duration_seconds": 0.7737260570011131,
+        "stage": "profile_detail:build"
+      },
+      {
+        "duration_seconds": 0.734680063000269,
+        "stage": "profile_detail:install"
+      },
+      {
+        "duration_seconds": 0.11251256700052181,
+        "stage": "profile_detail:test"
+      },
+      {
+        "duration_seconds": 1.5715691699988383,
+        "stage": "container_build"
+      },
+      {
+        "duration_seconds": 0.4691500419994554,
+        "stage": "cleanup"
+      }
+    ],
+    "total_seconds": 8.278602448999663
+  },
+  {
+    "caught_stage": "container",
+    "commit": "e93b00da3f99f5ad0447bc2fd46c4ca083fee98e",
+    "detected": true,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "deny",
+    "kind": "vulnerable_image",
+    "method": "securesphere",
+    "observed_at": "2026-12-07T15:22:25.867818+00:00",
+    "outcome": "security_detected",
+    "raw_record": "final-phase1-20261207-v2/vulnerable_image/1/securesphere/record.json",
+    "reason_codes": [
+      "container_severity:CRITICAL",
+      "container_severity:HIGH",
+      "failed_stage:container"
+    ],
+    "replicate": 1,
+    "run_id": "run-3cb01d449aad",
+    "scenario": "vulnerable_image",
+    "scope": "real six-stage verification and database-backed admission policy; no Kubernetes request or runtime event",
+    "stage_timings": [
+      {
+        "duration_seconds": 1.069073410000783,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 3.6453734099995927,
+        "stage": "source"
+      },
+      {
+        "duration_seconds": 0.15200107399869012,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.612186402999214,
+        "stage": "dependency"
+      },
+      {
+        "duration_seconds": 0.14894935200027248,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.633415498999966,
+        "stage": "sbom"
+      },
+      {
+        "duration_seconds": 0.15825354699882155,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.9702255160009372,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 3.7256162369994854,
+        "stage": "build"
+      },
+      {
+        "duration_seconds": 0.9656748790002894,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.15918105700075103,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.352356419998614,
+        "stage": "signing"
+      },
+      {
+        "duration_seconds": 0.5828002889993513,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.15505384300013247,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 104.82796316999884,
+        "stage": "container"
+      },
+      {
+        "duration_seconds": 1.0144604629986134,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.1791343950008013,
+        "stage": "policy"
+      }
+    ],
+    "total_seconds": 123.0113973690004
+  },
+  {
+    "caught_stage": "container",
+    "commit": "e93b00da3f99f5ad0447bc2fd46c4ca083fee98e",
+    "detected": true,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "deny",
+    "kind": "vulnerable_image",
+    "method": "securesphere",
+    "observed_at": "2026-12-07T15:24:26.725012+00:00",
+    "outcome": "security_detected",
+    "raw_record": "final-phase1-20261207-v2/vulnerable_image/2/securesphere/record.json",
+    "reason_codes": [
+      "container_severity:CRITICAL",
+      "container_severity:HIGH",
+      "failed_stage:container"
+    ],
+    "replicate": 2,
+    "run_id": "run-b01bf3fa887d",
+    "scenario": "vulnerable_image",
+    "scope": "real six-stage verification and database-backed admission policy; no Kubernetes request or runtime event",
+    "stage_timings": [
+      {
+        "duration_seconds": 0.9399874860009731,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 3.6497497170003044,
+        "stage": "source"
+      },
+      {
+        "duration_seconds": 0.15780942900164519,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.7197289940013434,
+        "stage": "dependency"
+      },
+      {
+        "duration_seconds": 0.13182406399937463,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 2.1985142570010794,
+        "stage": "sbom"
+      },
+      {
+        "duration_seconds": 0.15808924399971147,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.8934784760003822,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 3.5310021149998647,
+        "stage": "build"
+      },
+      {
+        "duration_seconds": 0.9575217700003122,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.15812621799886983,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.5051683539986698,
+        "stage": "signing"
+      },
+      {
+        "duration_seconds": 0.9451313259996823,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.15235830300116504,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 101.86857251600122,
+        "stage": "container"
+      },
+      {
+        "duration_seconds": 1.030901439000445,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.18708311099908315,
+        "stage": "policy"
+      }
+    ],
+    "total_seconds": 120.74557269300021
+  },
+  {
+    "caught_stage": "",
+    "commit": "e93b00da3f99f5ad0447bc2fd46c4ca083fee98e",
+    "detected": false,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "not_configured",
+    "kind": "vulnerable_image",
+    "method": "baseline",
+    "observed_at": "2026-12-07T15:24:35.619991+00:00",
+    "outcome": "completed",
+    "raw_record": "final-phase1-20261207-v2/vulnerable_image/2/baseline/record.json",
+    "reason_codes": [],
+    "replicate": 2,
+    "scenario": "vulnerable_image",
+    "scope": "checkout/install/test/build/image assembly only; no security or admission verifier configured",
+    "stage_timings": [
+      {
+        "duration_seconds": 3.562804163000692,
+        "stage": "checkout"
+      },
+      {
+        "duration_seconds": 2.4504054059998452,
+        "stage": "build_profile"
+      },
+      {
+        "duration_seconds": 0.7816439020007238,
+        "stage": "profile_detail:build"
+      },
+      {
+        "duration_seconds": 0.8342484069999045,
+        "stage": "profile_detail:install"
+      },
+      {
+        "duration_seconds": 0.11255709500073863,
+        "stage": "profile_detail:test"
+      },
+      {
+        "duration_seconds": 1.3729236330000276,
+        "stage": "container_build"
+      },
+      {
+        "duration_seconds": 0.3927033170002687,
+        "stage": "cleanup"
+      }
+    ],
+    "total_seconds": 8.81421617200067
+  },
+  {
+    "caught_stage": "",
+    "commit": "e93b00da3f99f5ad0447bc2fd46c4ca083fee98e",
+    "detected": false,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "not_configured",
+    "kind": "vulnerable_image",
+    "method": "baseline",
+    "observed_at": "2026-12-07T15:24:44.028564+00:00",
+    "outcome": "completed",
+    "raw_record": "final-phase1-20261207-v2/vulnerable_image/3/baseline/record.json",
+    "reason_codes": [],
+    "replicate": 3,
+    "scenario": "vulnerable_image",
+    "scope": "checkout/install/test/build/image assembly only; no security or admission verifier configured",
+    "stage_timings": [
+      {
+        "duration_seconds": 3.36489035699924,
+        "stage": "checkout"
+      },
+      {
+        "duration_seconds": 2.3359510939990287,
+        "stage": "build_profile"
+      },
+      {
+        "duration_seconds": 0.7708287770001334,
+        "stage": "profile_detail:build"
+      },
+      {
+        "duration_seconds": 0.6987097439996433,
+        "stage": "profile_detail:install"
+      },
+      {
+        "duration_seconds": 0.12415432699890516,
+        "stage": "profile_detail:test"
+      },
+      {
+        "duration_seconds": 1.3266887930003577,
+        "stage": "container_build"
+      },
+      {
+        "duration_seconds": 0.37455918199884763,
+        "stage": "cleanup"
+      }
+    ],
+    "total_seconds": 8.298787790999995
+  },
+  {
+    "caught_stage": "container",
+    "commit": "e93b00da3f99f5ad0447bc2fd46c4ca083fee98e",
+    "detected": true,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "deny",
+    "kind": "vulnerable_image",
+    "method": "securesphere",
+    "observed_at": "2026-12-07T15:26:33.277285+00:00",
+    "outcome": "security_detected",
+    "raw_record": "final-phase1-20261207-v2/vulnerable_image/3/securesphere/record.json",
+    "reason_codes": [
+      "container_severity:CRITICAL",
+      "container_severity:HIGH",
+      "failed_stage:container"
+    ],
+    "replicate": 3,
+    "run_id": "run-dc46a3ab5135",
+    "scenario": "vulnerable_image",
+    "scope": "real six-stage verification and database-backed admission policy; no Kubernetes request or runtime event",
+    "stage_timings": [
+      {
+        "duration_seconds": 0.9555822250003985,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 3.4732151179996436,
+        "stage": "source"
+      },
+      {
+        "duration_seconds": 0.1612079120004637,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.527623453999695,
+        "stage": "dependency"
+      },
+      {
+        "duration_seconds": 0.1301402839999355,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.885655042999133,
+        "stage": "sbom"
+      },
+      {
+        "duration_seconds": 0.16083490799974243,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.9041597029990953,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 3.6952834490002715,
+        "stage": "build"
+      },
+      {
+        "duration_seconds": 0.9133230319985159,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.13278060800075764,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.4466677929995058,
+        "stage": "signing"
+      },
+      {
+        "duration_seconds": 0.8531953420006175,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.13768367499869782,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 91.18939372899877,
+        "stage": "container"
+      },
+      {
+        "duration_seconds": 0.9159966609986441,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.16549513999962073,
+        "stage": "policy"
+      }
+    ],
+    "total_seconds": 109.16471680599898
+  },
+  {
+    "caught_stage": "container",
+    "commit": "e93b00da3f99f5ad0447bc2fd46c4ca083fee98e",
+    "detected": true,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "deny",
+    "kind": "vulnerable_image",
+    "method": "securesphere",
+    "observed_at": "2026-12-07T15:28:19.306194+00:00",
+    "outcome": "security_detected",
+    "raw_record": "final-phase1-20261207-v2/vulnerable_image/4/securesphere/record.json",
+    "reason_codes": [
+      "container_severity:CRITICAL",
+      "container_severity:HIGH",
+      "failed_stage:container"
+    ],
+    "replicate": 4,
+    "run_id": "run-56ad6649a8ba",
+    "scenario": "vulnerable_image",
+    "scope": "real six-stage verification and database-backed admission policy; no Kubernetes request or runtime event",
+    "stage_timings": [
+      {
+        "duration_seconds": 0.8721883990001515,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 3.366169263001211,
+        "stage": "source"
+      },
+      {
+        "duration_seconds": 0.12756259399975534,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.3001879789990198,
+        "stage": "dependency"
+      },
+      {
+        "duration_seconds": 0.15214265900067403,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.630148387999725,
+        "stage": "sbom"
+      },
+      {
+        "duration_seconds": 0.13559860199893592,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.892199461999553,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 3.3176491649992386,
+        "stage": "build"
+      },
+      {
+        "duration_seconds": 0.9714565070007666,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.15134842399857007,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.2819794509996427,
+        "stage": "signing"
+      },
+      {
+        "duration_seconds": 0.6404604750005092,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.14393537499927334,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 89.29790926100031,
+        "stage": "container"
+      },
+      {
+        "duration_seconds": 0.9837123649995192,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.16768953099926875,
+        "stage": "policy"
+      }
+    ],
+    "total_seconds": 105.93775983500018
+  },
+  {
+    "caught_stage": "",
+    "commit": "e93b00da3f99f5ad0447bc2fd46c4ca083fee98e",
+    "detected": false,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "not_configured",
+    "kind": "vulnerable_image",
+    "method": "baseline",
+    "observed_at": "2026-12-07T15:28:27.899471+00:00",
+    "outcome": "completed",
+    "raw_record": "final-phase1-20261207-v2/vulnerable_image/4/baseline/record.json",
+    "reason_codes": [],
+    "replicate": 4,
+    "scenario": "vulnerable_image",
+    "scope": "checkout/install/test/build/image assembly only; no security or admission verifier configured",
+    "stage_timings": [
+      {
+        "duration_seconds": 2.6909046259988827,
+        "stage": "checkout"
+      },
+      {
+        "duration_seconds": 2.6827114909992815,
+        "stage": "build_profile"
+      },
+      {
+        "duration_seconds": 0.9264094969985308,
+        "stage": "profile_detail:build"
+      },
+      {
+        "duration_seconds": 0.879807436000192,
+        "stage": "profile_detail:install"
+      },
+      {
+        "duration_seconds": 0.13268368900025962,
+        "stage": "profile_detail:test"
+      },
+      {
+        "duration_seconds": 1.9119231929998932,
+        "stage": "container_build"
+      },
+      {
+        "duration_seconds": 0.403384757000822,
+        "stage": "cleanup"
+      }
+    ],
+    "total_seconds": 8.524154897999324
+  },
+  {
+    "caught_stage": "",
+    "commit": "e93b00da3f99f5ad0447bc2fd46c4ca083fee98e",
+    "detected": false,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "not_configured",
+    "kind": "vulnerable_image",
+    "method": "baseline",
+    "observed_at": "2026-12-07T15:28:36.753990+00:00",
+    "outcome": "completed",
+    "raw_record": "final-phase1-20261207-v2/vulnerable_image/5/baseline/record.json",
+    "reason_codes": [],
+    "replicate": 5,
+    "scenario": "vulnerable_image",
+    "scope": "checkout/install/test/build/image assembly only; no security or admission verifier configured",
+    "stage_timings": [
+      {
+        "duration_seconds": 3.7531806290007808,
+        "stage": "checkout"
+      },
+      {
+        "duration_seconds": 2.329300952000267,
+        "stage": "build_profile"
+      },
+      {
+        "duration_seconds": 0.8188733200004208,
+        "stage": "profile_detail:build"
+      },
+      {
+        "duration_seconds": 0.7000554099995497,
+        "stage": "profile_detail:install"
+      },
+      {
+        "duration_seconds": 0.10528654799963988,
+        "stage": "profile_detail:test"
+      },
+      {
+        "duration_seconds": 1.352877402001468,
+        "stage": "container_build"
+      },
+      {
+        "duration_seconds": 0.33702068400089047,
+        "stage": "cleanup"
+      }
+    ],
+    "total_seconds": 8.729368021999107
+  },
+  {
+    "caught_stage": "container",
+    "commit": "e93b00da3f99f5ad0447bc2fd46c4ca083fee98e",
+    "detected": true,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "deny",
+    "kind": "vulnerable_image",
+    "method": "securesphere",
+    "observed_at": "2026-12-07T15:30:27.758826+00:00",
+    "outcome": "security_detected",
+    "raw_record": "final-phase1-20261207-v2/vulnerable_image/5/securesphere/record.json",
+    "reason_codes": [
+      "container_severity:CRITICAL",
+      "container_severity:HIGH",
+      "failed_stage:container"
+    ],
+    "replicate": 5,
+    "run_id": "run-02983938b6cf",
+    "scenario": "vulnerable_image",
+    "scope": "real six-stage verification and database-backed admission policy; no Kubernetes request or runtime event",
+    "stage_timings": [
+      {
+        "duration_seconds": 0.8793150120000064,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 2.829414468000323,
+        "stage": "source"
+      },
+      {
+        "duration_seconds": 0.13176710900006583,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.454340066999066,
+        "stage": "dependency"
+      },
+      {
+        "duration_seconds": 0.15422316100011813,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.9389533640005538,
+        "stage": "sbom"
+      },
+      {
+        "duration_seconds": 0.13862695200077724,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.8083604170005856,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 3.4680967860003875,
+        "stage": "build"
+      },
+      {
+        "duration_seconds": 0.7241525890003686,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.1347603740014165,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.445326095999917,
+        "stage": "signing"
+      },
+      {
+        "duration_seconds": 0.9657806939994771,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.1416892099987308,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 93.50404988100127,
+        "stage": "container"
+      },
+      {
+        "duration_seconds": 1.06424189900099,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.23631350100004056,
+        "stage": "policy"
+      }
+    ],
+    "total_seconds": 110.91612890800025
+  },
+  {
+    "caught_stage": "",
+    "commit": "0ca92bb6d90a530f870698d20aa7021042bec6e6",
+    "detected": false,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "not_configured",
+    "kind": "digest_mismatch",
+    "method": "baseline",
+    "observed_at": "2026-12-07T15:30:37.005775+00:00",
+    "outcome": "completed",
+    "raw_record": "final-phase1-20261207-v2/digest_mismatch/1/baseline/record.json",
+    "reason_codes": [],
+    "replicate": 1,
+    "scenario": "digest_mismatch",
+    "scope": "checkout/install/test/build/image assembly only; no security or admission verifier configured",
+    "stage_timings": [
+      {
+        "duration_seconds": 4.009307276999607,
+        "stage": "checkout"
+      },
+      {
+        "duration_seconds": 2.4499696269995184,
+        "stage": "build_profile"
+      },
+      {
+        "duration_seconds": 0.8222076390011352,
+        "stage": "profile_detail:build"
+      },
+      {
+        "duration_seconds": 0.7995789929991588,
+        "stage": "profile_detail:install"
+      },
+      {
+        "duration_seconds": 0.1149847700016835,
+        "stage": "profile_detail:test"
+      },
+      {
+        "duration_seconds": 1.4507337779996305,
+        "stage": "container_build"
+      },
+      {
+        "duration_seconds": 0.36710522300018056,
+        "stage": "cleanup"
+      }
+    ],
+    "total_seconds": 9.129621800999303
+  },
+  {
+    "caught_stage": "deployment",
+    "commit": "0ca92bb6d90a530f870698d20aa7021042bec6e6",
+    "detected": true,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "deny",
+    "kind": "digest_mismatch",
+    "method": "securesphere",
+    "observed_at": "2026-12-07T15:32:15.537042+00:00",
+    "outcome": "security_detected",
+    "raw_record": "final-phase1-20261207-v2/digest_mismatch/1/securesphere/record.json",
+    "reason_codes": [
+      "deployment_authority_missing",
+      "failed_stage:deployment",
+      "image_digest_not_approved"
+    ],
+    "replicate": 1,
+    "run_id": "run-220cede7f19b",
+    "scenario": "digest_mismatch",
+    "scope": "real six-stage verification and database-backed admission policy; no Kubernetes request or runtime event",
+    "stage_timings": [
+      {
+        "duration_seconds": 0.9614893739999388,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 3.4809727470001235,
+        "stage": "source"
+      },
+      {
+        "duration_seconds": 0.15622569500010286,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.3844398509991152,
+        "stage": "dependency"
+      },
+      {
+        "duration_seconds": 0.09465128500050923,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.874383532000138,
+        "stage": "sbom"
+      },
+      {
+        "duration_seconds": 0.09948339400034456,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.5488773769993713,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 3.320383483000114,
+        "stage": "build"
+      },
+      {
+        "duration_seconds": 0.9519750210001803,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.14657636300034937,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.345774153000093,
+        "stage": "signing"
+      },
+      {
+        "duration_seconds": 0.5988670330007153,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.1027344220001396,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 81.13867997600028,
+        "stage": "container"
+      },
+      {
+        "duration_seconds": 1.0578625060006743,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.1994651109998813,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.38681541199912317,
+        "stage": "deployment"
+      }
+    ],
+    "total_seconds": 98.42240857999968
+  },
+  {
+    "caught_stage": "deployment",
+    "commit": "0ca92bb6d90a530f870698d20aa7021042bec6e6",
+    "detected": true,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "deny",
+    "kind": "digest_mismatch",
+    "method": "securesphere",
+    "observed_at": "2026-12-07T15:33:50.325174+00:00",
+    "outcome": "security_detected",
+    "raw_record": "final-phase1-20261207-v2/digest_mismatch/2/securesphere/record.json",
+    "reason_codes": [
+      "deployment_authority_missing",
+      "failed_stage:deployment",
+      "image_digest_not_approved"
+    ],
+    "replicate": 2,
+    "run_id": "run-55fbfcba386c",
+    "scenario": "digest_mismatch",
+    "scope": "real six-stage verification and database-backed admission policy; no Kubernetes request or runtime event",
+    "stage_timings": [
+      {
+        "duration_seconds": 0.8557987429994682,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 2.7812828499991156,
+        "stage": "source"
+      },
+      {
+        "duration_seconds": 0.1423115540001163,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.362747491000846,
+        "stage": "dependency"
+      },
+      {
+        "duration_seconds": 0.112310880998848,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.723622149998846,
+        "stage": "sbom"
+      },
+      {
+        "duration_seconds": 0.12244193100013945,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.567513087999032,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 3.4119342279991542,
+        "stage": "build"
+      },
+      {
+        "duration_seconds": 1.0764761179998459,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.15784142800112022,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.3539191029994981,
+        "stage": "signing"
+      },
+      {
+        "duration_seconds": 0.8936818969996239,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.15352934099973936,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 78.0579686680012,
+        "stage": "container"
+      },
+      {
+        "duration_seconds": 0.9614633769997454,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.160296512000059,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.2743985489996703,
+        "stage": "deployment"
+      }
+    ],
+    "total_seconds": 94.68122353699982
+  },
+  {
+    "caught_stage": "",
+    "commit": "0ca92bb6d90a530f870698d20aa7021042bec6e6",
+    "detected": false,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "not_configured",
+    "kind": "digest_mismatch",
+    "method": "baseline",
+    "observed_at": "2026-12-07T15:33:59.334673+00:00",
+    "outcome": "completed",
+    "raw_record": "final-phase1-20261207-v2/digest_mismatch/2/baseline/record.json",
+    "reason_codes": [],
+    "replicate": 2,
+    "scenario": "digest_mismatch",
+    "scope": "checkout/install/test/build/image assembly only; no security or admission verifier configured",
+    "stage_timings": [
+      {
+        "duration_seconds": 3.5231202489994757,
+        "stage": "checkout"
+      },
+      {
+        "duration_seconds": 2.8245021870006894,
+        "stage": "build_profile"
+      },
+      {
+        "duration_seconds": 0.8175793379996321,
+        "stage": "profile_detail:build"
+      },
+      {
+        "duration_seconds": 0.7946559219999472,
+        "stage": "profile_detail:install"
+      },
+      {
+        "duration_seconds": 0.1113847340002394,
+        "stage": "profile_detail:test"
+      },
+      {
+        "duration_seconds": 1.3646623509994242,
+        "stage": "container_build"
+      },
+      {
+        "duration_seconds": 0.35486249499990663,
+        "stage": "cleanup"
+      }
+    ],
+    "total_seconds": 8.93556228899979
+  },
+  {
+    "caught_stage": "",
+    "commit": "0ca92bb6d90a530f870698d20aa7021042bec6e6",
+    "detected": false,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "not_configured",
+    "kind": "digest_mismatch",
+    "method": "baseline",
+    "observed_at": "2026-12-07T15:34:08.730896+00:00",
+    "outcome": "completed",
+    "raw_record": "final-phase1-20261207-v2/digest_mismatch/3/baseline/record.json",
+    "reason_codes": [],
+    "replicate": 3,
+    "scenario": "digest_mismatch",
+    "scope": "checkout/install/test/build/image assembly only; no security or admission verifier configured",
+    "stage_timings": [
+      {
+        "duration_seconds": 3.616614135000418,
+        "stage": "checkout"
+      },
+      {
+        "duration_seconds": 2.9549367260005965,
+        "stage": "build_profile"
+      },
+      {
+        "duration_seconds": 0.7924311789993226,
+        "stage": "profile_detail:build"
+      },
+      {
+        "duration_seconds": 0.9789059859995177,
+        "stage": "profile_detail:install"
+      },
+      {
+        "duration_seconds": 0.17861370100035856,
+        "stage": "profile_detail:test"
+      },
+      {
+        "duration_seconds": 1.3326628200011328,
+        "stage": "container_build"
+      },
+      {
+        "duration_seconds": 0.3886660580010357,
+        "stage": "cleanup"
+      }
+    ],
+    "total_seconds": 9.30424182599927
+  },
+  {
+    "caught_stage": "deployment",
+    "commit": "0ca92bb6d90a530f870698d20aa7021042bec6e6",
+    "detected": true,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "deny",
+    "kind": "digest_mismatch",
+    "method": "securesphere",
+    "observed_at": "2026-12-07T15:35:41.476635+00:00",
+    "outcome": "security_detected",
+    "raw_record": "final-phase1-20261207-v2/digest_mismatch/3/securesphere/record.json",
+    "reason_codes": [
+      "deployment_authority_missing",
+      "failed_stage:deployment",
+      "image_digest_not_approved"
+    ],
+    "replicate": 3,
+    "run_id": "run-f734181daf55",
+    "scenario": "digest_mismatch",
+    "scope": "real six-stage verification and database-backed admission policy; no Kubernetes request or runtime event",
+    "stage_timings": [
+      {
+        "duration_seconds": 0.8943653530004667,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 2.825650572000086,
+        "stage": "source"
+      },
+      {
+        "duration_seconds": 0.09146040299856395,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.4741482610006642,
+        "stage": "dependency"
+      },
+      {
+        "duration_seconds": 0.12045090299943695,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.6027806750007585,
+        "stage": "sbom"
+      },
+      {
+        "duration_seconds": 0.16032109499974467,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.8874125530001038,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 3.1507823299998563,
+        "stage": "build"
+      },
+      {
+        "duration_seconds": 1.0152079599993158,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.14363587600018946,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.2793858479999471,
+        "stage": "signing"
+      },
+      {
+        "duration_seconds": 0.738661162000426,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.1478138830007083,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 76.0717401919992,
+        "stage": "container"
+      },
+      {
+        "duration_seconds": 1.0494916410007136,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.16705003600145574,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.3197533239999757,
+        "stage": "deployment"
+      }
+    ],
+    "total_seconds": 92.65273616800005
+  },
+  {
+    "caught_stage": "deployment",
+    "commit": "0ca92bb6d90a530f870698d20aa7021042bec6e6",
+    "detected": true,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "deny",
+    "kind": "digest_mismatch",
+    "method": "securesphere",
+    "observed_at": "2026-12-07T15:37:19.963855+00:00",
+    "outcome": "security_detected",
+    "raw_record": "final-phase1-20261207-v2/digest_mismatch/4/securesphere/record.json",
+    "reason_codes": [
+      "deployment_authority_missing",
+      "failed_stage:deployment",
+      "image_digest_not_approved"
+    ],
+    "replicate": 4,
+    "run_id": "run-ec515527dd24",
+    "scenario": "digest_mismatch",
+    "scope": "real six-stage verification and database-backed admission policy; no Kubernetes request or runtime event",
+    "stage_timings": [
+      {
+        "duration_seconds": 0.973632645998805,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 3.1267158500013466,
+        "stage": "source"
+      },
+      {
+        "duration_seconds": 0.10420730999976513,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.2742176880001352,
+        "stage": "dependency"
+      },
+      {
+        "duration_seconds": 0.10934586400071566,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.6143892330001108,
+        "stage": "sbom"
+      },
+      {
+        "duration_seconds": 0.10566179000124976,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.545746504998533,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 3.1039245249994565,
+        "stage": "build"
+      },
+      {
+        "duration_seconds": 1.1072055679996993,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.15518214400071884,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.4454570119996788,
+        "stage": "signing"
+      },
+      {
+        "duration_seconds": 1.0462783650000347,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.15629871000055573,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 81.71874356300032,
+        "stage": "container"
+      },
+      {
+        "duration_seconds": 0.8497570020008425,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.149820180999086,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.3182050750001508,
+        "stage": "deployment"
+      }
+    ],
+    "total_seconds": 98.38502807899931
+  },
+  {
+    "caught_stage": "",
+    "commit": "0ca92bb6d90a530f870698d20aa7021042bec6e6",
+    "detected": false,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "not_configured",
+    "kind": "digest_mismatch",
+    "method": "baseline",
+    "observed_at": "2026-12-07T15:37:28.486964+00:00",
+    "outcome": "completed",
+    "raw_record": "final-phase1-20261207-v2/digest_mismatch/4/baseline/record.json",
+    "reason_codes": [],
+    "replicate": 4,
+    "scenario": "digest_mismatch",
+    "scope": "checkout/install/test/build/image assembly only; no security or admission verifier configured",
+    "stage_timings": [
+      {
+        "duration_seconds": 3.4273433630005457,
+        "stage": "checkout"
+      },
+      {
+        "duration_seconds": 2.283272261998718,
+        "stage": "build_profile"
+      },
+      {
+        "duration_seconds": 0.7456549880007515,
+        "stage": "profile_detail:build"
+      },
+      {
+        "duration_seconds": 0.7461240650009131,
+        "stage": "profile_detail:install"
+      },
+      {
+        "duration_seconds": 0.10529341400069825,
+        "stage": "profile_detail:test"
+      },
+      {
+        "duration_seconds": 1.487741859999005,
+        "stage": "container_build"
+      },
+      {
+        "duration_seconds": 0.3618844570009969,
+        "stage": "cleanup"
+      }
+    ],
+    "total_seconds": 8.449095072999626
+  },
+  {
+    "caught_stage": "",
+    "commit": "0ca92bb6d90a530f870698d20aa7021042bec6e6",
+    "detected": false,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "not_configured",
+    "kind": "digest_mismatch",
+    "method": "baseline",
+    "observed_at": "2026-12-07T15:37:38.116094+00:00",
+    "outcome": "completed",
+    "raw_record": "final-phase1-20261207-v2/digest_mismatch/5/baseline/record.json",
+    "reason_codes": [],
+    "replicate": 5,
+    "scenario": "digest_mismatch",
+    "scope": "checkout/install/test/build/image assembly only; no security or admission verifier configured",
+    "stage_timings": [
+      {
+        "duration_seconds": 3.517077567999877,
+        "stage": "checkout"
+      },
+      {
+        "duration_seconds": 2.345292762000099,
+        "stage": "build_profile"
+      },
+      {
+        "duration_seconds": 0.8167224520002492,
+        "stage": "profile_detail:build"
+      },
+      {
+        "duration_seconds": 0.749830110999028,
+        "stage": "profile_detail:install"
+      },
+      {
+        "duration_seconds": 0.10605092200057697,
+        "stage": "profile_detail:test"
+      },
+      {
+        "duration_seconds": 2.017412619999959,
+        "stage": "container_build"
+      },
+      {
+        "duration_seconds": 0.6285088539989374,
+        "stage": "cleanup"
+      }
+    ],
+    "total_seconds": 9.488452162000613
+  },
+  {
+    "caught_stage": "deployment",
+    "commit": "0ca92bb6d90a530f870698d20aa7021042bec6e6",
+    "detected": true,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "deny",
+    "kind": "digest_mismatch",
+    "method": "securesphere",
+    "observed_at": "2026-12-07T15:39:50.674036+00:00",
+    "outcome": "security_detected",
+    "raw_record": "final-phase1-20261207-v2/digest_mismatch/5/securesphere/record.json",
+    "reason_codes": [
+      "deployment_authority_missing",
+      "failed_stage:deployment",
+      "image_digest_not_approved"
+    ],
+    "replicate": 5,
+    "run_id": "run-bd1e03a80402",
+    "scenario": "digest_mismatch",
+    "scope": "real six-stage verification and database-backed admission policy; no Kubernetes request or runtime event",
+    "stage_timings": [
+      {
+        "duration_seconds": 1.1856865559984726,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 3.37719035200098,
+        "stage": "source"
+      },
+      {
+        "duration_seconds": 0.14442501300072763,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.3023720959990897,
+        "stage": "dependency"
+      },
+      {
+        "duration_seconds": 0.1382495329999074,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.6216058070003783,
+        "stage": "sbom"
+      },
+      {
+        "duration_seconds": 0.14793699199981347,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.901495898999201,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 3.2615073149991076,
+        "stage": "build"
+      },
+      {
+        "duration_seconds": 0.9735798659985448,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.156663686999309,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.285882116000721,
+        "stage": "signing"
+      },
+      {
+        "duration_seconds": 0.8242730239999219,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.14201716900061,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 114.32894972599934,
+        "stage": "container"
+      },
+      {
+        "duration_seconds": 1.2781169320005574,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.2336859290007851,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.45849725599873636,
+        "stage": "deployment"
+      }
+    ],
+    "total_seconds": 132.42468759199983
+  },
+  {
+    "caught_stage": "",
+    "commit": "3c7a6b5106a31926a92c8b17ea4c762c482e4470",
+    "detected": false,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "not_configured",
+    "kind": "clean",
+    "method": "baseline",
+    "observed_at": "2026-12-07T15:40:04.234250+00:00",
+    "outcome": "completed",
+    "raw_record": "final-phase1-20261207-v2/clean/1/baseline/record.json",
+    "reason_codes": [],
+    "replicate": 1,
+    "scenario": "clean",
+    "scope": "checkout/install/test/build/image assembly only; no security or admission verifier configured",
+    "stage_timings": [
+      {
+        "duration_seconds": 6.762814887999411,
+        "stage": "checkout"
+      },
+      {
+        "duration_seconds": 2.966831863999687,
+        "stage": "build_profile"
+      },
+      {
+        "duration_seconds": 0.9551995709989569,
+        "stage": "profile_detail:build"
+      },
+      {
+        "duration_seconds": 0.923049600000013,
+        "stage": "profile_detail:install"
+      },
+      {
+        "duration_seconds": 0.1569140920000791,
+        "stage": "profile_detail:test"
+      },
+      {
+        "duration_seconds": 1.7134983689993533,
+        "stage": "container_build"
+      },
+      {
+        "duration_seconds": 0.4102135630000703,
+        "stage": "cleanup"
+      }
+    ],
+    "total_seconds": 13.373263624000174
+  },
+  {
+    "caught_stage": "",
+    "commit": "3c7a6b5106a31926a92c8b17ea4c762c482e4470",
+    "detected": false,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "allow",
+    "kind": "clean",
+    "method": "securesphere",
+    "observed_at": "2026-12-07T15:42:43.028999+00:00",
+    "outcome": "completed",
+    "raw_record": "final-phase1-20261207-v2/clean/1/securesphere/record.json",
+    "reason_codes": [],
+    "replicate": 1,
+    "run_id": "run-876a7be202bb",
+    "scenario": "clean",
+    "scope": "real six-stage verification and database-backed admission policy; no Kubernetes request or runtime event",
+    "stage_timings": [
+      {
+        "duration_seconds": 1.3349108080001315,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 5.023787355999957,
+        "stage": "source"
+      },
+      {
+        "duration_seconds": 0.259872324000753,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 2.0694919630004733,
+        "stage": "dependency"
+      },
+      {
+        "duration_seconds": 0.26894769399950746,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 2.133353363000424,
+        "stage": "sbom"
+      },
+      {
+        "duration_seconds": 0.2610076000000845,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.6662917040011962,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 4.257684899999731,
+        "stage": "build"
+      },
+      {
+        "duration_seconds": 1.6332475720009825,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.2242338309988554,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.8965826129988272,
+        "stage": "signing"
+      },
+      {
+        "duration_seconds": 1.2760747960001027,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.26278756799911207,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 132.99109165899972,
+        "stage": "container"
+      },
+      {
+        "duration_seconds": 1.3001265080001758,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.2766476919987326,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.5377690749992325,
+        "stage": "deployment"
+      }
+    ],
+    "total_seconds": 158.66640674500013
+  },
+  {
+    "caught_stage": "",
+    "commit": "3c7a6b5106a31926a92c8b17ea4c762c482e4470",
+    "detected": false,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "allow",
+    "kind": "clean",
+    "method": "securesphere",
+    "observed_at": "2026-12-07T15:45:46.164048+00:00",
+    "outcome": "completed",
+    "raw_record": "final-phase1-20261207-v2/clean/2/securesphere/record.json",
+    "reason_codes": [],
+    "replicate": 2,
+    "run_id": "run-93d35f8194c9",
+    "scenario": "clean",
+    "scope": "real six-stage verification and database-backed admission policy; no Kubernetes request or runtime event",
+    "stage_timings": [
+      {
+        "duration_seconds": 1.4258875960003934,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 4.404000790000282,
+        "stage": "source"
+      },
+      {
+        "duration_seconds": 0.19040792799933115,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.78982994999933,
+        "stage": "dependency"
+      },
+      {
+        "duration_seconds": 0.18607005599915283,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 2.1065188690008654,
+        "stage": "sbom"
+      },
+      {
+        "duration_seconds": 0.18596517199875962,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.2080032850008138,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 4.4117416810004215,
+        "stage": "build"
+      },
+      {
+        "duration_seconds": 1.291036130000066,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.230196464999608,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.7185565899999347,
+        "stage": "signing"
+      },
+      {
+        "duration_seconds": 4.080190460001177,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 1.3597023590009485,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 154.88319398800013,
+        "stage": "container"
+      },
+      {
+        "duration_seconds": 1.5024271909987874,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.21226298100009444,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.5710691519998363,
+        "stage": "deployment"
+      }
+    ],
+    "total_seconds": 182.98544130200025
+  },
+  {
+    "caught_stage": "",
+    "commit": "3c7a6b5106a31926a92c8b17ea4c762c482e4470",
+    "detected": false,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "not_configured",
+    "kind": "clean",
+    "method": "baseline",
+    "observed_at": "2026-12-07T15:45:59.369372+00:00",
+    "outcome": "completed",
+    "raw_record": "final-phase1-20261207-v2/clean/2/baseline/record.json",
+    "reason_codes": [],
+    "replicate": 2,
+    "scenario": "clean",
+    "scope": "checkout/install/test/build/image assembly only; no security or admission verifier configured",
+    "stage_timings": [
+      {
+        "duration_seconds": 6.525769885000045,
+        "stage": "checkout"
+      },
+      {
+        "duration_seconds": 3.103077203999419,
+        "stage": "build_profile"
+      },
+      {
+        "duration_seconds": 0.8382851709993702,
+        "stage": "profile_detail:build"
+      },
+      {
+        "duration_seconds": 1.100113816000885,
+        "stage": "profile_detail:install"
+      },
+      {
+        "duration_seconds": 0.12196780499834858,
+        "stage": "profile_detail:test"
+      },
+      {
+        "duration_seconds": 1.728099387999464,
+        "stage": "container_build"
+      },
+      {
+        "duration_seconds": 0.4495159239995701,
+        "stage": "cleanup"
+      }
+    ],
+    "total_seconds": 13.053234779999912
+  },
+  {
+    "caught_stage": "",
+    "commit": "3c7a6b5106a31926a92c8b17ea4c762c482e4470",
+    "detected": false,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "not_configured",
+    "kind": "clean",
+    "method": "baseline",
+    "observed_at": "2026-12-07T15:46:11.863108+00:00",
+    "outcome": "completed",
+    "raw_record": "final-phase1-20261207-v2/clean/3/baseline/record.json",
+    "reason_codes": [],
+    "replicate": 3,
+    "scenario": "clean",
+    "scope": "checkout/install/test/build/image assembly only; no security or admission verifier configured",
+    "stage_timings": [
+      {
+        "duration_seconds": 5.629309644999012,
+        "stage": "checkout"
+      },
+      {
+        "duration_seconds": 3.1993717679997644,
+        "stage": "build_profile"
+      },
+      {
+        "duration_seconds": 1.032750002001194,
+        "stage": "profile_detail:build"
+      },
+      {
+        "duration_seconds": 1.082899737999469,
+        "stage": "profile_detail:install"
+      },
+      {
+        "duration_seconds": 0.14228662599998643,
+        "stage": "profile_detail:test"
+      },
+      {
+        "duration_seconds": 1.7909546430000773,
+        "stage": "container_build"
+      },
+      {
+        "duration_seconds": 0.4519450819989288,
+        "stage": "cleanup"
+      }
+    ],
+    "total_seconds": 12.332913883999936
+  },
+  {
+    "caught_stage": "",
+    "commit": "3c7a6b5106a31926a92c8b17ea4c762c482e4470",
+    "detected": false,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "allow",
+    "kind": "clean",
+    "method": "securesphere",
+    "observed_at": "2026-12-07T15:48:57.689338+00:00",
+    "outcome": "completed",
+    "raw_record": "final-phase1-20261207-v2/clean/3/securesphere/record.json",
+    "reason_codes": [],
+    "replicate": 3,
+    "run_id": "run-1afb69cbcafe",
+    "scenario": "clean",
+    "scope": "real six-stage verification and database-backed admission policy; no Kubernetes request or runtime event",
+    "stage_timings": [
+      {
+        "duration_seconds": 1.1984568669995497,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 5.102743786999781,
+        "stage": "source"
+      },
+      {
+        "duration_seconds": 0.22745722200124874,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 2.098003974999301,
+        "stage": "dependency"
+      },
+      {
+        "duration_seconds": 0.22230074300023261,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 2.293734422999478,
+        "stage": "sbom"
+      },
+      {
+        "duration_seconds": 0.2563449869994656,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.2711525690010603,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 4.513944145999631,
+        "stage": "build"
+      },
+      {
+        "duration_seconds": 1.755965581000055,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.19227336599942646,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 2.03130996300024,
+        "stage": "signing"
+      },
+      {
+        "duration_seconds": 1.3653267640002014,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.20631123500061221,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 140.1215199649996,
+        "stage": "container"
+      },
+      {
+        "duration_seconds": 1.2429108260002977,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.21954689899939694,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.4663731140008167,
+        "stage": "deployment"
+      }
+    ],
+    "total_seconds": 165.71777743700113
+  },
+  {
+    "caught_stage": "",
+    "commit": "3c7a6b5106a31926a92c8b17ea4c762c482e4470",
+    "detected": false,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "allow",
+    "kind": "clean",
+    "method": "securesphere",
+    "observed_at": "2026-12-07T15:51:44.332171+00:00",
+    "outcome": "completed",
+    "raw_record": "final-phase1-20261207-v2/clean/4/securesphere/record.json",
+    "reason_codes": [],
+    "replicate": 4,
+    "run_id": "run-4069ea37ef78",
+    "scenario": "clean",
+    "scope": "real six-stage verification and database-backed admission policy; no Kubernetes request or runtime event",
+    "stage_timings": [
+      {
+        "duration_seconds": 1.5549240069994994,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 4.96475607299908,
+        "stage": "source"
+      },
+      {
+        "duration_seconds": 0.2059639529998094,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.5438487419996818,
+        "stage": "dependency"
+      },
+      {
+        "duration_seconds": 0.2274835409989464,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 2.1573945229993114,
+        "stage": "sbom"
+      },
+      {
+        "duration_seconds": 0.25697712100009085,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.694279100998756,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 4.7368830449995585,
+        "stage": "build"
+      },
+      {
+        "duration_seconds": 1.1786120870001469,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.22125748899998143,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 2.0444534750004095,
+        "stage": "signing"
+      },
+      {
+        "duration_seconds": 1.4913881669999682,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.2199732099998073,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 141.77268351199928,
+        "stage": "container"
+      },
+      {
+        "duration_seconds": 0.9574212330007867,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.1971834289997787,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.3010318409997126,
+        "stage": "deployment"
+      }
+    ],
+    "total_seconds": 166.53690332299993
+  },
+  {
+    "caught_stage": "",
+    "commit": "3c7a6b5106a31926a92c8b17ea4c762c482e4470",
+    "detected": false,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "not_configured",
+    "kind": "clean",
+    "method": "baseline",
+    "observed_at": "2026-12-07T15:51:56.233629+00:00",
+    "outcome": "completed",
+    "raw_record": "final-phase1-20261207-v2/clean/4/baseline/record.json",
+    "reason_codes": [],
+    "replicate": 4,
+    "scenario": "clean",
+    "scope": "checkout/install/test/build/image assembly only; no security or admission verifier configured",
+    "stage_timings": [
+      {
+        "duration_seconds": 4.786342874000184,
+        "stage": "checkout"
+      },
+      {
+        "duration_seconds": 3.531508896001469,
+        "stage": "build_profile"
+      },
+      {
+        "duration_seconds": 1.2421635660011816,
+        "stage": "profile_detail:build"
+      },
+      {
+        "duration_seconds": 1.2434038890005468,
+        "stage": "profile_detail:install"
+      },
+      {
+        "duration_seconds": 0.16731743600030313,
+        "stage": "profile_detail:test"
+      },
+      {
+        "duration_seconds": 1.871173767000073,
+        "stage": "container_build"
+      },
+      {
+        "duration_seconds": 0.4186958849986695,
+        "stage": "cleanup"
+      }
+    ],
+    "total_seconds": 11.818774226998357
+  },
+  {
+    "caught_stage": "",
+    "commit": "3c7a6b5106a31926a92c8b17ea4c762c482e4470",
+    "detected": false,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "not_configured",
+    "kind": "clean",
+    "method": "baseline",
+    "observed_at": "2026-12-07T15:52:09.150494+00:00",
+    "outcome": "completed",
+    "raw_record": "final-phase1-20261207-v2/clean/5/baseline/record.json",
+    "reason_codes": [],
+    "replicate": 5,
+    "scenario": "clean",
+    "scope": "checkout/install/test/build/image assembly only; no security or admission verifier configured",
+    "stage_timings": [
+      {
+        "duration_seconds": 6.040560785999332,
+        "stage": "checkout"
+      },
+      {
+        "duration_seconds": 3.195706793998397,
+        "stage": "build_profile"
+      },
+      {
+        "duration_seconds": 1.0655725190008525,
+        "stage": "profile_detail:build"
+      },
+      {
+        "duration_seconds": 0.9069873730004474,
+        "stage": "profile_detail:install"
+      },
+      {
+        "duration_seconds": 0.12301708099948883,
+        "stage": "profile_detail:test"
+      },
+      {
+        "duration_seconds": 1.857187438999972,
+        "stage": "container_build"
+      },
+      {
+        "duration_seconds": 0.4685265280004387,
+        "stage": "cleanup"
+      }
+    ],
+    "total_seconds": 12.721004357999846
+  },
+  {
+    "caught_stage": "",
+    "commit": "3c7a6b5106a31926a92c8b17ea4c762c482e4470",
+    "detected": false,
+    "experiment_id": "final-phase1-20261207-v2",
+    "gate_decision": "allow",
+    "kind": "clean",
+    "method": "securesphere",
+    "observed_at": "2026-12-07T15:54:02.073766+00:00",
+    "outcome": "completed",
+    "raw_record": "final-phase1-20261207-v2/clean/5/securesphere/record.json",
+    "reason_codes": [],
+    "replicate": 5,
+    "run_id": "run-b71bb4122a9a",
+    "scenario": "clean",
+    "scope": "real six-stage verification and database-backed admission policy; no Kubernetes request or runtime event",
+    "stage_timings": [
+      {
+        "duration_seconds": 1.2756594499987841,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 4.554577761000473,
+        "stage": "source"
+      },
+      {
+        "duration_seconds": 0.22323365199918044,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.791262218999691,
+        "stage": "dependency"
+      },
+      {
+        "duration_seconds": 0.2464041420007561,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 2.89343589300006,
+        "stage": "sbom"
+      },
+      {
+        "duration_seconds": 0.24058485100067628,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.7225730000009207,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 4.890664100999857,
+        "stage": "build"
+      },
+      {
+        "duration_seconds": 1.598884552000527,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.24937197499821195,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 2.208852494000894,
+        "stage": "signing"
+      },
+      {
+        "duration_seconds": 1.5985570169978018,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.2697714909991191,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 86.80786817800254,
+        "stage": "container"
+      },
+      {
+        "duration_seconds": 0.906202548998408,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.12939551800081972,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.29115639299925533,
+        "stage": "deployment"
+      }
+    ],
+    "total_seconds": 112.78707293699881
+  }
+]

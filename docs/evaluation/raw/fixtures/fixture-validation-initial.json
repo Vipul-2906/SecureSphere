@@ -1,0 +1,83 @@
+{
+  "command": [
+    "D:\\Project\\SecureSphere\\.venv\\Scripts\\python.exe",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-v"
+  ],
+  "cwd": "evaluation/fixtures/common",
+  "exit_code": 0,
+  "python": "Python 3.12.14",
+  "declared_advisory_candidate": {
+    "package": "Jinja2",
+    "version": "3.1.2",
+    "advisory": "CVE-2024-22195",
+    "classification": "input specification, not observed detection"
+  },
+  "fixture_file_identities": [
+    {
+      "path": "evaluation/fixtures/clean/scenario.json",
+      "sha256": "ffa1b9d0339dd256363880d110da2c3d4c4437b2bbd89c6ba1a429601af450bd"
+    },
+    {
+      "path": "evaluation/fixtures/committed_secret/seeded-secret.env.in",
+      "sha256": "3084ffa64db723848aad0d7390744e9cac2adfe2f7495805b38405082f332913"
+    },
+    {
+      "path": "evaluation/fixtures/common/.gitignore",
+      "sha256": "ca7e859b3d5962b998d09da2a462e37e1f9bd4b33575746758a5d74875eb649f"
+    },
+    {
+      "path": "evaluation/fixtures/common/evaluation_fixture/__init__.py",
+      "sha256": "a3cd44718987437f0e7044413f02a1bd3fd03ca0dd4f7f4bfb8d3b0d3ba2509b"
+    },
+    {
+      "path": "evaluation/fixtures/common/evaluation_fixture/__main__.py",
+      "sha256": "68f69acb2927f85b33f6ebff971da9570200f2ec78b685693b90193c516e8a01"
+    },
+    {
+      "path": "evaluation/fixtures/common/pyproject.toml",
+      "sha256": "725b167805592aed238dc7d4efce96ef8f681004dd0adbe08486cc52da3114f6"
+    },
+    {
+      "path": "evaluation/fixtures/common/requirements.txt",
+      "sha256": "d1d4bf194572f1d467cbdd9b09aef63bacc854a4b18376e1cc291dcd7bac7abc"
+    },
+    {
+      "path": "evaluation/fixtures/common/tests/test_fixture.py",
+      "sha256": "f510fee3b81a61f55fc0f0c42d0c17a98ecbba070a10c2be26d3846a52104022"
+    },
+    {
+      "path": "evaluation/fixtures/digest_mismatch/scenario.json",
+      "sha256": "f0684a11e8600baae7a67db888eb59923ab657403bc16a87db7fd9331c52e91c"
+    },
+    {
+      "path": "evaluation/fixtures/manifest.json",
+      "sha256": "4352b8de2220a8b4daf782d1fdea7812a40c69a1aad133e5a8654d9cc8050c74"
+    },
+    {
+      "path": "evaluation/fixtures/README.md",
+      "sha256": "e0583c90455fb92144cd1a6f2019ec2407445ea1998c110379b3fe016c0ea358"
+    },
+    {
+      "path": "evaluation/fixtures/tampered_artifact/scenario.json",
+      "sha256": "58c01b44924cfe6032153f3942370ef9cdd7b896d653e822c5dec57c68fa32cf"
+    },
+    {
+      "path": "evaluation/fixtures/unpinned_requirements/requirements.txt",
+      "sha256": "f5f440234d1e49c77cd3f70dcd944f761740a245c68abd7e6b44fd8dddd00f63"
+    },
+    {
+      "path": "evaluation/fixtures/vulnerable_dependency/requirements.txt",
+      "sha256": "56e82ab8de7de475ebc2715da258db94fa5391cc42ca0ff993647994f94a33e6"
+    },
+    {
+      "path": "evaluation/fixtures/vulnerable_image/scenario.json",
+      "sha256": "0594d67593bf2a1c97b2cfbbdc7920ba42e0d5e46b7d1e4ad561a370b9f5ffe4"
+    }
+  ],
+  "metadata_format_note": "Paths and SHA-256 values are separate fields to avoid the filename secret being parsed as a credential assignment. All originally measured digests are preserved; the actual prior scanner finding is retained in raw/source-audit."
+}

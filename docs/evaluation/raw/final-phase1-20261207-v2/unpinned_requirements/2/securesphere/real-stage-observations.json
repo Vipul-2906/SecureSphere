@@ -1,0 +1,17 @@
+[
+  {
+    "duration_seconds": 0.6241558250003436,
+    "error_chain": [
+      {
+        "message": "Pipeline inputs must use a clean Git checkout and its tracked lockfile.",
+        "type": "PipelineExecutionError"
+      },
+      {
+        "message": "The dependency lockfile contains an unsupported entry at line 1.",
+        "type": "SBOMVerificationError"
+      }
+    ],
+    "stage": "input_validation",
+    "started_at": "2026-12-07T15:17:32.911065+00:00"
+  }
+]

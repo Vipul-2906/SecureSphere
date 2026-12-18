@@ -1,0 +1,279 @@
+{
+  "evidence": [
+    {
+      "checked_at": "2026-12-07T15:16:49.920348+00:00",
+      "details": {
+        "author_name": "SecureSphere Evaluation Fixture",
+        "commit_hash": "4296595c9486c8edf7d720e889d84f2367e67cbf",
+        "commit_subject": "Synthetic evaluation fixture: vulnerable_dependency",
+        "committed_at": "2026-12-07T15:14:25Z",
+        "failures": [],
+        "input_identity": {
+          "commit_hash": "4296595c9486c8edf7d720e889d84f2367e67cbf",
+          "lockfile_sha256": "d794e5d2c2e3475190d27ea22905df63fc27068a376b180dd000105f139e2d1d",
+          "requirements_sha256": {
+            "requirements.txt": "d794e5d2c2e3475190d27ea22905df63fc27068a376b180dd000105f139e2d1d"
+          }
+        },
+        "repository": "vulnerable_dependency",
+        "secret_scan": {
+          "findings_count": 0,
+          "status": "clean",
+          "tool": "gitleaks",
+          "version": "8.30.1"
+        },
+        "secret_scan_scope": "committed_history_only",
+        "signature_required": false,
+        "signature_status": "unsigned",
+        "warnings": [
+          "Commit signature is not confirmed as trusted: unsigned"
+        ],
+        "working_tree_status": "clean"
+      },
+      "evidence_id": "source-aca760ce968c",
+      "findings_count": 0,
+      "pipeline_run_id": "run-f085a4135ca4",
+      "policy_decision": "not_evaluated",
+      "stage": "source",
+      "status": "warn",
+      "summary": "Commit 4296595c9486; 0 secret finding(s); signature unsigned; working tree clean.",
+      "tool_name": "git+gitleaks"
+    },
+    {
+      "checked_at": "2026-12-07T15:16:52.612901+00:00",
+      "details": {
+        "findings": [
+          {
+            "advisory_ids": [
+              "GHSA-cpwx-vrp4-4pq7",
+              "PYSEC-2026-1471"
+            ],
+            "ecosystem": "PyPI",
+            "package": "jinja2",
+            "version": "3.1.2"
+          },
+          {
+            "advisory_ids": [
+              "GHSA-gmj6-6f8f-6699",
+              "PYSEC-2026-1472"
+            ],
+            "ecosystem": "PyPI",
+            "package": "jinja2",
+            "version": "3.1.2"
+          },
+          {
+            "advisory_ids": [
+              "GHSA-h5c8-rqwp-cp95",
+              "PYSEC-2026-1473"
+            ],
+            "ecosystem": "PyPI",
+            "package": "jinja2",
+            "version": "3.1.2"
+          },
+          {
+            "advisory_ids": [
+              "GHSA-h75v-3vvj-5mfj",
+              "PYSEC-2026-1474"
+            ],
+            "ecosystem": "PyPI",
+            "package": "jinja2",
+            "version": "3.1.2"
+          },
+          {
+            "advisory_ids": [
+              "GHSA-q2x7-8rv6-6q7h",
+              "PYSEC-2026-1475"
+            ],
+            "ecosystem": "PyPI",
+            "package": "jinja2",
+            "version": "3.1.2"
+          }
+        ],
+        "input_identity": {
+          "commit_hash": "4296595c9486c8edf7d720e889d84f2367e67cbf",
+          "lockfile_sha256": "d794e5d2c2e3475190d27ea22905df63fc27068a376b180dd000105f139e2d1d",
+          "requirements_sha256": {
+            "requirements.txt": "d794e5d2c2e3475190d27ea22905df63fc27068a376b180dd000105f139e2d1d"
+          }
+        },
+        "lockfile": "requirements.txt",
+        "packages_scanned": 2,
+        "scanner": {
+          "name": "osv-scanner",
+          "version": "2.7.1"
+        }
+      },
+      "evidence_id": "dependency-3fd2200f8a82",
+      "findings_count": 5,
+      "pipeline_run_id": "run-f085a4135ca4",
+      "policy_decision": "not_evaluated",
+      "stage": "dependency",
+      "status": "fail",
+      "summary": "Scanned 2 package(s); 5 known vulnerability group(s).",
+      "tool_name": "osv-scanner"
+    },
+    {
+      "checked_at": "2026-12-07T15:16:53.343250+00:00",
+      "details": {
+        "execution_status": "blocked",
+        "input_identity": {
+          "commit_hash": "4296595c9486c8edf7d720e889d84f2367e67cbf",
+          "lockfile_sha256": "d794e5d2c2e3475190d27ea22905df63fc27068a376b180dd000105f139e2d1d",
+          "requirements_sha256": {
+            "requirements.txt": "d794e5d2c2e3475190d27ea22905df63fc27068a376b180dd000105f139e2d1d"
+          }
+        }
+      },
+      "evidence_id": "build-9ccbc1dc757c",
+      "findings_count": 1,
+      "pipeline_run_id": "run-f085a4135ca4",
+      "policy_decision": "not_evaluated",
+      "stage": "build",
+      "status": "fail",
+      "summary": "Build was not executed because a prerequisite stage failed.",
+      "tool_name": "docker-isolated-build"
+    },
+    {
+      "checked_at": "2026-12-07T15:16:53.447892+00:00",
+      "details": {
+        "execution_status": "blocked",
+        "signature_status": "not_verified"
+      },
+      "evidence_id": "signing-e5594239b705",
+      "findings_count": 1,
+      "pipeline_run_id": "run-f085a4135ca4",
+      "policy_decision": "not_evaluated",
+      "stage": "signing",
+      "status": "fail",
+      "summary": "Signing was blocked because a prerequisite stage failed.",
+      "tool_name": "cosign"
+    },
+    {
+      "details": {
+        "artifact_binding_verified": false,
+        "execution_status": "blocked"
+      },
+      "evidence_id": "container-88a831ecb67a",
+      "findings_count": 1,
+      "pipeline_run_id": "run-f085a4135ca4",
+      "stage": "container",
+      "status": "fail",
+      "summary": "Container verification was blocked by a prerequisite or policy decision.",
+      "tool_name": "trivy"
+    }
+  ],
+  "evidence_count": 5,
+  "pipeline_run_id": "run-f085a4135ca4",
+  "policy_decision": "deny",
+  "policy_evaluations": [
+    {
+      "checked_at": "2026-12-07T15:16:49.941667+00:00",
+      "decision": "allow",
+      "evidence_ids": [
+        "source-aca760ce968c"
+      ],
+      "input_sha256": "eb29a75acf3899de5f7f520bc2f67266cf3a64cc1e636351923ef0a24470f1a6",
+      "opa_version": "1.23.0",
+      "policy_id": "securesphere-stage-gate",
+      "policy_scope": "verification",
+      "policy_sha256": "4bccedeeb51c72e7df241430db823eb61a3cf4f9c5866ecf780aff39a46454ab",
+      "policy_version": "1.1.0",
+      "reasons": [],
+      "stage": "source"
+    },
+    {
+      "checked_at": "2026-12-07T15:16:52.624603+00:00",
+      "decision": "deny",
+      "evidence_ids": [
+        "source-aca760ce968c",
+        "dependency-3fd2200f8a82"
+      ],
+      "input_sha256": "cdea3458290962fe131b4e26c96ed5e44223d8f35814a611e1ff9c37b770c51d",
+      "opa_version": "1.23.0",
+      "policy_id": "securesphere-stage-gate",
+      "policy_scope": "verification",
+      "policy_sha256": "4bccedeeb51c72e7df241430db823eb61a3cf4f9c5866ecf780aff39a46454ab",
+      "policy_version": "1.1.0",
+      "reasons": [
+        "failed_stage:dependency"
+      ],
+      "stage": "dependency"
+    },
+    {
+      "checked_at": "2026-12-07T15:16:53.343493+00:00",
+      "decision": "deny",
+      "evidence_ids": [
+        "source-aca760ce968c",
+        "dependency-3fd2200f8a82",
+        "build-9ccbc1dc757c"
+      ],
+      "input_sha256": "d91fb2eaf3f8f5c5b548b2d49fb39158711ca16513db9b97220d342a0d48cb6e",
+      "opa_version": "1.23.0",
+      "policy_id": "securesphere-stage-gate",
+      "policy_scope": "verification",
+      "policy_sha256": "4bccedeeb51c72e7df241430db823eb61a3cf4f9c5866ecf780aff39a46454ab",
+      "policy_version": "1.1.0",
+      "reasons": [
+        "failed_stage:build",
+        "failed_stage:dependency",
+        "missing_evidence:sbom"
+      ],
+      "stage": "build"
+    },
+    {
+      "checked_at": "2026-12-07T15:16:53.448183+00:00",
+      "decision": "deny",
+      "evidence_ids": [
+        "source-aca760ce968c",
+        "dependency-3fd2200f8a82",
+        "build-9ccbc1dc757c",
+        "signing-e5594239b705"
+      ],
+      "input_sha256": "0c65808a27c145b345570d0a1e5a80e3125c5f03d07cab23a3bf840cbd045e1e",
+      "opa_version": "1.23.0",
+      "policy_id": "securesphere-stage-gate",
+      "policy_scope": "verification",
+      "policy_sha256": "4bccedeeb51c72e7df241430db823eb61a3cf4f9c5866ecf780aff39a46454ab",
+      "policy_version": "1.1.0",
+      "reasons": [
+        "artifact_signatures_not_verified",
+        "failed_stage:build",
+        "failed_stage:dependency",
+        "failed_stage:signing",
+        "missing_evidence:sbom"
+      ],
+      "stage": "signing"
+    },
+    {
+      "checked_at": "2026-12-07T15:16:53.553588+00:00",
+      "decision": "deny",
+      "evidence_ids": [
+        "source-aca760ce968c",
+        "dependency-3fd2200f8a82",
+        "build-9ccbc1dc757c",
+        "signing-e5594239b705",
+        "container-88a831ecb67a"
+      ],
+      "input_sha256": "7a311bb10b57bab75fbba61f99bd235499d691f97292f2fc8f31a9b2a5f40909",
+      "opa_version": "1.23.0",
+      "policy_id": "securesphere-stage-gate",
+      "policy_scope": "verification",
+      "policy_sha256": "4bccedeeb51c72e7df241430db823eb61a3cf4f9c5866ecf780aff39a46454ab",
+      "policy_version": "1.1.0",
+      "reasons": [
+        "artifact_signatures_not_verified",
+        "failed_stage:build",
+        "failed_stage:container",
+        "failed_stage:dependency",
+        "failed_stage:signing",
+        "image_artifact_binding_missing",
+        "invalid_container_counts",
+        "missing_evidence:sbom"
+      ],
+      "stage": "container"
+    }
+  ],
+  "policy_scope": "verification",
+  "stage_errors": [],
+  "status": "failed"
+}

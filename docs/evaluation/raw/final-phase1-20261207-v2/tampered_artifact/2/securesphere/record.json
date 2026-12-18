@@ -1,0 +1,86 @@
+{
+  "caught_stage": "",
+  "commit": "e216e649e16300acdedb8a6724ed10a6fa61eaee",
+  "detected": null,
+  "experiment_id": "final-phase1-20261207-v2",
+  "gate_decision": "deny",
+  "kind": "tampered_artifact",
+  "method": "securesphere",
+  "observed_at": "2026-12-07T15:18:53.360969+00:00",
+  "outcome": "operational_error",
+  "raw_record": "final-phase1-20261207-v2/tampered_artifact/2/securesphere/record.json",
+  "reason_codes": [
+    "artifact_signatures_not_verified",
+    "failed_stage:container",
+    "failed_stage:signing",
+    "image_artifact_binding_missing",
+    "invalid_container_counts"
+  ],
+  "replicate": 2,
+  "run_id": "run-ab38e151cd97",
+  "scenario": "tampered_artifact",
+  "scope": "real six-stage verification and database-backed admission policy; no Kubernetes request or runtime event",
+  "stage_timings": [
+    {
+      "duration_seconds": 0.6840022619999218,
+      "stage": "input_validation"
+    },
+    {
+      "duration_seconds": 2.9585631749996537,
+      "stage": "source"
+    },
+    {
+      "duration_seconds": 0.09369096099908347,
+      "stage": "policy"
+    },
+    {
+      "duration_seconds": 1.1211688929997763,
+      "stage": "dependency"
+    },
+    {
+      "duration_seconds": 0.1029745300002105,
+      "stage": "policy"
+    },
+    {
+      "duration_seconds": 1.7207163129987748,
+      "stage": "sbom"
+    },
+    {
+      "duration_seconds": 0.15823614799955976,
+      "stage": "policy"
+    },
+    {
+      "duration_seconds": 0.6404232830009278,
+      "stage": "input_validation"
+    },
+    {
+      "duration_seconds": 3.0412662429989723,
+      "stage": "build"
+    },
+    {
+      "duration_seconds": 0.9140680849995988,
+      "stage": "input_validation"
+    },
+    {
+      "duration_seconds": 0.1574587730010535,
+      "stage": "policy"
+    },
+    {
+      "duration_seconds": 1.617909492999388,
+      "stage": "signing"
+    },
+    {
+      "duration_seconds": 0.8144954519993917,
+      "stage": "input_validation"
+    },
+    {
+      "duration_seconds": 0.13520168099967123,
+      "stage": "policy"
+    },
+    {
+      "duration_seconds": 0.15736385899981542,
+      "stage": "policy"
+    }
+  ],
+  "total_seconds": 14.755254010999124
+}

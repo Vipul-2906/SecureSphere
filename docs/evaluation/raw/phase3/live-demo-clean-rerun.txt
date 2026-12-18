@@ -1,0 +1,49 @@
+Running real source, dependency, SBOM, build, signing and image verification...
+{
+  "run_id": "run-d2baecd470f5",
+  "status": "completed",
+  "policy_decision": "allow",
+  "stages": [
+    {
+      "stage": "source",
+      "status": "warn",
+      "findings": 0
+    },
+    {
+      "stage": "dependency",
+      "status": "pass",
+      "findings": 0
+    },
+    {
+      "stage": "sbom",
+      "status": "pass",
+      "findings": 0
+    },
+    {
+      "stage": "build",
+      "status": "pass",
+      "findings": 0
+    },
+    {
+      "stage": "signing",
+      "status": "pass",
+      "findings": 0
+    },
+    {
+      "stage": "container",
+      "status": "pass",
+      "findings": 0
+    }
+  ],
+  "errors": []
+}
+{
+  "run_id": "run-d2baecd470f5",
+  "image": "localhost:15010/securesphere/application@sha256:3b87633dad8f41433627bf0a50f75e808218be6792d07d512c9e30d45a2d1c74",
+  "pod": "verified-securesphere-577f479554-vkl96",
+  "pod_uid": "35430a29-140a-47cc-8ba4-59ccbbdb74ce",
+  "observed_image_id": "localhost:15010/securesphere/application@sha256:3b87633dad8f41433627bf0a50f75e808218be6792d07d512c9e30d45a2d1c74",
+  "namespace": "securesphere-workloads",
+  "release_trust": "not_revoked",
+  "sensor_coverage": "not_assessed"
+}

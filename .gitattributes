@@ -1,0 +1,11 @@
+# Build snapshots and verified dependency bytes must agree on Windows and Linux.
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pdf binary
+*.zip binary
+*.docx binary
+# Preserve captured command/report bytes and the CSV input hashes used by analysis.
+/docs/evaluation/raw/** -text
+/evaluation/*.csv -text

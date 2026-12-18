@@ -1,0 +1,43 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from builder.Dockerfile
+#1 transferring dockerfile: 499B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.12-slim-trixie@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [1/5] FROM docker.io/library/python:3.12-slim-trixie@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#4 resolve docker.io/library/python:3.12-slim-trixie@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016 0.0s done
+#4 DONE 0.0s
+
+#5 [2/5] RUN python -m pip install --no-cache-dir build==1.3.0 setuptools==80.9.0 wheel==0.45.1 packaging==26.3 pyproject-hooks==1.2.0
+#5 CACHED
+
+#6 [internal] load build context
+#6 transferring context: 288.21kB 0.0s done
+#6 DONE 0.1s
+
+#7 [3/5] COPY evaluation/build_profile.py /opt/securesphere-evaluation/build_profile.py
+#7 DONE 0.0s
+
+#8 [4/5] COPY wheels/ /opt/securesphere-evaluation/wheels/
+#8 DONE 0.0s
+
+#9 [5/5] WORKDIR /work
+#9 DONE 0.0s
+
+#10 exporting to image
+#10 exporting layers
+#10 exporting layers 0.2s done
+#10 exporting manifest sha256:76f3dc5be4a0bc87bf586303d0c6d7943bac58ee87ee9e3ac79a02aa6d10ef00 0.0s done
+#10 exporting config sha256:1b99c90640b02943a0df13378a254e88e414249bc78268b53a0bbfa1f859448c 0.0s done
+#10 exporting attestation manifest sha256:7a4afcb677ce245e88c8cd9350cbb424840009703dd862550e5c9099bbe24f94 0.0s done
+#10 exporting manifest list sha256:2f20e8758c7082e09d6b04be875c487f6e7d613885f6f5f61cc9b8e71bd09db3 0.0s done
+#10 naming to docker.io/library/securesphere-evaluation-builder:1.0.0 done
+#10 unpacking to docker.io/library/securesphere-evaluation-builder:1.0.0 0.1s done
+#10 DONE 0.4s

@@ -1,0 +1,510 @@
+[
+  {
+    "argv": [
+      "git",
+      "-C",
+      "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/committed_secret",
+      "rev-parse",
+      "--show-toplevel"
+    ],
+    "duration_seconds": 0.1004204220007523,
+    "observer": "app.services.source_verifier",
+    "reports": [],
+    "returncode": 0,
+    "started_at": "2026-12-07T15:15:19.727287+00:00",
+    "stderr_file": "command-000-stderr.txt",
+    "stdout_file": "command-000-stdout.txt"
+  },
+  {
+    "argv": [
+      "git",
+      "-C",
+      "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/committed_secret",
+      "status",
+      "--porcelain",
+      "--untracked-files=all"
+    ],
+    "duration_seconds": 0.30576913699951547,
+    "observer": "app.services.source_verifier",
+    "reports": [],
+    "returncode": 0,
+    "started_at": "2026-12-07T15:15:19.933217+00:00",
+    "stderr_file": "command-001-stderr.txt",
+    "stdout_file": "command-001-stdout.txt"
+  },
+  {
+    "argv": [
+      "git",
+      "-C",
+      "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/committed_secret",
+      "ls-files",
+      "--error-unmatch",
+      "--",
+      "requirements.txt"
+    ],
+    "duration_seconds": 0.09189033500115329,
+    "observer": "app.services.source_verifier",
+    "reports": [],
+    "returncode": 0,
+    "started_at": "2026-12-07T15:15:20.261522+00:00",
+    "stderr_file": "command-002-stderr.txt",
+    "stdout_file": "command-002-stdout.txt"
+  },
+  {
+    "argv": [
+      "git",
+      "-C",
+      "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/committed_secret",
+      "ls-files",
+      "--stage",
+      "--error-unmatch",
+      "--",
+      "requirements.txt"
+    ],
+    "duration_seconds": 0.0797998509988247,
+    "observer": "app.services.source_verifier",
+    "reports": [],
+    "returncode": 0,
+    "started_at": "2026-12-07T15:15:20.423463+00:00",
+    "stderr_file": "command-003-stderr.txt",
+    "stdout_file": "command-003-stdout.txt"
+  },
+  {
+    "argv": [
+      "git",
+      "-C",
+      "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/committed_secret",
+      "rev-parse",
+      "HEAD"
+    ],
+    "duration_seconds": 0.12084020099973714,
+    "observer": "app.services.source_verifier",
+    "reports": [],
+    "returncode": 0,
+    "started_at": "2026-12-07T15:15:20.545369+00:00",
+    "stderr_file": "command-004-stderr.txt",
+    "stdout_file": "command-004-stdout.txt"
+  },
+  {
+    "argv": [
+      "git",
+      "-C",
+      "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/committed_secret",
+      "rev-parse",
+      "--show-toplevel"
+    ],
+    "duration_seconds": 0.08139257099901442,
+    "observer": "app.services.source_verifier",
+    "reports": [],
+    "returncode": 0,
+    "started_at": "2026-12-07T15:15:20.762758+00:00",
+    "stderr_file": "command-005-stderr.txt",
+    "stdout_file": "command-005-stdout.txt"
+  },
+  {
+    "argv": [
+      "git",
+      "-C",
+      "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/committed_secret",
+      "rev-parse",
+      "HEAD"
+    ],
+    "duration_seconds": 0.10967246700056421,
+    "observer": "app.services.source_verifier",
+    "reports": [],
+    "returncode": 0,
+    "started_at": "2026-12-07T15:15:20.895210+00:00",
+    "stderr_file": "command-006-stderr.txt",
+    "stdout_file": "command-006-stdout.txt"
+  },
+  {
+    "argv": [
+      "git",
+      "-C",
+      "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/committed_secret",
+      "show",
+      "-s",
+      "--format=%an",
+      "HEAD"
+    ],
+    "duration_seconds": 0.1703188079991378,
+    "observer": "app.services.source_verifier",
+    "reports": [],
+    "returncode": 0,
+    "started_at": "2026-12-07T15:15:21.025448+00:00",
+    "stderr_file": "command-007-stderr.txt",
+    "stdout_file": "command-007-stdout.txt"
+  },
+  {
+    "argv": [
+      "git",
+      "-C",
+      "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/committed_secret",
+      "show",
+      "-s",
+      "--format=%s",
+      "HEAD"
+    ],
+    "duration_seconds": 0.15547667399914644,
+    "observer": "app.services.source_verifier",
+    "reports": [],
+    "returncode": 0,
+    "started_at": "2026-12-07T15:15:21.210585+00:00",
+    "stderr_file": "command-008-stderr.txt",
+    "stdout_file": "command-008-stdout.txt"
+  },
+  {
+    "argv": [
+      "git",
+      "-C",
+      "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/committed_secret",
+      "show",
+      "-s",
+      "--format=%cI",
+      "HEAD"
+    ],
+    "duration_seconds": 0.15691974600122194,
+    "observer": "app.services.source_verifier",
+    "reports": [],
+    "returncode": 0,
+    "started_at": "2026-12-07T15:15:21.382580+00:00",
+    "stderr_file": "command-009-stderr.txt",
+    "stdout_file": "command-009-stdout.txt"
+  },
+  {
+    "argv": [
+      "git",
+      "-C",
+      "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/committed_secret",
+      "log",
+      "-1",
+      "--format=%G?",
+      "HEAD"
+    ],
+    "duration_seconds": 0.12048648999916622,
+    "observer": "app.services.source_verifier",
+    "reports": [],
+    "returncode": 0,
+    "started_at": "2026-12-07T15:15:21.551494+00:00",
+    "stderr_file": "command-010-stderr.txt",
+    "stdout_file": "command-010-stdout.txt"
+  },
+  {
+    "argv": [
+      "git",
+      "-C",
+      "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/committed_secret",
+      "cat-file",
+      "commit",
+      "HEAD"
+    ],
+    "duration_seconds": 0.09099318400149059,
+    "observer": "app.services.source_verifier",
+    "reports": [],
+    "returncode": 0,
+    "started_at": "2026-12-07T15:15:21.685997+00:00",
+    "stderr_file": "command-011-stderr.txt",
+    "stdout_file": "command-011-stdout.txt"
+  },
+  {
+    "argv": [
+      "git",
+      "-C",
+      "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/committed_secret",
+      "status",
+      "--porcelain"
+    ],
+    "duration_seconds": 0.15488685499985877,
+    "observer": "app.services.source_verifier",
+    "reports": [],
+    "returncode": 0,
+    "started_at": "2026-12-07T15:15:21.789717+00:00",
+    "stderr_file": "command-012-stderr.txt",
+    "stdout_file": "command-012-stdout.txt"
+  },
+  {
+    "argv": [
+      "/usr/local/bin/gitleaks",
+      "version"
+    ],
+    "duration_seconds": 0.43811000999994576,
+    "observer": "app.services.source_verifier",
+    "reports": [],
+    "returncode": 0,
+    "started_at": "2026-12-07T15:15:21.956685+00:00",
+    "stderr_file": "command-013-stderr.txt",
+    "stdout_file": "command-013-stdout.txt"
+  },
+  {
+    "argv": [
+      "/usr/local/bin/gitleaks",
+      "git",
+      "--config",
+      "/tmp/securesphere-gitleaks-50b0c6w0/gitleaks.toml",
+      "--gitleaks-ignore-path",
+      "/tmp/securesphere-gitleaks-50b0c6w0/.gitleaksignore",
+      "--ignore-gitleaks-allow",
+      "--redact",
+      "--exit-code",
+      "2",
+      "--report-format",
+      "json",
+      "--report-path",
+      "/tmp/securesphere-gitleaks-50b0c6w0/report.json",
+      "--no-banner",
+      "--no-color",
+      "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/committed_secret"
+    ],
+    "duration_seconds": 1.1040970769990963,
+    "observer": "app.services.source_verifier",
+    "reports": [
+      "command-014-raw-gitleaks.json"
+    ],
+    "returncode": 2,
+    "started_at": "2026-12-07T15:15:22.407405+00:00",
+    "stderr_file": "command-014-stderr.txt",
+    "stdout_file": "command-014-stdout.txt"
+  },
+  {
+    "argv": [
+      "/usr/local/bin/opa",
+      "version"
+    ],
+    "duration_seconds": 0.029001748998780386,
+    "observer": "app.services.policy_service",
+    "reports": [],
+    "returncode": 0,
+    "started_at": "2026-12-07T15:15:23.537294+00:00",
+    "stderr_file": "command-015-stderr.txt",
+    "stdout_file": "command-015-stdout.txt"
+  },
+  {
+    "argv": [
+      "/usr/local/bin/opa",
+      "eval",
+      "--fail",
+      "--strict",
+      "--strict-builtin-errors",
+      "--format=json",
+      "--timeout",
+      "15s",
+      "--data",
+      "/tmp/securesphere-policy-_ew4l38z/gate.rego",
+      "--input",
+      "/tmp/securesphere-policy-_ew4l38z/input.json",
+      "data.securesphere.decision"
+    ],
+    "data_file": "command-016-platform-policy.rego",
+    "duration_seconds": 0.04262957399987499,
+    "input_file": "command-016-policy-input.json",
+    "observer": "app.services.policy_service",
+    "reports": [],
+    "returncode": 0,
+    "started_at": "2026-12-07T15:15:23.579045+00:00",
+    "stderr_file": "command-016-stderr.txt",
+    "stdout_file": "command-016-stdout.txt"
+  },
+  {
+    "argv": [
+      "git",
+      "-C",
+      "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/committed_secret",
+      "rev-parse",
+      "--show-toplevel"
+    ],
+    "duration_seconds": 0.04185239500111493,
+    "observer": "app.services.source_verifier",
+    "reports": [],
+    "returncode": 0,
+    "started_at": "2026-12-07T15:15:23.661111+00:00",
+    "stderr_file": "command-017-stderr.txt",
+    "stdout_file": "command-017-stdout.txt"
+  },
+  {
+    "argv": [
+      "git",
+      "-C",
+      "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/committed_secret",
+      "status",
+      "--porcelain",
+      "--untracked-files=all"
+    ],
+    "duration_seconds": 0.2609856109993416,
+    "observer": "app.services.source_verifier",
+    "reports": [],
+    "returncode": 0,
+    "started_at": "2026-12-07T15:15:23.838410+00:00",
+    "stderr_file": "command-018-stderr.txt",
+    "stdout_file": "command-018-stdout.txt"
+  },
+  {
+    "argv": [
+      "git",
+      "-C",
+      "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/committed_secret",
+      "ls-files",
+      "--error-unmatch",
+      "--",
+      "requirements.txt"
+    ],
+    "duration_seconds": 0.07004380100079288,
+    "observer": "app.services.source_verifier",
+    "reports": [],
+    "returncode": 0,
+    "started_at": "2026-12-07T15:15:24.117754+00:00",
+    "stderr_file": "command-019-stderr.txt",
+    "stdout_file": "command-019-stdout.txt"
+  },
+  {
+    "argv": [
+      "git",
+      "-C",
+      "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/committed_secret",
+      "ls-files",
+      "--stage",
+      "--error-unmatch",
+      "--",
+      "requirements.txt"
+    ],
+    "duration_seconds": 0.08300390700060234,
+    "observer": "app.services.source_verifier",
+    "reports": [],
+    "returncode": 0,
+    "started_at": "2026-12-07T15:15:24.256209+00:00",
+    "stderr_file": "command-020-stderr.txt",
+    "stdout_file": "command-020-stdout.txt"
+  },
+  {
+    "argv": [
+      "git",
+      "-C",
+      "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/committed_secret",
+      "rev-parse",
+      "HEAD"
+    ],
+    "duration_seconds": 0.10894466700119665,
+    "observer": "app.services.source_verifier",
+    "reports": [],
+    "returncode": 0,
+    "started_at": "2026-12-07T15:15:24.364089+00:00",
+    "stderr_file": "command-021-stderr.txt",
+    "stdout_file": "command-021-stdout.txt"
+  },
+  {
+    "argv": [
+      "/usr/local/bin/opa",
+      "version"
+    ],
+    "duration_seconds": 0.033326671000395436,
+    "observer": "app.services.policy_service",
+    "reports": [],
+    "returncode": 0,
+    "started_at": "2026-12-07T15:15:24.520658+00:00",
+    "stderr_file": "command-022-stderr.txt",
+    "stdout_file": "command-022-stdout.txt"
+  },
+  {
+    "argv": [
+      "/usr/local/bin/opa",
+      "eval",
+      "--fail",
+      "--strict",
+      "--strict-builtin-errors",
+      "--format=json",
+      "--timeout",
+      "15s",
+      "--data",
+      "/tmp/securesphere-policy-_b1mbkgt/gate.rego",
+      "--input",
+      "/tmp/securesphere-policy-_b1mbkgt/input.json",
+      "data.securesphere.decision"
+    ],
+    "data_file": "command-023-platform-policy.rego",
+    "duration_seconds": 0.053678860000218265,
+    "input_file": "command-023-policy-input.json",
+    "observer": "app.services.policy_service",
+    "reports": [],
+    "returncode": 0,
+    "started_at": "2026-12-07T15:15:24.570101+00:00",
+    "stderr_file": "command-023-stderr.txt",
+    "stdout_file": "command-023-stdout.txt"
+  },
+  {
+    "argv": [
+      "/usr/local/bin/opa",
+      "version"
+    ],
+    "duration_seconds": 0.033515041001010104,
+    "observer": "app.services.policy_service",
+    "reports": [],
+    "returncode": 0,
+    "started_at": "2026-12-07T15:15:24.661839+00:00",
+    "stderr_file": "command-024-stderr.txt",
+    "stdout_file": "command-024-stdout.txt"
+  },
+  {
+    "argv": [
+      "/usr/local/bin/opa",
+      "eval",
+      "--fail",
+      "--strict",
+      "--strict-builtin-errors",
+      "--format=json",
+      "--timeout",
+      "15s",
+      "--data",
+      "/tmp/securesphere-policy-qk8gq1z1/gate.rego",
+      "--input",
+      "/tmp/securesphere-policy-qk8gq1z1/input.json",
+      "data.securesphere.decision"
+    ],
+    "data_file": "command-025-platform-policy.rego",
+    "duration_seconds": 0.05465916000139259,
+    "input_file": "command-025-policy-input.json",
+    "observer": "app.services.policy_service",
+    "reports": [],
+    "returncode": 0,
+    "started_at": "2026-12-07T15:15:24.717253+00:00",
+    "stderr_file": "command-025-stderr.txt",
+    "stdout_file": "command-025-stdout.txt"
+  },
+  {
+    "argv": [
+      "/usr/local/bin/opa",
+      "version"
+    ],
+    "duration_seconds": 0.034552205999716534,
+    "observer": "app.services.policy_service",
+    "reports": [],
+    "returncode": 0,
+    "started_at": "2026-12-07T15:15:24.816245+00:00",
+    "stderr_file": "command-026-stderr.txt",
+    "stdout_file": "command-026-stdout.txt"
+  },
+  {
+    "argv": [
+      "/usr/local/bin/opa",
+      "eval",
+      "--fail",
+      "--strict",
+      "--strict-builtin-errors",
+      "--format=json",
+      "--timeout",
+      "15s",
+      "--data",
+      "/tmp/securesphere-policy-j6jh3fqj/gate.rego",
+      "--input",
+      "/tmp/securesphere-policy-j6jh3fqj/input.json",
+      "data.securesphere.decision"
+    ],
+    "data_file": "command-027-platform-policy.rego",
+    "duration_seconds": 0.05793701500078896,
+    "input_file": "command-027-policy-input.json",
+    "observer": "app.services.policy_service",
+    "reports": [],
+    "returncode": 0,
+    "started_at": "2026-12-07T15:15:24.872382+00:00",
+    "stderr_file": "command-027-stderr.txt",
+    "stdout_file": "command-027-stdout.txt"
+  }
+]

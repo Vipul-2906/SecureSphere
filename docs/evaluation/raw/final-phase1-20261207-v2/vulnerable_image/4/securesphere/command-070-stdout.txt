@@ -1,0 +1,23 @@
+{
+  "result": [
+    {
+      "expressions": [
+        {
+          "value": {
+            "allow": false,
+            "reasons": [
+              "container_severity:CRITICAL",
+              "container_severity:HIGH",
+              "failed_stage:container"
+            ]
+          },
+          "text": "data.securesphere.decision",
+          "location": {
+            "row": 1,
+            "col": 1
+          }
+        }
+      ]
+    }
+  ]
+}

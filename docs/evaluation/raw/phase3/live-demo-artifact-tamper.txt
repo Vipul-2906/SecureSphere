@@ -1,0 +1,4 @@
+PASS | real signing verifier rejected the post-signing artifact mutation
+Verifier reason: artifact_size_mismatch
+Original artifact unchanged: True
+Scope: disposable copied release; stored passing evidence and original signature were unchanged.

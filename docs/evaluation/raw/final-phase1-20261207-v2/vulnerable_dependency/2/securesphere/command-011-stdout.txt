@@ -1,0 +1,5 @@
+tree 2443c7a92a8ca440384888fb7b7c240c7c8616ff
+author SecureSphere Evaluation Fixture <evaluation@invalid.invalid> 1796656465 +0000
+committer SecureSphere Evaluation Fixture <evaluation@invalid.invalid> 1796656465 +0000
+
+Synthetic evaluation fixture: vulnerable_dependency

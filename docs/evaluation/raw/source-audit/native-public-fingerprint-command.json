@@ -1,0 +1,27 @@
+{
+  "argv": [
+    "docker",
+    "run",
+    "--rm",
+    "--interactive",
+    "--network",
+    "none",
+    "--read-only",
+    "--label",
+    "securesphere.evaluation=true",
+    "--mount",
+    "type=bind,source=D:\\Project\\SecureSphere\\SecureSphere\\docs\\evaluation\\raw\\source-audit,target=/out",
+    "--entrypoint",
+    "gitleaks",
+    "sha256:9c7feb7ac1c8ecd2c678e3ba48d6038a9004258e3246ba5d89892fdf1c9527d8",
+    "stdin",
+    "--redact",
+    "--no-banner",
+    "--report-format=json",
+    "--report-path=/out/native-public-fingerprint-audit.json"
+  ],
+  "input": "actual prior clean smoke pipeline-result.json",
+  "returncode": 0,
+  "stdout": "",
+  "stderr": "\u001b[90m3:10PM\u001b[0m \u001b[32mINF\u001b[0m \u001b[1mscanned ~21464 bytes (21.46 KB) in 230ms\u001b[0m\n\u001b[90m3:10PM\u001b[0m \u001b[32mINF\u001b[0m \u001b[1mno leaks found\u001b[0m\n"
+}

@@ -1,0 +1,13 @@
+securesphere-api
+securesphere-runner-1
+securesphere-migrate-1
+securesphere-db-1
+securesphere-grafana-1
+securesphere-prometheus-1
+securesphere-local-control-plane
+securesphere-local-registry
+securesphere-control-plane
+securesphere-postgres
+adoring_northcutt
+wizardly_ellis
+minikube

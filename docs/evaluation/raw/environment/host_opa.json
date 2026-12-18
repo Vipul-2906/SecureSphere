@@ -1,0 +1,10 @@
+{
+  "command": [
+    "D:\\Project\\SecureSphere\\.verification\\tools\\opa_windows_amd64.exe",
+    "version"
+  ],
+  "returncode": 0,
+  "stdout": "Version: 1.23.0\nBuild Commit: 7c0ba9de299900febb624e46c8255fdf97847b12\nBuild Timestamp: 2026-11-26T17:33:33Z\nBuild Hostname: \nGo Version: go1.27.4\nPlatform: windows/amd64\nRego Version: v1\nWebAssembly: available\n",
+  "stderr": "",
+  "elapsed_seconds": 0.28348689999984344
+}

@@ -1,0 +1,4 @@
+2026-12-07T09:57:12Z	INFO	[vulndb] Need to update DB
+2026-12-07T09:57:12Z	INFO	[vulndb] Downloading vulnerability DB...
+2026-12-07T09:57:12Z	INFO	[vulndb] Downloading artifact...	repo="mirror.gcr.io/aquasec/trivy-db:2"
+2026-12-07T09:58:24Z	INFO	[vulndb] Artifact successfully downloaded	repo="mirror.gcr.io/aquasec/trivy-db:2"

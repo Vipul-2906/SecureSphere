@@ -1,0 +1,2 @@
+Private key written to D:\Project\SecureSphere\.securesphere-phase2-image-signature\other.key
+Public key written to D:\Project\SecureSphere\.securesphere-phase2-image-signature\other.pub

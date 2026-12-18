@@ -1,0 +1,13 @@
+{
+  "argv": [
+    "D:/Project/SecureSphere/.venv/Scripts/python.exe",
+    "scripts/runtime_rule_demo.py",
+    "--help"
+  ],
+  "cwd": "D:\\Project\\SecureSphere\\SecureSphere",
+  "started_at_utc": "2026-12-08T08:49:21.364760+00:00",
+  "elapsed_seconds": 0.4310847000015201,
+  "returncode": 0,
+  "stdout": "usage: runtime_rule_demo.py [-h] [--state-directory STATE_DIRECTORY]\n                            {sensitive-write,token-read,tcp-connect,root-uid}\n\nTrigger one harmless syscall in the integration's verified, hardened Pod.\n\npositional arguments:\n  {sensitive-write,token-read,tcp-connect,root-uid}\n\noptions:\n  -h, --help            show this help message and exit\n  --state-directory STATE_DIRECTORY\n",
+  "stderr": ""
+}

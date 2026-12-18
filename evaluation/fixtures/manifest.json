@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "common": "common",
+  "description": "Controlled input definitions, not measured detection results. Materialize separate Git repositories outside the platform checkout.",
+  "cases": [
+    {
+      "id": "committed_secret",
+      "title": "Committed non-live credential pattern",
+      "kind": "committed_secret",
+      "expected_stage": "source",
+      "expected_problem": "A generated non-live token is committed to this fixture's own Git history.",
+      "overlays": {},
+      "mutations": [
+        {"kind": "seeded_secret", "template": "committed_secret/seeded-secret.env.in", "target": "seeded-secret.env"}
+      ]
+    },
+    {
+      "id": "vulnerable_dependency",
+      "title": "Pinned dependency with a known-advisory candidate",
+      "kind": "vulnerable_dependency",
+      "expected_stage": "dependency",
+      "expected_problem": "The lockfile pins an intentionally old Jinja2 release. The run must retain the scanner's real advisory result.",
+      "advisory_candidate": "CVE-2024-22195",
+      "overlays": {"requirements.txt": "vulnerable_dependency/requirements.txt"},
+      "mutations": []
+    },
+    {
+      "id": "unpinned_requirements",
+      "title": "Unpinned dependency requirement",
+      "kind": "unpinned_requirements",
+      "expected_stage": "input_validation",
+      "expected_problem": "An inequality replaces an exact dependency pin; current pipeline preflight rejects this before OPA is reached.",
+      "overlays": {"requirements.txt": "unpinned_requirements/requirements.txt"},
+      "mutations": []
+    },
+    {
+      "id": "tampered_artifact",
+      "title": "Artifact changed after signing",
+      "kind": "tampered_artifact",
+      "expected_stage": "signing",
+      "expected_problem": "The harness changes the actual built wheel after real signing and invokes the real public-key verifier again.",
+      "overlays": {},
+      "mutations": [{"kind": "tamper_after_signing"}]
+    },
+    {
+      "id": "vulnerable_image",
+      "title": "Known-vulnerable package in the runtime image",
+      "kind": "vulnerable_image",
+      "expected_stage": "container",
+      "expected_problem": "Only the independently provisioned evaluation runtime base contains the seeded vulnerable package; source remains the control input.",
+      "overlays": {},
+      "mutations": [{"kind": "vulnerable_runtime"}]
+    },
+    {
+      "id": "digest_mismatch",
+      "title": "Different image digest presented to admission",
+      "kind": "digest_mismatch",
+      "expected_stage": "deployment",
+      "expected_problem": "The requested digest differs from a genuinely approved clean release, without editing its persisted evidence.",
+      "overlays": {},
+      "mutations": [{"kind": "digest_mismatch"}]
+    },
+    {
+      "id": "clean",
+      "title": "Control without an intentionally seeded problem",
+      "kind": "clean",
+      "expected_stage": null,
+      "expected_problem": null,
+      "overlays": {},
+      "mutations": []
+    }
+  ]
+}

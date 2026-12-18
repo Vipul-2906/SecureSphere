@@ -1,0 +1,21 @@
+{
+  "result": [
+    {
+      "expressions": [
+        {
+          "value": {
+            "allow": false,
+            "reasons": [
+              "failed_stage:source"
+            ]
+          },
+          "text": "data.securesphere.decision",
+          "location": {
+            "row": 1,
+            "col": 1
+          }
+        }
+      ]
+    }
+  ]
+}

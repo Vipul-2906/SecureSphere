@@ -1,0 +1,6 @@
+{
+  "path": "/raw/tampered-inventory/packaging-26.3.dist-info/METADATA",
+  "original_sha256": "70fdb89fc4d4a9a043bf7372b8972bcc883fddff34ab55e9cf80d73875384763",
+  "tampered_sha256": "d4bdafa15c4ad3ed3171e013d2c263d3421ab987cd80238a923b535fae617f44",
+  "operation": "Controlled edit of only packaging Version metadata from26.3to0.0"
+}

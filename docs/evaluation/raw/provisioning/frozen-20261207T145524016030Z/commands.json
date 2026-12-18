@@ -1,0 +1,83 @@
+[
+  {
+    "command": [
+      "docker",
+      "ps",
+      "--all",
+      "--format",
+      "{{.Names}}"
+    ],
+    "started_at_utc": "2026-12-07T14:55:24.017030+00:00",
+    "elapsed_seconds": 0.22902959999919403,
+    "returncode": 0,
+    "stdout_file": "01-container-list.stdout.txt",
+    "stderr_file": "01-container-list.stderr.txt",
+    "redaction": "known credential values only; input/environment/private files are not logged"
+  },
+  {
+    "command": [
+      "docker",
+      "container",
+      "inspect",
+      "--format",
+      "{\"id\":{{json .Id}},\"name\":{{json .Name}},\"labels\":{{json .Config.Labels}},\"running\":{{json .State.Running}}}",
+      "securesphere-evaluation-db"
+    ],
+    "started_at_utc": "2026-12-07T14:55:24.247246+00:00",
+    "elapsed_seconds": 0.11615519999759272,
+    "returncode": 0,
+    "stdout_file": "02-database-identity.stdout.txt",
+    "stderr_file": "02-database-identity.stderr.txt",
+    "redaction": "known credential values only; input/environment/private files are not logged"
+  },
+  {
+    "command": [
+      "docker",
+      "exec",
+      "5fcd4e93efbedb837f494d50c90ba3ef81f3e4d86fda4c0e8308237c96387291",
+      "postgres",
+      "--version"
+    ],
+    "started_at_utc": "2026-12-07T14:55:24.364661+00:00",
+    "elapsed_seconds": 0.2336661000008462,
+    "returncode": 0,
+    "stdout_file": "03-postgres-version.stdout.txt",
+    "stderr_file": "03-postgres-version.stderr.txt",
+    "redaction": "known credential values only; input/environment/private files are not logged"
+  },
+  {
+    "command": [
+      "docker",
+      "run",
+      "--rm",
+      "--network",
+      "none",
+      "--read-only",
+      "--cap-drop",
+      "ALL",
+      "--security-opt",
+      "no-new-privileges:true",
+      "--user",
+      "10001:0",
+      "--tmpfs",
+      "/tmp:rw,noexec,nosuid,size=512m,mode=1777",
+      "--env",
+      "HOME=/tmp",
+      "--label",
+      "securesphere.evaluation=true",
+      "--label",
+      "securesphere.evaluation.owner=securesphere-evaluation",
+      "--entrypoint",
+      "python",
+      "sha256:20bfd244e926253d3643796e0791ffc1b770e38de8ebbac98344ea55300ded6b",
+      "-c",
+      "import json,subprocess,sys\ncommands=[['python','--version'],['git','--version'],['gitleaks','version'],['osv-scanner','--version'],['syft','version'],['cosign','version'],['trivy','--version'],['opa','version'],['docker','--version']]\nfor arguments in commands:\n r=subprocess.run(arguments,capture_output=True,text=True,timeout=30)\n print(json.dumps({'command':arguments,'returncode':r.returncode,'stdout':r.stdout,'stderr':r.stderr}),flush=True)\n if r.returncode:sys.exit(r.returncode)\n"
+    ],
+    "started_at_utc": "2026-12-07T14:55:24.599465+00:00",
+    "elapsed_seconds": 2.246714400000201,
+    "returncode": 0,
+    "stdout_file": "04-actual-frozen-tool-versions.stdout.txt",
+    "stderr_file": "04-actual-frozen-tool-versions.stderr.txt",
+    "redaction": "known credential values only; input/environment/private files are not logged"
+  }
+]

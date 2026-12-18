@@ -1,0 +1,3 @@
+PASS | integration-owned PostgreSQL rejected UPDATE of finalized policy decision
+PASS | attempt ran in an explicit transaction; the connection rolled back after trigger rejection
+The existing securesphere project and its database were not selected.

@@ -1,0 +1,192 @@
+{
+  "evidence": [
+    {
+      "checked_at": "2026-12-07T15:15:23.524992+00:00",
+      "details": {
+        "author_name": "SecureSphere Evaluation Fixture",
+        "commit_hash": "1ab1c63bf0557f551859fba93afb3a21eebdb04c",
+        "commit_subject": "Synthetic evaluation fixture: committed_secret",
+        "committed_at": "2026-12-07T15:14:23Z",
+        "failures": [
+          "1 secret finding(s) detected"
+        ],
+        "input_identity": {
+          "commit_hash": "1ab1c63bf0557f551859fba93afb3a21eebdb04c",
+          "lockfile_sha256": "d1d4bf194572f1d467cbdd9b09aef63bacc854a4b18376e1cc291dcd7bac7abc",
+          "requirements_sha256": {
+            "requirements.txt": "d1d4bf194572f1d467cbdd9b09aef63bacc854a4b18376e1cc291dcd7bac7abc"
+          }
+        },
+        "repository": "committed_secret",
+        "secret_scan": {
+          "findings_count": 1,
+          "status": "findings",
+          "tool": "gitleaks",
+          "version": "8.30.1"
+        },
+        "secret_scan_scope": "committed_history_only",
+        "signature_required": false,
+        "signature_status": "unsigned",
+        "warnings": [
+          "Commit signature is not confirmed as trusted: unsigned"
+        ],
+        "working_tree_status": "clean"
+      },
+      "evidence_id": "source-fccbc15a5fcd",
+      "findings_count": 1,
+      "pipeline_run_id": "run-8a18e502ca96",
+      "policy_decision": "not_evaluated",
+      "stage": "source",
+      "status": "fail",
+      "summary": "Commit 1ab1c63bf055; 1 secret finding(s); signature unsigned; working tree clean.",
+      "tool_name": "git+gitleaks"
+    },
+    {
+      "checked_at": "2026-12-07T15:15:24.519840+00:00",
+      "details": {
+        "execution_status": "blocked",
+        "input_identity": {
+          "commit_hash": "1ab1c63bf0557f551859fba93afb3a21eebdb04c",
+          "lockfile_sha256": "d1d4bf194572f1d467cbdd9b09aef63bacc854a4b18376e1cc291dcd7bac7abc",
+          "requirements_sha256": {
+            "requirements.txt": "d1d4bf194572f1d467cbdd9b09aef63bacc854a4b18376e1cc291dcd7bac7abc"
+          }
+        }
+      },
+      "evidence_id": "build-dac5e245ed21",
+      "findings_count": 1,
+      "pipeline_run_id": "run-8a18e502ca96",
+      "policy_decision": "not_evaluated",
+      "stage": "build",
+      "status": "fail",
+      "summary": "Build was not executed because a prerequisite stage failed.",
+      "tool_name": "docker-isolated-build"
+    },
+    {
+      "checked_at": "2026-12-07T15:15:24.661277+00:00",
+      "details": {
+        "execution_status": "blocked",
+        "signature_status": "not_verified"
+      },
+      "evidence_id": "signing-946aaa86b8e7",
+      "findings_count": 1,
+      "pipeline_run_id": "run-8a18e502ca96",
+      "policy_decision": "not_evaluated",
+      "stage": "signing",
+      "status": "fail",
+      "summary": "Signing was blocked because a prerequisite stage failed.",
+      "tool_name": "cosign"
+    },
+    {
+      "details": {
+        "artifact_binding_verified": false,
+        "execution_status": "blocked"
+      },
+      "evidence_id": "container-b173d4663736",
+      "findings_count": 1,
+      "pipeline_run_id": "run-8a18e502ca96",
+      "stage": "container",
+      "status": "fail",
+      "summary": "Container verification was blocked by a prerequisite or policy decision.",
+      "tool_name": "trivy"
+    }
+  ],
+  "evidence_count": 4,
+  "pipeline_run_id": "run-8a18e502ca96",
+  "policy_decision": "deny",
+  "policy_evaluations": [
+    {
+      "checked_at": "2026-12-07T15:15:23.536773+00:00",
+      "decision": "deny",
+      "evidence_ids": [
+        "source-fccbc15a5fcd"
+      ],
+      "input_sha256": "cdbeb32e3d50566754005a0d4e8ad8122cd82ff78e304f19305903dd14c8049c",
+      "opa_version": "1.23.0",
+      "policy_id": "securesphere-stage-gate",
+      "policy_scope": "verification",
+      "policy_sha256": "4bccedeeb51c72e7df241430db823eb61a3cf4f9c5866ecf780aff39a46454ab",
+      "policy_version": "1.1.0",
+      "reasons": [
+        "failed_stage:source"
+      ],
+      "stage": "source"
+    },
+    {
+      "checked_at": "2026-12-07T15:15:24.520169+00:00",
+      "decision": "deny",
+      "evidence_ids": [
+        "source-fccbc15a5fcd",
+        "build-dac5e245ed21"
+      ],
+      "input_sha256": "63d59d75acd59c73f72a9899c2dde99e0e95f3a1f34f9bb3ab432d7d6570a13e",
+      "opa_version": "1.23.0",
+      "policy_id": "securesphere-stage-gate",
+      "policy_scope": "verification",
+      "policy_sha256": "4bccedeeb51c72e7df241430db823eb61a3cf4f9c5866ecf780aff39a46454ab",
+      "policy_version": "1.1.0",
+      "reasons": [
+        "failed_stage:build",
+        "failed_stage:source",
+        "missing_evidence:dependency",
+        "missing_evidence:sbom"
+      ],
+      "stage": "build"
+    },
+    {
+      "checked_at": "2026-12-07T15:15:24.661459+00:00",
+      "decision": "deny",
+      "evidence_ids": [
+        "source-fccbc15a5fcd",
+        "build-dac5e245ed21",
+        "signing-946aaa86b8e7"
+      ],
+      "input_sha256": "a83afa6a75d64130eee73b0d038e0111ba3339e8559c94ca8b08cdb5fd68bd92",
+      "opa_version": "1.23.0",
+      "policy_id": "securesphere-stage-gate",
+      "policy_scope": "verification",
+      "policy_sha256": "4bccedeeb51c72e7df241430db823eb61a3cf4f9c5866ecf780aff39a46454ab",
+      "policy_version": "1.1.0",
+      "reasons": [
+        "artifact_signatures_not_verified",
+        "failed_stage:build",
+        "failed_stage:signing",
+        "failed_stage:source",
+        "missing_evidence:dependency",
+        "missing_evidence:sbom"
+      ],
+      "stage": "signing"
+    },
+    {
+      "checked_at": "2026-12-07T15:15:24.815936+00:00",
+      "decision": "deny",
+      "evidence_ids": [
+        "source-fccbc15a5fcd",
+        "build-dac5e245ed21",
+        "signing-946aaa86b8e7",
+        "container-b173d4663736"
+      ],
+      "input_sha256": "54fe4eac098713d0e68eaf97f8a2baf255edfa89d123e6ff4042a52f4bf814fd",
+      "opa_version": "1.23.0",
+      "policy_id": "securesphere-stage-gate",
+      "policy_scope": "verification",
+      "policy_sha256": "4bccedeeb51c72e7df241430db823eb61a3cf4f9c5866ecf780aff39a46454ab",
+      "policy_version": "1.1.0",
+      "reasons": [
+        "artifact_signatures_not_verified",
+        "failed_stage:build",
+        "failed_stage:container",
+        "failed_stage:signing",
+        "failed_stage:source",
+        "image_artifact_binding_missing",
+        "invalid_container_counts",
+        "missing_evidence:dependency",
+        "missing_evidence:sbom"
+      ],
+      "stage": "container"
+    }
+  ],
+  "policy_scope": "verification",
+  "stage_errors": [],
+  "status": "failed"
+}

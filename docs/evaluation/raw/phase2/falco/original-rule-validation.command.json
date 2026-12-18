@@ -1,0 +1,27 @@
+{
+  "command": [
+    "docker",
+    "run",
+    "--rm",
+    "--label",
+    "securesphere.evaluation=phase2-falco",
+    "--network",
+    "none",
+    "--read-only",
+    "--cap-drop",
+    "ALL",
+    "--security-opt",
+    "no-new-privileges",
+    "--mount",
+    "type=bind,source=D:\\Project\\SecureSphere\\SecureSphere,target=/workspace,readonly",
+    "--entrypoint",
+    "/usr/bin/falco",
+    "falcosecurity/falco@sha256:1562a643953f938e02f47319b5214d93a235f11f646d60e9b8a516fd5a64698e",
+    "-c",
+    "/workspace/docs/evaluation/raw/phase2/falco/validation-config.yaml",
+    "--validate",
+    "/workspace/backend/app/policies/runtime_rules.yaml"
+  ],
+  "utc": "2026-12-08T08:32:29.536049+00:00",
+  "returncode": 0
+}

@@ -1,0 +1,59 @@
+You are finalizing SecureSphere (final-year project, Graphic Era Deemed University, Team MP2026CSE50) for a viva and a live demo. The repo is the branch securesphere/complete-local-integration. Work in this order and finish each phase before the next. Do not rewrite the architecture.
+
+GROUND RULES
+- Never fabricate results. Every number in docs, README or slides must come from a command you actually ran, with the raw output saved in docs/evaluation/raw/.
+- Never weaken a fail-closed gate, an OPA policy, an immutability trigger, or a test to make something pass.
+- If something cannot be done on this machine (Docker, kind, Falco, network), say so plainly and write the exact command for the user to run instead. Do not mock it and present it as live.
+- Keep existing behaviour. Run the full backend test suite (with SECURESPHERE_TEST_OPA and SECURESPHERE_TEST_COSIGN set, against a disposable PostgreSQL) before and after every phase. Baseline: 583 passed, 0 skipped.
+- Make small commits, one per task, with clear messages.
+
+PHASE 1: Evaluation (the biggest gap; the synopsis promised a comparison with conventional CI/CD)
+1. Create evaluation/ with a reproducible script (evaluation/run_experiments.py) and a fixtures folder of small test repositories, each with ONE seeded problem:
+   a. a committed secret
+   b. a dependency with a known CVE in the lockfile
+   c. an unpinned or tampered requirements file
+   d. a tampered build artifact (altered after signing)
+   e. an image with a HIGH/CRITICAL vulnerability
+   f. an unsigned or digest-mismatched image presented to admission
+   g. a clean repository (control, to measure false positives)
+2. Baseline = a plain pipeline (checkout, install, test, build, no verification). SecureSphere = the same input through the full gated pipeline.
+3. For each scenario record: detected (yes/no) by baseline vs SecureSphere, which stage caught it, the gate decision, and the reason code. Run each scenario at least 5 times.
+4. Measure time per stage and total overhead versus the baseline (mean, min, max, std dev).
+5. Output evaluation/results.md and results.csv: a detection table, a latency table, and a short honest "limits of this evaluation" section. Also produce two charts (detection comparison, per-stage overhead).
+6. If any scenario cannot run live here, mark it "not run in this environment" and give the command to run it on the demo laptop.
+
+PHASE 2: Close verifiable gaps from the earlier review (only where feasible; otherwise document honestly)
+1. Make the SBOM installed-inventory check easy to enable in the default pipeline so the SBOM status can reach "pass" in the demo path, not only "warn". Add a test.
+2. Add SPDX output alongside CycloneDX in the SBOM stage if Syft supports it with the pinned version; update the validator and tests. If not feasible, skip and document it.
+3. Verify the signature of the final image where feasible with the existing offline-key Cosign setup, or clearly document why not. Do not add keyless signing.
+4. Add 3 to 5 more Falco runtime rules (for example a shell in a container, an unexpected outbound connection, a write to a sensitive path) with tests and a documented demo trigger for each.
+5. Do NOT add Go, Elasticsearch or Jenkins. Instead write docs/deviations.md listing every difference from the synopsis (stack, scope, tooling) with a one-line justification for each. Include the repository-assessment feature as an acknowledged extension.
+
+PHASE 3: Demo readiness
+1. Write a Linux/Windows-neutral docs/demo-runbook.md with exact commands, expected output, and timings for a 10 to 12 minute demo:
+   - Start the stack (python start.py --full)
+   - Run a clean commit through all 8 stages and show the dashboard
+   - Run a commit with a seeded secret and show the source gate block it, with the OPA reason
+   - Run a tampered artifact and show signing verification fail
+   - Admit the verified image, then deny a different digest at admission
+   - Trigger the Falco event and show trust revocation and the next admission denied
+   - Show the audit trail and the immutability trigger rejecting an UPDATE or TRUNCATE
+2. Add a scripts/preflight.py (or extend `local_stack.py doctor`) that checks everything the demo needs: Docker running in Linux mode, Python 3.12, internet reachability for GitHub and OSV, the pinned tool versions, free ports 18000/19090/13000/15010, an existing .env, and the kind cluster state. It must print PASS/FAIL per item and a clear fix for each failure.
+3. Add an offline fallback: a recorded-evidence demo mode (clearly labelled "REPLAY", never presented as live) that loads stored real evidence from a previous run into the dashboard, so the viva can continue if the network or Docker fails.
+4. Write the steps for recording a backup screen video of the whole demo.
+5. Test the full runbook end to end. Record which steps you could not run in this environment.
+
+PHASE 4: Documentation consistency
+1. Fix the version references (the implementation reference says 0.8.0; the code is 1.0.0), the "six-stage" vs "eight-stage" wording, and any command or path that is stale or wrong. Verify every command in README.md and docs/ actually exists.
+2. Update the README so the main story matches the synopsis: an 8-stage secure supply-chain verification platform first, the repository-assessment tool second.
+3. Add docs/architecture.md with one diagram of the 8 stages, the policy gates between them, the audit store, and the runtime feedback loop. Keep it consistent with the code.
+4. Add docs/limitations.md that states plainly what is not verified: workflow identity, the transparency log, final-image signing if still open, independent inventory parity, runtime sensor coverage, single-operator access control, no production PKI. Do not hide or soften these.
+
+PHASE 5: Viva preparation material
+1. docs/viva-qa.md: at least 40 likely examiner questions with short, accurate answers grounded in this code, with file references. Cover: why fail-closed, how digest binding prevents substitution, what each stage proves and does not prove, why OPA, why offline key signing instead of keyless, what the admission webhook checks, how runtime revocation works, threat model, each limitation, and why the assessment feature exists. Add a "how it differs from existing tools" answer (Trivy/Grype alone, GitHub Actions alone, Sigstore policy-controller, Kyverno).
+2. docs/who-explains-what.md: a table splitting the modules across the team members so each person can explain their part. Leave names as placeholders.
+3. A one-page glossary (SBOM, in-toto, SLSA, provenance, admission controller, Falco, OPA/Rego, TOCTOU, mTLS, digest binding).
+
+FINAL STEP
+- Run the complete test suite, the preflight check, and the demo runbook one last time. Produce FINAL_STATUS.md containing: tests passed/failed/skipped, what was verified live, what was only verified by reading code, what remains open, and an honest readiness statement.
+- Do not claim anything is production-ready. This is a local prototype.

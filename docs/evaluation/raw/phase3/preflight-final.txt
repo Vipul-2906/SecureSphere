@@ -1,0 +1,16 @@
+PASS | Python 3.12+ | 3.12.14
+PASS | Docker Linux daemon | linux 29.8.2
+PASS | GitHub reachability | HTTPS endpoint reachable
+PASS | OSV reachability | HTTPS endpoint reachable
+PASS | Pinned tool versions | gitleaks 8.30.1, osv_scanner 2.7.1, syft 1.57.1, cosign 3.1.6, trivy 0.77.0, opa 1.23.0
+PASS | Private .env | required keys present; values withheld
+PASS | Configured Git source | configured source repository is readable
+PASS | Configured lockfile | source lockfile exists
+PASS | Port 18000 | in use by the running owned integration service
+PASS | Port 19090 | in use by the running owned integration service
+PASS | Port 13000 | in use by the running owned integration service
+PASS | Port 15010 | in use by the running owned integration service
+PASS | Integration Kind cluster | owned integration Kind node found
+
+Preflight: 13/13 checks passed.
+This check is read-only; it does not create, stop, or modify containers, volumes, networks, or clusters.

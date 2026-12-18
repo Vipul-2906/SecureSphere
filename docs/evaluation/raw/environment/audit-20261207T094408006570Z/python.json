@@ -1,0 +1,10 @@
+{
+  "command": [
+    "D:/Project/SecureSphere/.venv/Scripts/python.exe",
+    "--version"
+  ],
+  "returncode": 0,
+  "stdout": "Python 3.12.14\n",
+  "stderr": "",
+  "elapsed_seconds": 0.04936450000059267
+}

@@ -1,0 +1,12 @@
+{
+  "command": [
+    "docker",
+    "info",
+    "--format",
+    "{{json .ServerVersion}} {{json .OSType}} {{json .Architecture}} {{json .OperatingSystem}}"
+  ],
+  "returncode": 1,
+  "stdout": "\"\" \"\" \"\" \"\"\n",
+  "stderr": "failed to connect to the docker API at npipe:////./pipe/dockerDesktopLinuxEngine; check if the path is correct and if the daemon is running: open //./pipe/dockerDesktopLinuxEngine: The system cannot find the file specified.\n",
+  "elapsed_seconds": 1.4208017999990261
+}

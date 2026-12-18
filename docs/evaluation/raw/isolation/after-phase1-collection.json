@@ -1,0 +1,353 @@
+{
+  "recorded_at_utc": "2026-12-08T08:03:23.453067+00:00",
+  "operation": "read-only Docker identity and mount inspection; no SQL or lifecycle operations",
+  "scope": "Pre-existing securesphere Compose resources and named historical Kind/registry containers",
+  "containers": [
+    {
+      "id": "cab4c58399c40c76b093bc9bd83e751a5fe73e1de17aa1da19ab94a4f92aa26e",
+      "name": "/securesphere-api",
+      "created": "2026-12-06T09:49:40.080177399Z",
+      "image_id": "sha256:4c977ee1f200faae5c32fe81eeea5cf8ff1fb0158ad985031a720a876e1aa181",
+      "compose_project": "securesphere",
+      "compose_service": "api",
+      "mounts": [
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "D:\\Project\\SecureSphere\\.securesphere-local\\api-tls",
+          "Destination": "/runner-client",
+          "RW": false
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "D:/Project/SecureSphere/SecureSphere",
+          "Destination": "/source",
+          "RW": false
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "D:/Project/SecureSphere/.securesphere-local/metrics-token.txt",
+          "Destination": "/run/secrets/metrics_token",
+          "RW": false
+        }
+      ]
+    },
+    {
+      "id": "57c352b8ffdb561b87e0d99a0764406160e78d4a8b34b3389691083967269b58",
+      "name": "/securesphere-control-plane",
+      "created": "2026-09-22T10:41:34.567409241Z",
+      "image_id": "sha256:7416a61b42b1662ca6ca89f02028ac133a309a2a30ba309614e8ec94d976dc5a",
+      "compose_project": null,
+      "compose_service": null,
+      "mounts": [
+        {
+          "Type": "volume",
+          "Name": "31b5377d2cf121a4edef52cc8f585b17e819a3d3ba8a16978ae751a2ffca84ca",
+          "Source": "/var/lib/docker/volumes/31b5377d2cf121a4edef52cc8f585b17e819a3d3ba8a16978ae751a2ffca84ca/_data",
+          "Destination": "/var",
+          "RW": true
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/lib/modules",
+          "Destination": "/lib/modules",
+          "RW": false
+        }
+      ]
+    },
+    {
+      "id": "15f30af6dbc219aae745945ca297516dfa3a7ef6e88ae0e8dfb1f152d6a6d72a",
+      "name": "/securesphere-db-1",
+      "created": "2026-12-06T02:02:50.276607311Z",
+      "image_id": "sha256:a3b7f434b2dc57ce85a67e171163eb8ab1a1ebcb39d27484661f26b1dfbe30d6",
+      "compose_project": "securesphere",
+      "compose_service": "db",
+      "mounts": [
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/run/desktop/mnt/host/d/Project/SecureSphere/SecureSphere/backend/db-init.sh",
+          "Destination": "/docker-entrypoint-initdb.d/10-app-role.sh",
+          "RW": false
+        },
+        {
+          "Type": "volume",
+          "Name": "securesphere_postgres-data",
+          "Source": "/var/lib/docker/volumes/securesphere_postgres-data/_data",
+          "Destination": "/var/lib/postgresql/data",
+          "RW": true
+        }
+      ]
+    },
+    {
+      "id": "833fec2f3dfa3b82d6c9ccab857b334446620a8fb7ae7216bb29aaa69cf046c2",
+      "name": "/securesphere-grafana-1",
+      "created": "2026-12-06T01:47:32.59947034Z",
+      "image_id": "sha256:81556409ba48b2b922e0adb69a2511337d8ba7578f11962eefa6149a2d815101",
+      "compose_project": "securesphere",
+      "compose_service": "grafana",
+      "mounts": [
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/run/desktop/mnt/host/d/Project/SecureSphere/SecureSphere/monitoring/grafana/provisioning",
+          "Destination": "/etc/grafana/provisioning",
+          "RW": false
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "D:/Project/SecureSphere/.securesphere-local/grafana-password.txt",
+          "Destination": "/run/secrets/grafana_admin_password",
+          "RW": false
+        },
+        {
+          "Type": "volume",
+          "Name": "securesphere_grafana-data",
+          "Source": "/var/lib/docker/volumes/securesphere_grafana-data/_data",
+          "Destination": "/var/lib/grafana",
+          "RW": true
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/run/desktop/mnt/host/d/Project/SecureSphere/SecureSphere/monitoring/grafana/dashboards",
+          "Destination": "/var/lib/grafana/dashboards",
+          "RW": false
+        }
+      ]
+    },
+    {
+      "id": "7f96030eb27c02affdf0d2ca4bac7523a2488dc24b07372e7a17f59c755b3096",
+      "name": "/securesphere-local-control-plane",
+      "created": "2026-12-06T01:43:00.897798121Z",
+      "image_id": "sha256:7416a61b42b1662ca6ca89f02028ac133a309a2a30ba309614e8ec94d976dc5a",
+      "compose_project": null,
+      "compose_service": null,
+      "mounts": [
+        {
+          "Type": "volume",
+          "Name": "34e56b491fcf351b83f474b577fdc2232967ea4e429a2665f5c0584905a05b4a",
+          "Source": "/var/lib/docker/volumes/34e56b491fcf351b83f474b577fdc2232967ea4e429a2665f5c0584905a05b4a/_data",
+          "Destination": "/var",
+          "RW": true
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "D:/Project/SecureSphere/.securesphere-local/admission",
+          "Destination": "/etc/securesphere-admission",
+          "RW": false
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/lib/modules",
+          "Destination": "/lib/modules",
+          "RW": false
+        }
+      ]
+    },
+    {
+      "id": "b6b2bcdc4081c5e01bb02be99a16a00a1b2a12c06be4ec06bdf55da91f5456fb",
+      "name": "/securesphere-local-registry",
+      "created": "2026-12-06T01:42:46.604811472Z",
+      "image_id": "sha256:29172d09b5bc18e830ee72cb587f969766f6305b479daacab52575e1bbc27469",
+      "compose_project": null,
+      "compose_service": null,
+      "mounts": [
+        {
+          "Type": "volume",
+          "Name": "0f00b3a97ee5519a854a961b8a455358fbb82a2a0d92ef8401232876ea6d62dc",
+          "Source": "/var/lib/docker/volumes/0f00b3a97ee5519a854a961b8a455358fbb82a2a0d92ef8401232876ea6d62dc/_data",
+          "Destination": "/var/lib/registry",
+          "RW": true
+        }
+      ]
+    },
+    {
+      "id": "05314e604d74b6f7a569f505dbfca106b297cbb71837f56056fe97a59e3869ac",
+      "name": "/securesphere-migrate-1",
+      "created": "2026-12-06T09:49:20.050774698Z",
+      "image_id": "sha256:4c977ee1f200faae5c32fe81eeea5cf8ff1fb0158ad985031a720a876e1aa181",
+      "compose_project": "securesphere",
+      "compose_service": "migrate",
+      "mounts": []
+    },
+    {
+      "id": "8fbd8bf033c19209b4725e1376f0ed6408c37d53db0338d4796be65a74b96adc",
+      "name": "/securesphere-postgres",
+      "created": "2026-09-22T10:36:35.248674895Z",
+      "image_id": "sha256:a3b7f434b2dc57ce85a67e171163eb8ab1a1ebcb39d27484661f26b1dfbe30d6",
+      "compose_project": "securesphere",
+      "compose_service": "postgres",
+      "mounts": [
+        {
+          "Type": "volume",
+          "Name": "securesphere_postgres_data",
+          "Source": "/var/lib/docker/volumes/securesphere_postgres_data/_data",
+          "Destination": "/var/lib/postgresql/data",
+          "RW": true
+        }
+      ]
+    },
+    {
+      "id": "774515a14b8a978ed1f9f76d46878c1aa6a005dc0060b9c8c4cc61312c99cecf",
+      "name": "/securesphere-prometheus-1",
+      "created": "2026-12-06T01:47:32.457574688Z",
+      "image_id": "sha256:e04987641b57704f408e31f6373ba4138ecf27cb4a165d24aabb6c38fddd0f06",
+      "compose_project": "securesphere",
+      "compose_service": "prometheus",
+      "mounts": [
+        {
+          "Type": "volume",
+          "Name": "securesphere_prometheus-data",
+          "Source": "/var/lib/docker/volumes/securesphere_prometheus-data/_data",
+          "Destination": "/prometheus",
+          "RW": true
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "D:\\Project\\SecureSphere\\SecureSphere\\monitoring\\alerts.yaml",
+          "Destination": "/etc/prometheus/alerts.yaml",
+          "RW": false
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "D:\\Project\\SecureSphere\\SecureSphere\\monitoring\\prometheus.yaml",
+          "Destination": "/etc/prometheus/prometheus.yaml",
+          "RW": false
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "D:/Project/SecureSphere/.securesphere-local/metrics-token.txt",
+          "Destination": "/run/secrets/metrics_token",
+          "RW": false
+        }
+      ]
+    },
+    {
+      "id": "791addb294a11afe51048cd7895a3cc20bb9f3c6c54a4a71c696e7bd0f443efd",
+      "name": "/securesphere-runner-1",
+      "created": "2026-12-06T09:49:38.477799611Z",
+      "image_id": "sha256:ee5ce9e82af8744b82f394c2dd77c4e0caa329a7dedfa511cb1378a938866f11",
+      "compose_project": "securesphere",
+      "compose_service": "runner",
+      "mounts": [
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "D:\\Project\\SecureSphere\\.securesphere-local\\runner-tls",
+          "Destination": "/runner-tls",
+          "RW": false
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/var/run/docker.sock",
+          "Destination": "/var/run/docker.sock",
+          "RW": true
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "D:\\Project\\SecureSphere\\SecureSphere",
+          "Destination": "/run/desktop/mnt/host/d/Project/SecureSphere/SecureSphere",
+          "RW": false
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "D:\\Project\\SecureSphere\\.securesphere-local\\artifacts",
+          "Destination": "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-local/artifacts",
+          "RW": true
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "D:\\Project\\SecureSphere\\.securesphere-local\\cache",
+          "Destination": "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-local/cache",
+          "RW": false
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "D:\\Project\\SecureSphere\\.securesphere-local\\images",
+          "Destination": "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-local/images",
+          "RW": true
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "D:\\Project\\SecureSphere\\.securesphere-local\\inventory",
+          "Destination": "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-local/inventory",
+          "RW": false
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "D:\\Project\\SecureSphere\\.securesphere-local\\signing",
+          "Destination": "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-local/signing",
+          "RW": false
+        }
+      ]
+    }
+  ],
+  "volumes": [
+    {
+      "Name": "securesphere_grafana-data",
+      "Driver": "local",
+      "CreatedAt": "2026-12-06T01:47:29Z",
+      "Labels": {
+        "com.docker.compose.config-hash": "eb5aeae9e6527c7beeea733ea92a9e12c5709afccfe1797e418b5e65a97cefd2",
+        "com.docker.compose.project": "securesphere",
+        "com.docker.compose.version": "5.6.0",
+        "com.docker.compose.volume": "grafana-data"
+      },
+      "Mountpoint": "/var/lib/docker/volumes/securesphere_grafana-data/_data"
+    },
+    {
+      "Name": "securesphere_postgres-data",
+      "Driver": "local",
+      "CreatedAt": "2026-12-06T01:00:34Z",
+      "Labels": {
+        "com.docker.compose.config-hash": "118ef3667b7ffff7e2ceccd8c1793f0c65ad1e8ece7ced834214fe59f70b361f",
+        "com.docker.compose.project": "securesphere",
+        "com.docker.compose.version": "5.6.0",
+        "com.docker.compose.volume": "postgres-data"
+      },
+      "Mountpoint": "/var/lib/docker/volumes/securesphere_postgres-data/_data"
+    },
+    {
+      "Name": "securesphere_postgres_data",
+      "Driver": "local",
+      "CreatedAt": "2026-09-22T10:36:35Z",
+      "Labels": {
+        "com.docker.compose.config-hash": "f968e4b6004cd6b54871f181ca0bd9ec832ef08463b70233b916e00394e588b8",
+        "com.docker.compose.project": "securesphere",
+        "com.docker.compose.version": "5.1.4",
+        "com.docker.compose.volume": "postgres_data"
+      },
+      "Mountpoint": "/var/lib/docker/volumes/securesphere_postgres_data/_data"
+    },
+    {
+      "Name": "securesphere_prometheus-data",
+      "Driver": "local",
+      "CreatedAt": "2026-12-06T01:47:29Z",
+      "Labels": {
+        "com.docker.compose.config-hash": "5be2e06a14c5d0a36626d3270569f1c4ff4ca973b5a4cb68281df9c746c4ad86",
+        "com.docker.compose.project": "securesphere",
+        "com.docker.compose.version": "5.6.0",
+        "com.docker.compose.volume": "prometheus-data"
+      },
+      "Mountpoint": "/var/lib/docker/volumes/securesphere_prometheus-data/_data"
+    }
+  ],
+  "limit": "Identity continuity does not prove byte-for-byte database contents; no database queries were issued."
+}

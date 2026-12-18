@@ -1,0 +1,672 @@
+[
+  {
+    "caught_stage": "",
+    "commit": "b51667c6d90e298625cba68fa2310d90c0080515",
+    "detected": false,
+    "experiment_id": "v2-artifact-classifier-validation-20261208",
+    "gate_decision": "not_configured",
+    "kind": "tampered_artifact",
+    "method": "baseline",
+    "observed_at": "2026-12-08T08:15:57.663854+00:00",
+    "outcome": "completed",
+    "raw_record": "v2-artifact-classifier-validation-20261208/tampered_artifact/1/baseline/record.json",
+    "reason_codes": [],
+    "replicate": 1,
+    "scenario": "tampered_artifact",
+    "scope": "checkout/install/test/build/image assembly only; no security or admission verifier configured",
+    "stage_timings": [
+      {
+        "duration_seconds": 4.417894914997305,
+        "stage": "checkout"
+      },
+      {
+        "duration_seconds": 2.979564837001817,
+        "stage": "build_profile"
+      },
+      {
+        "duration_seconds": 0.8089148430008208,
+        "stage": "profile_detail:build"
+      },
+      {
+        "duration_seconds": 0.9924029739995603,
+        "stage": "profile_detail:install"
+      },
+      {
+        "duration_seconds": 0.10985934000200359,
+        "stage": "profile_detail:test"
+      },
+      {
+        "duration_seconds": 1.9534431069987477,
+        "stage": "container_build"
+      },
+      {
+        "duration_seconds": 0.4517293550015893,
+        "stage": "cleanup"
+      }
+    ],
+    "total_seconds": 10.976361809000082
+  },
+  {
+    "caught_stage": "signing",
+    "commit": "b51667c6d90e298625cba68fa2310d90c0080515",
+    "detected": true,
+    "experiment_id": "v2-artifact-classifier-validation-20261208",
+    "gate_decision": "deny",
+    "kind": "tampered_artifact",
+    "method": "securesphere",
+    "observed_at": "2026-12-08T08:16:19.574105+00:00",
+    "outcome": "security_detected",
+    "raw_record": "v2-artifact-classifier-validation-20261208/tampered_artifact/1/securesphere/record.json",
+    "reason_codes": [
+      "artifact_signatures_not_verified",
+      "artifact_size_mismatch",
+      "failed_stage:container",
+      "failed_stage:signing",
+      "image_artifact_binding_missing",
+      "invalid_container_counts"
+    ],
+    "replicate": 1,
+    "run_id": "run-ee99ed612165",
+    "scenario": "tampered_artifact",
+    "scope": "real six-stage verification and database-backed admission policy; no Kubernetes request or runtime event",
+    "stage_timings": [
+      {
+        "duration_seconds": 1.0076593220001087,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 3.949855432001641,
+        "stage": "source"
+      },
+      {
+        "duration_seconds": 0.2374369850003859,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.7238593760012009,
+        "stage": "dependency"
+      },
+      {
+        "duration_seconds": 0.14566164399730042,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 3.083763391001412,
+        "stage": "sbom"
+      },
+      {
+        "duration_seconds": 0.22596048600098584,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.1462441849980678,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 3.6252619059996505,
+        "stage": "build"
+      },
+      {
+        "duration_seconds": 1.0538218959991354,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.1797166249998554,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 2.230151008003304,
+        "stage": "signing"
+      },
+      {
+        "duration_seconds": 0.848821968997072,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.16489323800124112,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.14162705000126152,
+        "stage": "policy"
+      }
+    ],
+    "total_seconds": 20.37176554799953
+  },
+  {
+    "caught_stage": "signing",
+    "commit": "b51667c6d90e298625cba68fa2310d90c0080515",
+    "detected": true,
+    "experiment_id": "v2-artifact-classifier-validation-20261208",
+    "gate_decision": "deny",
+    "kind": "tampered_artifact",
+    "method": "securesphere",
+    "observed_at": "2026-12-08T08:16:37.371353+00:00",
+    "outcome": "security_detected",
+    "raw_record": "v2-artifact-classifier-validation-20261208/tampered_artifact/2/securesphere/record.json",
+    "reason_codes": [
+      "artifact_signatures_not_verified",
+      "artifact_size_mismatch",
+      "failed_stage:container",
+      "failed_stage:signing",
+      "image_artifact_binding_missing",
+      "invalid_container_counts"
+    ],
+    "replicate": 2,
+    "run_id": "run-cee5d01bf6ac",
+    "scenario": "tampered_artifact",
+    "scope": "real six-stage verification and database-backed admission policy; no Kubernetes request or runtime event",
+    "stage_timings": [
+      {
+        "duration_seconds": 0.9558294279995607,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 3.3239247479978076,
+        "stage": "source"
+      },
+      {
+        "duration_seconds": 0.17956865499945707,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.4033826339982625,
+        "stage": "dependency"
+      },
+      {
+        "duration_seconds": 0.16061641099804547,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 2.096369323997351,
+        "stage": "sbom"
+      },
+      {
+        "duration_seconds": 0.2699436439979763,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.9732283619996451,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 3.775373074997333,
+        "stage": "build"
+      },
+      {
+        "duration_seconds": 1.0700534009993135,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.1650059239982511,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.6245586930017453,
+        "stage": "signing"
+      },
+      {
+        "duration_seconds": 0.9241462819991284,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.13729355800023768,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.1323766509995039,
+        "stage": "policy"
+      }
+    ],
+    "total_seconds": 17.710051697999006
+  },
+  {
+    "caught_stage": "",
+    "commit": "b51667c6d90e298625cba68fa2310d90c0080515",
+    "detected": false,
+    "experiment_id": "v2-artifact-classifier-validation-20261208",
+    "gate_decision": "not_configured",
+    "kind": "tampered_artifact",
+    "method": "baseline",
+    "observed_at": "2026-12-08T08:16:46.590629+00:00",
+    "outcome": "completed",
+    "raw_record": "v2-artifact-classifier-validation-20261208/tampered_artifact/2/baseline/record.json",
+    "reason_codes": [],
+    "replicate": 2,
+    "scenario": "tampered_artifact",
+    "scope": "checkout/install/test/build/image assembly only; no security or admission verifier configured",
+    "stage_timings": [
+      {
+        "duration_seconds": 3.9451267440017546,
+        "stage": "checkout"
+      },
+      {
+        "duration_seconds": 2.2890877940008068,
+        "stage": "build_profile"
+      },
+      {
+        "duration_seconds": 0.8249820000019099,
+        "stage": "profile_detail:build"
+      },
+      {
+        "duration_seconds": 0.6731990429980215,
+        "stage": "profile_detail:install"
+      },
+      {
+        "duration_seconds": 0.11527221700089285,
+        "stage": "profile_detail:test"
+      },
+      {
+        "duration_seconds": 1.479403450000973,
+        "stage": "container_build"
+      },
+      {
+        "duration_seconds": 0.38078890800170484,
+        "stage": "cleanup"
+      }
+    ],
+    "total_seconds": 9.146414523998828
+  },
+  {
+    "caught_stage": "",
+    "commit": "b51667c6d90e298625cba68fa2310d90c0080515",
+    "detected": false,
+    "experiment_id": "v2-artifact-classifier-validation-20261208",
+    "gate_decision": "not_configured",
+    "kind": "tampered_artifact",
+    "method": "baseline",
+    "observed_at": "2026-12-08T08:16:56.101613+00:00",
+    "outcome": "completed",
+    "raw_record": "v2-artifact-classifier-validation-20261208/tampered_artifact/3/baseline/record.json",
+    "reason_codes": [],
+    "replicate": 3,
+    "scenario": "tampered_artifact",
+    "scope": "checkout/install/test/build/image assembly only; no security or admission verifier configured",
+    "stage_timings": [
+      {
+        "duration_seconds": 4.2763863609980035,
+        "stage": "checkout"
+      },
+      {
+        "duration_seconds": 2.3379449359999853,
+        "stage": "build_profile"
+      },
+      {
+        "duration_seconds": 0.7535016889996768,
+        "stage": "profile_detail:build"
+      },
+      {
+        "duration_seconds": 0.744478254000569,
+        "stage": "profile_detail:install"
+      },
+      {
+        "duration_seconds": 0.1046760049976001,
+        "stage": "profile_detail:test"
+      },
+      {
+        "duration_seconds": 1.360211404000438,
+        "stage": "container_build"
+      },
+      {
+        "duration_seconds": 0.4003495649994875,
+        "stage": "cleanup"
+      }
+    ],
+    "total_seconds": 9.408964931997616
+  },
+  {
+    "caught_stage": "signing",
+    "commit": "b51667c6d90e298625cba68fa2310d90c0080515",
+    "detected": true,
+    "experiment_id": "v2-artifact-classifier-validation-20261208",
+    "gate_decision": "deny",
+    "kind": "tampered_artifact",
+    "method": "securesphere",
+    "observed_at": "2026-12-08T08:17:13.408758+00:00",
+    "outcome": "security_detected",
+    "raw_record": "v2-artifact-classifier-validation-20261208/tampered_artifact/3/securesphere/record.json",
+    "reason_codes": [
+      "artifact_signatures_not_verified",
+      "artifact_size_mismatch",
+      "failed_stage:container",
+      "failed_stage:signing",
+      "image_artifact_binding_missing",
+      "invalid_container_counts"
+    ],
+    "replicate": 3,
+    "run_id": "run-99081889551c",
+    "scenario": "tampered_artifact",
+    "scope": "real six-stage verification and database-backed admission policy; no Kubernetes request or runtime event",
+    "stage_timings": [
+      {
+        "duration_seconds": 0.9080585209994751,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 3.375549928001419,
+        "stage": "source"
+      },
+      {
+        "duration_seconds": 0.1555455140005506,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 2.1159185969991086,
+        "stage": "dependency"
+      },
+      {
+        "duration_seconds": 0.15477757700136863,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.6827884749982331,
+        "stage": "sbom"
+      },
+      {
+        "duration_seconds": 0.15235503800067818,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.0637204960003146,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 3.214140267999028,
+        "stage": "build"
+      },
+      {
+        "duration_seconds": 0.9305450699976063,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.13398771999709425,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.5979036989992892,
+        "stage": "signing"
+      },
+      {
+        "duration_seconds": 0.9403206859969941,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.15459947400086094,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.15818341999693075,
+        "stage": "policy"
+      }
+    ],
+    "total_seconds": 17.222103332998813
+  },
+  {
+    "caught_stage": "signing",
+    "commit": "b51667c6d90e298625cba68fa2310d90c0080515",
+    "detected": true,
+    "experiment_id": "v2-artifact-classifier-validation-20261208",
+    "gate_decision": "deny",
+    "kind": "tampered_artifact",
+    "method": "securesphere",
+    "observed_at": "2026-12-08T08:17:29.974549+00:00",
+    "outcome": "security_detected",
+    "raw_record": "v2-artifact-classifier-validation-20261208/tampered_artifact/4/securesphere/record.json",
+    "reason_codes": [
+      "artifact_signatures_not_verified",
+      "artifact_size_mismatch",
+      "failed_stage:container",
+      "failed_stage:signing",
+      "image_artifact_binding_missing",
+      "invalid_container_counts"
+    ],
+    "replicate": 4,
+    "run_id": "run-15d5cddf594b",
+    "scenario": "tampered_artifact",
+    "scope": "real six-stage verification and database-backed admission policy; no Kubernetes request or runtime event",
+    "stage_timings": [
+      {
+        "duration_seconds": 0.9112683829989692,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 3.458721400998911,
+        "stage": "source"
+      },
+      {
+        "duration_seconds": 0.1595674849995703,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.5033759469988581,
+        "stage": "dependency"
+      },
+      {
+        "duration_seconds": 0.17037321899988456,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.6861083200019493,
+        "stage": "sbom"
+      },
+      {
+        "duration_seconds": 0.1474759519987856,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.8437665079982253,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 3.17513328700079,
+        "stage": "build"
+      },
+      {
+        "duration_seconds": 0.9887705580003967,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.15510740600075223,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.5738788820017362,
+        "stage": "signing"
+      },
+      {
+        "duration_seconds": 0.9080108890011616,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.14502689199798624,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.15533948399752262,
+        "stage": "policy"
+      }
+    ],
+    "total_seconds": 16.46493460500278
+  },
+  {
+    "caught_stage": "",
+    "commit": "b51667c6d90e298625cba68fa2310d90c0080515",
+    "detected": false,
+    "experiment_id": "v2-artifact-classifier-validation-20261208",
+    "gate_decision": "not_configured",
+    "kind": "tampered_artifact",
+    "method": "baseline",
+    "observed_at": "2026-12-08T08:17:38.852700+00:00",
+    "outcome": "completed",
+    "raw_record": "v2-artifact-classifier-validation-20261208/tampered_artifact/4/baseline/record.json",
+    "reason_codes": [],
+    "replicate": 4,
+    "scenario": "tampered_artifact",
+    "scope": "checkout/install/test/build/image assembly only; no security or admission verifier configured",
+    "stage_timings": [
+      {
+        "duration_seconds": 3.911054031999811,
+        "stage": "checkout"
+      },
+      {
+        "duration_seconds": 2.2225829560011334,
+        "stage": "build_profile"
+      },
+      {
+        "duration_seconds": 0.7488252010007272,
+        "stage": "profile_detail:build"
+      },
+      {
+        "duration_seconds": 0.6835780600013095,
+        "stage": "profile_detail:install"
+      },
+      {
+        "duration_seconds": 0.1257043160003377,
+        "stage": "profile_detail:test"
+      },
+      {
+        "duration_seconds": 1.3450944410033117,
+        "stage": "container_build"
+      },
+      {
+        "duration_seconds": 0.3878169329982484,
+        "stage": "cleanup"
+      }
+    ],
+    "total_seconds": 8.804775339998741
+  },
+  {
+    "caught_stage": "",
+    "commit": "b51667c6d90e298625cba68fa2310d90c0080515",
+    "detected": false,
+    "experiment_id": "v2-artifact-classifier-validation-20261208",
+    "gate_decision": "not_configured",
+    "kind": "tampered_artifact",
+    "method": "baseline",
+    "observed_at": "2026-12-08T08:17:48.000933+00:00",
+    "outcome": "completed",
+    "raw_record": "v2-artifact-classifier-validation-20261208/tampered_artifact/5/baseline/record.json",
+    "reason_codes": [],
+    "replicate": 5,
+    "scenario": "tampered_artifact",
+    "scope": "checkout/install/test/build/image assembly only; no security or admission verifier configured",
+    "stage_timings": [
+      {
+        "duration_seconds": 3.99537862699799,
+        "stage": "checkout"
+      },
+      {
+        "duration_seconds": 2.2907216899984633,
+        "stage": "build_profile"
+      },
+      {
+        "duration_seconds": 0.7838738219979859,
+        "stage": "profile_detail:build"
+      },
+      {
+        "duration_seconds": 0.6834537180002371,
+        "stage": "profile_detail:install"
+      },
+      {
+        "duration_seconds": 0.1081135960012034,
+        "stage": "profile_detail:test"
+      },
+      {
+        "duration_seconds": 1.3097231570027361,
+        "stage": "container_build"
+      },
+      {
+        "duration_seconds": 0.40441798900064896,
+        "stage": "cleanup"
+      }
+    ],
+    "total_seconds": 9.03737352099779
+  },
+  {
+    "caught_stage": "signing",
+    "commit": "b51667c6d90e298625cba68fa2310d90c0080515",
+    "detected": true,
+    "experiment_id": "v2-artifact-classifier-validation-20261208",
+    "gate_decision": "deny",
+    "kind": "tampered_artifact",
+    "method": "securesphere",
+    "observed_at": "2026-12-08T08:18:05.213602+00:00",
+    "outcome": "security_detected",
+    "raw_record": "v2-artifact-classifier-validation-20261208/tampered_artifact/5/securesphere/record.json",
+    "reason_codes": [
+      "artifact_signatures_not_verified",
+      "artifact_size_mismatch",
+      "failed_stage:container",
+      "failed_stage:signing",
+      "image_artifact_binding_missing",
+      "invalid_container_counts"
+    ],
+    "replicate": 5,
+    "run_id": "run-249599307141",
+    "scenario": "tampered_artifact",
+    "scope": "real six-stage verification and database-backed admission policy; no Kubernetes request or runtime event",
+    "stage_timings": [
+      {
+        "duration_seconds": 1.0255229380018136,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 3.393929076002678,
+        "stage": "source"
+      },
+      {
+        "duration_seconds": 0.16219943200121634,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.9409317319987167,
+        "stage": "dependency"
+      },
+      {
+        "duration_seconds": 0.12818243699803133,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.5632203050008684,
+        "stage": "sbom"
+      },
+      {
+        "duration_seconds": 0.15155205500195734,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.7943195900006685,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 3.4003933220010367,
+        "stage": "build"
+      },
+      {
+        "duration_seconds": 1.0857448290007596,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.15444970300086425,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 1.5142295400000876,
+        "stage": "signing"
+      },
+      {
+        "duration_seconds": 0.9719694000013988,
+        "stage": "input_validation"
+      },
+      {
+        "duration_seconds": 0.16385423199972138,
+        "stage": "policy"
+      },
+      {
+        "duration_seconds": 0.1665953929987154,
+        "stage": "policy"
+      }
+    ],
+    "total_seconds": 17.12203179500284
+  }
+]

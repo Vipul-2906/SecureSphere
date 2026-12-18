@@ -1,0 +1,2 @@
+Untagged: securesphere-image-7d3dbbe127164ffda5e56077f2d55ec7:candidate
+Deleted: sha256:7da88a47804ba9c4a16e8f88729814316b6626c7b7fee7c33a6e20b9946e4c85

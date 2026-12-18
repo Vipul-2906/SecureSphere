@@ -1,0 +1,176 @@
+{
+  "command": [
+    "evaluation/plot_results.py"
+  ],
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "matplotlib": "3.11.2",
+  "smoke": false,
+  "results_csv_sha256": "2580e8600c77073ebb6753b54d275fcd5622d0786750e0a581d58162ee133627",
+  "stage_timings_csv_sha256": "0c48925cf334b5920623acadb825098c50a628d4a108b3c5ad02ac04d389d2b3",
+  "detection_counts": {
+    "committed_secret|baseline": {
+      "observations": 5,
+      "assessable": 5,
+      "detected": 0,
+      "excluded_unavailable": 0
+    },
+    "vulnerable_dependency|baseline": {
+      "observations": 5,
+      "assessable": 5,
+      "detected": 0,
+      "excluded_unavailable": 0
+    },
+    "unpinned_requirements|baseline": {
+      "observations": 5,
+      "assessable": 5,
+      "detected": 0,
+      "excluded_unavailable": 0
+    },
+    "tampered_artifact|baseline": {
+      "observations": 5,
+      "assessable": 5,
+      "detected": 0,
+      "excluded_unavailable": 0
+    },
+    "vulnerable_image|baseline": {
+      "observations": 5,
+      "assessable": 5,
+      "detected": 0,
+      "excluded_unavailable": 0
+    },
+    "digest_mismatch|baseline": {
+      "observations": 5,
+      "assessable": 5,
+      "detected": 0,
+      "excluded_unavailable": 0
+    },
+    "clean|baseline": {
+      "observations": 5,
+      "assessable": 5,
+      "detected": 0,
+      "excluded_unavailable": 0
+    },
+    "committed_secret|securesphere": {
+      "observations": 5,
+      "assessable": 5,
+      "detected": 5,
+      "excluded_unavailable": 0
+    },
+    "vulnerable_dependency|securesphere": {
+      "observations": 5,
+      "assessable": 5,
+      "detected": 5,
+      "excluded_unavailable": 0
+    },
+    "unpinned_requirements|securesphere": {
+      "observations": 5,
+      "assessable": 5,
+      "detected": 5,
+      "excluded_unavailable": 0
+    },
+    "tampered_artifact|securesphere": {
+      "observations": 5,
+      "assessable": 5,
+      "detected": 5,
+      "excluded_unavailable": 0
+    },
+    "vulnerable_image|securesphere": {
+      "observations": 5,
+      "assessable": 5,
+      "detected": 5,
+      "excluded_unavailable": 0
+    },
+    "digest_mismatch|securesphere": {
+      "observations": 5,
+      "assessable": 5,
+      "detected": 5,
+      "excluded_unavailable": 0
+    },
+    "clean|securesphere": {
+      "observations": 5,
+      "assessable": 5,
+      "detected": 0,
+      "excluded_unavailable": 0
+    }
+  },
+  "stage_statistics": {
+    "input_validation": {
+      "n": 5,
+      "mean": 7.506101964000118,
+      "min": 6.833812607001164,
+      "max": 9.507544662001237,
+      "sample_stddev": 1.1296765936134154
+    },
+    "source": {
+      "n": 5,
+      "mean": 4.809973153399914,
+      "min": 4.404000790000282,
+      "max": 5.102743786999781,
+      "sample_stddev": 0.31041475304612576
+    },
+    "dependency": {
+      "n": 5,
+      "mean": 1.8584873697996955,
+      "min": 1.5438487419996818,
+      "max": 2.098003974999301,
+      "sample_stddev": 0.2291951520079406
+    },
+    "sbom": {
+      "n": 5,
+      "mean": 2.3168874142000275,
+      "min": 2.1065188690008654,
+      "max": 2.89343589300006,
+      "sample_stddev": 0.3302733203388817
+    },
+    "build_delta": {
+      "n": 5,
+      "mean": -4.586075346199505,
+      "min": -5.471961851999367,
+      "max": -3.5809687250020943,
+      "sample_stddev": 0.7623457601652076
+    },
+    "signing": {
+      "n": 5,
+      "mean": 1.979951027000061,
+      "min": 1.7185565899999347,
+      "max": 2.208852494000894,
+      "sample_stddev": 0.18335180108737384
+    },
+    "image_delta": {
+      "n": 5,
+      "mean": 129.08330934280093,
+      "min": 84.48215421100213,
+      "max": 152.7055786760011,
+      "sample_stddev": 26.15322514843276
+    },
+    "policy": {
+      "n": 5,
+      "mean": 1.5859872987985,
+      "min": 1.3242344520003826,
+      "max": 2.3646049609978945,
+      "sample_stddev": 0.4454134427381554
+    },
+    "deployment": {
+      "n": 5,
+      "mean": 0.4334799149997707,
+      "min": 0.29115639299925533,
+      "max": 0.5710691519998363,
+      "sample_stddev": 0.13104146938386724
+    },
+    "orchestration_residual": {
+      "n": 5,
+      "mean": -0.3092199645991059,
+      "min": -0.5274072209995211,
+      "max": -0.018391720001091016,
+      "sample_stddev": 0.18871660507381519
+    }
+  },
+  "paired_clean_total_overhead_seconds": {
+    "n": 5,
+    "mean": 144.6788821742004,
+    "min": 100.06606857899897,
+    "max": 169.93220652200034,
+    "sample_stddev": 26.48108492174678
+  },
+  "methodology": "Actual CSV observations only; unavailable detections excluded; completed paired controls only. Build delta = gated build minus baseline checkout+build_profile. Image delta = gated container stage minus baseline container_build+cleanup. Other executed gated stages are added checks. Residual is paired total overhead less these observed components; component mappings and nested timings are not independent microbenchmarks."
+}

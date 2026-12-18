@@ -1,0 +1,7 @@
+Collecting packaging==26.3
+  File was already downloaded /wheels/packaging-26.3-py3-none-any.whl
+Collecting Jinja2==3.1.2
+  File was already downloaded /wheels/Jinja2-3.1.2-py3-none-any.whl
+Collecting MarkupSafe==3.0.3
+  File was already downloaded /wheels/markupsafe-3.0.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Successfully downloaded packaging Jinja2 MarkupSafe

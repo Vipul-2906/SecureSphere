@@ -1,0 +1,28 @@
+{
+  "command": [
+    "docker",
+    "run",
+    "--rm",
+    "--network",
+    "none",
+    "--read-only",
+    "--label",
+    "securesphere.evaluation=true",
+    "--mount",
+    "type=bind,source=D:\\Project\\SecureSphere\\SecureSphere,target=/source,readonly",
+    "--mount",
+    "type=bind,source=D:\\Project\\SecureSphere\\SecureSphere\\docs\\evaluation\\raw\\source-audit,target=/out",
+    "--entrypoint",
+    "gitleaks",
+    "sha256:51220f8ebd9177e56cd41b6bdc2eb87a58e0e78eaf6cd10d0ea42bfd190edaca",
+    "git",
+    "/source",
+    "--redact",
+    "--no-banner",
+    "--report-format=json",
+    "--report-path=/out/gitleaks.json"
+  ],
+  "returncode": 1,
+  "stdout": "",
+  "stderr": "\u001b[90m10:02AM\u001b[0m \u001b[32mINF\u001b[0m \u001b[1m17 commits scanned.\u001b[0m\n\u001b[90m10:02AM\u001b[0m \u001b[32mINF\u001b[0m \u001b[1mscanned ~1914926 bytes (1.91 MB) in 7.63s\u001b[0m\n\u001b[90m10:02AM\u001b[0m \u001b[33mWRN\u001b[0m \u001b[1mleaks found: 1\u001b[0m\n"
+}

@@ -1,0 +1,13 @@
+Collecting packaging==26.3
+  Downloading packaging-26.3-py3-none-any.whl.metadata (3.5 kB)
+Collecting Jinja2==3.1.2
+  Downloading Jinja2-3.1.2-py3-none-any.whl.metadata (3.5 kB)
+Collecting MarkupSafe==3.0.3
+  Downloading markupsafe-3.0.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+Downloading packaging-26.3-py3-none-any.whl (129 kB)
+Downloading Jinja2-3.1.2-py3-none-any.whl (133 kB)
+Downloading markupsafe-3.0.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+Saved /wheels/packaging-26.3-py3-none-any.whl
+Saved /wheels/Jinja2-3.1.2-py3-none-any.whl
+Saved /wheels/markupsafe-3.0.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Successfully downloaded packaging Jinja2 MarkupSafe

@@ -1,0 +1,141 @@
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "committed_secret", "replicate": 1, "method": "baseline", "status": "running"}
+{"scenario": "committed_secret", "replicate": 1, "method": "baseline", "outcome": "completed", "detected": false, "caught_stage": "", "gate_decision": "not_configured", "total_seconds": 9.631370572999003}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "committed_secret", "replicate": 1, "method": "securesphere", "status": "running"}
+{"scenario": "committed_secret", "replicate": 1, "method": "securesphere", "outcome": "security_detected", "detected": true, "caught_stage": "source", "gate_decision": "deny", "total_seconds": 6.134021112999108}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "committed_secret", "replicate": 2, "method": "securesphere", "status": "running"}
+{"scenario": "committed_secret", "replicate": 2, "method": "securesphere", "outcome": "security_detected", "detected": true, "caught_stage": "source", "gate_decision": "deny", "total_seconds": 6.5159142070006055}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "committed_secret", "replicate": 2, "method": "baseline", "status": "running"}
+{"scenario": "committed_secret", "replicate": 2, "method": "baseline", "outcome": "completed", "detected": false, "caught_stage": "", "gate_decision": "not_configured", "total_seconds": 9.476114547998804}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "committed_secret", "replicate": 3, "method": "baseline", "status": "running"}
+{"scenario": "committed_secret", "replicate": 3, "method": "baseline", "outcome": "completed", "detected": false, "caught_stage": "", "gate_decision": "not_configured", "total_seconds": 10.204110464999758}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "committed_secret", "replicate": 3, "method": "securesphere", "status": "running"}
+{"scenario": "committed_secret", "replicate": 3, "method": "securesphere", "outcome": "security_detected", "detected": true, "caught_stage": "source", "gate_decision": "deny", "total_seconds": 5.3752341640010854}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "committed_secret", "replicate": 4, "method": "securesphere", "status": "running"}
+{"scenario": "committed_secret", "replicate": 4, "method": "securesphere", "outcome": "security_detected", "detected": true, "caught_stage": "source", "gate_decision": "deny", "total_seconds": 5.708044453000184}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "committed_secret", "replicate": 4, "method": "baseline", "status": "running"}
+{"scenario": "committed_secret", "replicate": 4, "method": "baseline", "outcome": "completed", "detected": false, "caught_stage": "", "gate_decision": "not_configured", "total_seconds": 9.071847990000606}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "committed_secret", "replicate": 5, "method": "baseline", "status": "running"}
+{"scenario": "committed_secret", "replicate": 5, "method": "baseline", "outcome": "completed", "detected": false, "caught_stage": "", "gate_decision": "not_configured", "total_seconds": 8.806048292000924}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "committed_secret", "replicate": 5, "method": "securesphere", "status": "running"}
+{"scenario": "committed_secret", "replicate": 5, "method": "securesphere", "outcome": "security_detected", "detected": true, "caught_stage": "source", "gate_decision": "deny", "total_seconds": 6.240596406001714}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "vulnerable_dependency", "replicate": 1, "method": "baseline", "status": "running"}
+{"scenario": "vulnerable_dependency", "replicate": 1, "method": "baseline", "outcome": "completed", "detected": false, "caught_stage": "", "gate_decision": "not_configured", "total_seconds": 8.853024572999857}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "vulnerable_dependency", "replicate": 1, "method": "securesphere", "status": "running"}
+{"scenario": "vulnerable_dependency", "replicate": 1, "method": "securesphere", "outcome": "security_detected", "detected": true, "caught_stage": "dependency", "gate_decision": "deny", "total_seconds": 10.642128634999608}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "vulnerable_dependency", "replicate": 2, "method": "securesphere", "status": "running"}
+{"scenario": "vulnerable_dependency", "replicate": 2, "method": "securesphere", "outcome": "security_detected", "detected": true, "caught_stage": "dependency", "gate_decision": "deny", "total_seconds": 7.279826231000698}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "vulnerable_dependency", "replicate": 2, "method": "baseline", "status": "running"}
+{"scenario": "vulnerable_dependency", "replicate": 2, "method": "baseline", "outcome": "completed", "detected": false, "caught_stage": "", "gate_decision": "not_configured", "total_seconds": 8.016641029000311}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "vulnerable_dependency", "replicate": 3, "method": "baseline", "status": "running"}
+{"scenario": "vulnerable_dependency", "replicate": 3, "method": "baseline", "outcome": "completed", "detected": false, "caught_stage": "", "gate_decision": "not_configured", "total_seconds": 8.63458563599852}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "vulnerable_dependency", "replicate": 3, "method": "securesphere", "status": "running"}
+{"scenario": "vulnerable_dependency", "replicate": 3, "method": "securesphere", "outcome": "security_detected", "detected": true, "caught_stage": "dependency", "gate_decision": "deny", "total_seconds": 7.062397409999903}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "vulnerable_dependency", "replicate": 4, "method": "securesphere", "status": "running"}
+{"scenario": "vulnerable_dependency", "replicate": 4, "method": "securesphere", "outcome": "security_detected", "detected": true, "caught_stage": "dependency", "gate_decision": "deny", "total_seconds": 7.568379592001293}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "vulnerable_dependency", "replicate": 4, "method": "baseline", "status": "running"}
+{"scenario": "vulnerable_dependency", "replicate": 4, "method": "baseline", "outcome": "completed", "detected": false, "caught_stage": "", "gate_decision": "not_configured", "total_seconds": 8.422704345999591}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "vulnerable_dependency", "replicate": 5, "method": "baseline", "status": "running"}
+{"scenario": "vulnerable_dependency", "replicate": 5, "method": "baseline", "outcome": "completed", "detected": false, "caught_stage": "", "gate_decision": "not_configured", "total_seconds": 13.657236093000392}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "vulnerable_dependency", "replicate": 5, "method": "securesphere", "status": "running"}
+{"scenario": "vulnerable_dependency", "replicate": 5, "method": "securesphere", "outcome": "security_detected", "detected": true, "caught_stage": "dependency", "gate_decision": "deny", "total_seconds": 7.790446754999721}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "unpinned_requirements", "replicate": 1, "method": "baseline", "status": "running"}
+{"scenario": "unpinned_requirements", "replicate": 1, "method": "baseline", "outcome": "completed", "detected": false, "caught_stage": "", "gate_decision": "not_configured", "total_seconds": 7.855139125000278}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "unpinned_requirements", "replicate": 1, "method": "securesphere", "status": "running"}
+{"scenario": "unpinned_requirements", "replicate": 1, "method": "securesphere", "outcome": "security_detected", "detected": true, "caught_stage": "input_validation", "gate_decision": "input_rejected", "total_seconds": 0.7536064460000489}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "unpinned_requirements", "replicate": 2, "method": "securesphere", "status": "running"}
+{"scenario": "unpinned_requirements", "replicate": 2, "method": "securesphere", "outcome": "security_detected", "detected": true, "caught_stage": "input_validation", "gate_decision": "input_rejected", "total_seconds": 0.6812652179996803}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "unpinned_requirements", "replicate": 2, "method": "baseline", "status": "running"}
+{"scenario": "unpinned_requirements", "replicate": 2, "method": "baseline", "outcome": "completed", "detected": false, "caught_stage": "", "gate_decision": "not_configured", "total_seconds": 8.995326430000205}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "unpinned_requirements", "replicate": 3, "method": "baseline", "status": "running"}
+{"scenario": "unpinned_requirements", "replicate": 3, "method": "baseline", "outcome": "completed", "detected": false, "caught_stage": "", "gate_decision": "not_configured", "total_seconds": 8.68452435799918}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "unpinned_requirements", "replicate": 3, "method": "securesphere", "status": "running"}
+{"scenario": "unpinned_requirements", "replicate": 3, "method": "securesphere", "outcome": "security_detected", "detected": true, "caught_stage": "input_validation", "gate_decision": "input_rejected", "total_seconds": 0.7020456440004637}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "unpinned_requirements", "replicate": 4, "method": "securesphere", "status": "running"}
+{"scenario": "unpinned_requirements", "replicate": 4, "method": "securesphere", "outcome": "security_detected", "detected": true, "caught_stage": "input_validation", "gate_decision": "input_rejected", "total_seconds": 0.6845323970010213}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "unpinned_requirements", "replicate": 4, "method": "baseline", "status": "running"}
+{"scenario": "unpinned_requirements", "replicate": 4, "method": "baseline", "outcome": "completed", "detected": false, "caught_stage": "", "gate_decision": "not_configured", "total_seconds": 8.82438562599964}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "unpinned_requirements", "replicate": 5, "method": "baseline", "status": "running"}
+{"scenario": "unpinned_requirements", "replicate": 5, "method": "baseline", "outcome": "completed", "detected": false, "caught_stage": "", "gate_decision": "not_configured", "total_seconds": 8.664500054999735}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "unpinned_requirements", "replicate": 5, "method": "securesphere", "status": "running"}
+{"scenario": "unpinned_requirements", "replicate": 5, "method": "securesphere", "outcome": "security_detected", "detected": true, "caught_stage": "input_validation", "gate_decision": "input_rejected", "total_seconds": 0.6772978779990808}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "tampered_artifact", "replicate": 1, "method": "baseline", "status": "running"}
+{"scenario": "tampered_artifact", "replicate": 1, "method": "baseline", "outcome": "completed", "detected": false, "caught_stage": "", "gate_decision": "not_configured", "total_seconds": 8.910728942999413}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "tampered_artifact", "replicate": 1, "method": "securesphere", "status": "running"}
+{"scenario": "tampered_artifact", "replicate": 1, "method": "securesphere", "outcome": "operational_error", "detected": null, "caught_stage": "", "gate_decision": "deny", "total_seconds": 17.990089590000935}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "tampered_artifact", "replicate": 2, "method": "securesphere", "status": "running"}
+{"scenario": "tampered_artifact", "replicate": 2, "method": "securesphere", "outcome": "operational_error", "detected": null, "caught_stage": "", "gate_decision": "deny", "total_seconds": 14.755254010999124}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "tampered_artifact", "replicate": 2, "method": "baseline", "status": "running"}
+{"scenario": "tampered_artifact", "replicate": 2, "method": "baseline", "outcome": "completed", "detected": false, "caught_stage": "", "gate_decision": "not_configured", "total_seconds": 8.613380580000012}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "tampered_artifact", "replicate": 3, "method": "baseline", "status": "running"}
+{"scenario": "tampered_artifact", "replicate": 3, "method": "baseline", "outcome": "completed", "detected": false, "caught_stage": "", "gate_decision": "not_configured", "total_seconds": 8.996900944001027}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "tampered_artifact", "replicate": 3, "method": "securesphere", "status": "running"}
+{"scenario": "tampered_artifact", "replicate": 3, "method": "securesphere", "outcome": "operational_error", "detected": null, "caught_stage": "", "gate_decision": "deny", "total_seconds": 14.630635968000206}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "tampered_artifact", "replicate": 4, "method": "securesphere", "status": "running"}
+{"scenario": "tampered_artifact", "replicate": 4, "method": "securesphere", "outcome": "operational_error", "detected": null, "caught_stage": "", "gate_decision": "deny", "total_seconds": 13.879818203000468}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "tampered_artifact", "replicate": 4, "method": "baseline", "status": "running"}
+{"scenario": "tampered_artifact", "replicate": 4, "method": "baseline", "outcome": "completed", "detected": false, "caught_stage": "", "gate_decision": "not_configured", "total_seconds": 7.90470360099971}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "tampered_artifact", "replicate": 5, "method": "baseline", "status": "running"}
+{"scenario": "tampered_artifact", "replicate": 5, "method": "baseline", "outcome": "completed", "detected": false, "caught_stage": "", "gate_decision": "not_configured", "total_seconds": 10.102850183000555}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "tampered_artifact", "replicate": 5, "method": "securesphere", "status": "running"}
+{"scenario": "tampered_artifact", "replicate": 5, "method": "securesphere", "outcome": "operational_error", "detected": null, "caught_stage": "", "gate_decision": "deny", "total_seconds": 16.210915001000103}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "vulnerable_image", "replicate": 1, "method": "baseline", "status": "running"}
+{"scenario": "vulnerable_image", "replicate": 1, "method": "baseline", "outcome": "completed", "detected": false, "caught_stage": "", "gate_decision": "not_configured", "total_seconds": 8.278602448999663}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "vulnerable_image", "replicate": 1, "method": "securesphere", "status": "running"}
+{"scenario": "vulnerable_image", "replicate": 1, "method": "securesphere", "outcome": "security_detected", "detected": true, "caught_stage": "container", "gate_decision": "deny", "total_seconds": 123.0113973690004}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "vulnerable_image", "replicate": 2, "method": "securesphere", "status": "running"}
+{"scenario": "vulnerable_image", "replicate": 2, "method": "securesphere", "outcome": "security_detected", "detected": true, "caught_stage": "container", "gate_decision": "deny", "total_seconds": 120.74557269300021}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "vulnerable_image", "replicate": 2, "method": "baseline", "status": "running"}
+{"scenario": "vulnerable_image", "replicate": 2, "method": "baseline", "outcome": "completed", "detected": false, "caught_stage": "", "gate_decision": "not_configured", "total_seconds": 8.81421617200067}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "vulnerable_image", "replicate": 3, "method": "baseline", "status": "running"}
+{"scenario": "vulnerable_image", "replicate": 3, "method": "baseline", "outcome": "completed", "detected": false, "caught_stage": "", "gate_decision": "not_configured", "total_seconds": 8.298787790999995}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "vulnerable_image", "replicate": 3, "method": "securesphere", "status": "running"}
+{"scenario": "vulnerable_image", "replicate": 3, "method": "securesphere", "outcome": "security_detected", "detected": true, "caught_stage": "container", "gate_decision": "deny", "total_seconds": 109.16471680599898}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "vulnerable_image", "replicate": 4, "method": "securesphere", "status": "running"}
+{"scenario": "vulnerable_image", "replicate": 4, "method": "securesphere", "outcome": "security_detected", "detected": true, "caught_stage": "container", "gate_decision": "deny", "total_seconds": 105.93775983500018}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "vulnerable_image", "replicate": 4, "method": "baseline", "status": "running"}
+{"scenario": "vulnerable_image", "replicate": 4, "method": "baseline", "outcome": "completed", "detected": false, "caught_stage": "", "gate_decision": "not_configured", "total_seconds": 8.524154897999324}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "vulnerable_image", "replicate": 5, "method": "baseline", "status": "running"}
+{"scenario": "vulnerable_image", "replicate": 5, "method": "baseline", "outcome": "completed", "detected": false, "caught_stage": "", "gate_decision": "not_configured", "total_seconds": 8.729368021999107}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "vulnerable_image", "replicate": 5, "method": "securesphere", "status": "running"}
+{"scenario": "vulnerable_image", "replicate": 5, "method": "securesphere", "outcome": "security_detected", "detected": true, "caught_stage": "container", "gate_decision": "deny", "total_seconds": 110.91612890800025}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "digest_mismatch", "replicate": 1, "method": "baseline", "status": "running"}
+{"scenario": "digest_mismatch", "replicate": 1, "method": "baseline", "outcome": "completed", "detected": false, "caught_stage": "", "gate_decision": "not_configured", "total_seconds": 9.129621800999303}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "digest_mismatch", "replicate": 1, "method": "securesphere", "status": "running"}
+{"scenario": "digest_mismatch", "replicate": 1, "method": "securesphere", "outcome": "security_detected", "detected": true, "caught_stage": "deployment", "gate_decision": "deny", "total_seconds": 98.42240857999968}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "digest_mismatch", "replicate": 2, "method": "securesphere", "status": "running"}
+{"scenario": "digest_mismatch", "replicate": 2, "method": "securesphere", "outcome": "security_detected", "detected": true, "caught_stage": "deployment", "gate_decision": "deny", "total_seconds": 94.68122353699982}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "digest_mismatch", "replicate": 2, "method": "baseline", "status": "running"}
+{"scenario": "digest_mismatch", "replicate": 2, "method": "baseline", "outcome": "completed", "detected": false, "caught_stage": "", "gate_decision": "not_configured", "total_seconds": 8.93556228899979}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "digest_mismatch", "replicate": 3, "method": "baseline", "status": "running"}
+{"scenario": "digest_mismatch", "replicate": 3, "method": "baseline", "outcome": "completed", "detected": false, "caught_stage": "", "gate_decision": "not_configured", "total_seconds": 9.30424182599927}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "digest_mismatch", "replicate": 3, "method": "securesphere", "status": "running"}
+{"scenario": "digest_mismatch", "replicate": 3, "method": "securesphere", "outcome": "security_detected", "detected": true, "caught_stage": "deployment", "gate_decision": "deny", "total_seconds": 92.65273616800005}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "digest_mismatch", "replicate": 4, "method": "securesphere", "status": "running"}
+{"scenario": "digest_mismatch", "replicate": 4, "method": "securesphere", "outcome": "security_detected", "detected": true, "caught_stage": "deployment", "gate_decision": "deny", "total_seconds": 98.38502807899931}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "digest_mismatch", "replicate": 4, "method": "baseline", "status": "running"}
+{"scenario": "digest_mismatch", "replicate": 4, "method": "baseline", "outcome": "completed", "detected": false, "caught_stage": "", "gate_decision": "not_configured", "total_seconds": 8.449095072999626}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "digest_mismatch", "replicate": 5, "method": "baseline", "status": "running"}
+{"scenario": "digest_mismatch", "replicate": 5, "method": "baseline", "outcome": "completed", "detected": false, "caught_stage": "", "gate_decision": "not_configured", "total_seconds": 9.488452162000613}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "digest_mismatch", "replicate": 5, "method": "securesphere", "status": "running"}
+{"scenario": "digest_mismatch", "replicate": 5, "method": "securesphere", "outcome": "security_detected", "detected": true, "caught_stage": "deployment", "gate_decision": "deny", "total_seconds": 132.42468759199983}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "clean", "replicate": 1, "method": "baseline", "status": "running"}
+{"scenario": "clean", "replicate": 1, "method": "baseline", "outcome": "completed", "detected": false, "caught_stage": "", "gate_decision": "not_configured", "total_seconds": 13.373263624000174}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "clean", "replicate": 1, "method": "securesphere", "status": "running"}
+{"scenario": "clean", "replicate": 1, "method": "securesphere", "outcome": "completed", "detected": false, "caught_stage": "", "gate_decision": "allow", "total_seconds": 158.66640674500013}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "clean", "replicate": 2, "method": "securesphere", "status": "running"}
+{"scenario": "clean", "replicate": 2, "method": "securesphere", "outcome": "completed", "detected": false, "caught_stage": "", "gate_decision": "allow", "total_seconds": 182.98544130200025}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "clean", "replicate": 2, "method": "baseline", "status": "running"}
+{"scenario": "clean", "replicate": 2, "method": "baseline", "outcome": "completed", "detected": false, "caught_stage": "", "gate_decision": "not_configured", "total_seconds": 13.053234779999912}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "clean", "replicate": 3, "method": "baseline", "status": "running"}
+{"scenario": "clean", "replicate": 3, "method": "baseline", "outcome": "completed", "detected": false, "caught_stage": "", "gate_decision": "not_configured", "total_seconds": 12.332913883999936}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "clean", "replicate": 3, "method": "securesphere", "status": "running"}
+{"scenario": "clean", "replicate": 3, "method": "securesphere", "outcome": "completed", "detected": false, "caught_stage": "", "gate_decision": "allow", "total_seconds": 165.71777743700113}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "clean", "replicate": 4, "method": "securesphere", "status": "running"}
+{"scenario": "clean", "replicate": 4, "method": "securesphere", "outcome": "completed", "detected": false, "caught_stage": "", "gate_decision": "allow", "total_seconds": 166.53690332299993}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "clean", "replicate": 4, "method": "baseline", "status": "running"}
+{"scenario": "clean", "replicate": 4, "method": "baseline", "outcome": "completed", "detected": false, "caught_stage": "", "gate_decision": "not_configured", "total_seconds": 11.818774226998357}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "clean", "replicate": 5, "method": "baseline", "status": "running"}
+{"scenario": "clean", "replicate": 5, "method": "baseline", "outcome": "completed", "detected": false, "caught_stage": "", "gate_decision": "not_configured", "total_seconds": 12.721004357999846}
+{"experiment_id": "final-phase1-20261207-v2", "scenario": "clean", "replicate": 5, "method": "securesphere", "status": "running"}
+{"scenario": "clean", "replicate": 5, "method": "securesphere", "outcome": "completed", "detected": false, "caught_stage": "", "gate_decision": "allow", "total_seconds": 112.78707293699881}
+{"experiment_id": "final-phase1-20261207-v2", "records": 70, "finished_at": "2026-12-07T15:54:02.172353+00:00"}

@@ -1,0 +1,10 @@
+{
+  "command": [
+    "D:\\Project\\SecureSphere\\.verification\\tools\\cosign-windows-amd64.exe",
+    "version"
+  ],
+  "returncode": 0,
+  "stdout": "  ______   ______        _______. __    _______ .__   __.\n /      | /  __  \\      /       ||  |  /  _____||  \\ |  |\n|  ,----'|  |  |  |    |   (----`|  | |  |  __  |   \\|  |\n|  |     |  |  |  |     \\   \\    |  | |  | |_ | |  . `  |\n|  `----.|  `--'  | .----)   |   |  | |  |__| | |  |\\   |\n \\______| \\______/  |_______/    |__|  \\______| |__| \\__|\ncosign: A tool for Container Signing, Verification and Storage in an OCI registry\n\nGitVersion:    v3.1.6\nGitCommit:     252f10a80ba871152a12e5ee324ad1e02c85d079\nGitTreeState:  clean\nBuildDate:     2026-11-25T21:32:12Z\nGoVersion:     go1.27.3\nCompiler:      gc\nPlatform:      windows/amd64\n\n",
+  "stderr": "",
+  "elapsed_seconds": 0.42992990000129794
+}

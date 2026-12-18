@@ -1,0 +1,65 @@
+{
+  "caught_stage": "dependency",
+  "commit": "4296595c9486c8edf7d720e889d84f2367e67cbf",
+  "detected": true,
+  "experiment_id": "final-phase1-20261207-v2",
+  "gate_decision": "deny",
+  "kind": "vulnerable_dependency",
+  "method": "securesphere",
+  "observed_at": "2026-12-07T15:16:46.123457+00:00",
+  "outcome": "security_detected",
+  "raw_record": "final-phase1-20261207-v2/vulnerable_dependency/3/securesphere/record.json",
+  "reason_codes": [
+    "artifact_signatures_not_verified",
+    "failed_stage:build",
+    "failed_stage:container",
+    "failed_stage:dependency",
+    "failed_stage:signing",
+    "image_artifact_binding_missing",
+    "invalid_container_counts",
+    "missing_evidence:sbom"
+  ],
+  "replicate": 3,
+  "run_id": "run-8ccdfe121df2",
+  "scenario": "vulnerable_dependency",
+  "scope": "real six-stage verification and database-backed admission policy; no Kubernetes request or runtime event",
+  "stage_timings": [
+    {
+      "duration_seconds": 0.8886084480000136,
+      "stage": "input_validation"
+    },
+    {
+      "duration_seconds": 2.441734271998939,
+      "stage": "source"
+    },
+    {
+      "duration_seconds": 0.10539204300039273,
+      "stage": "policy"
+    },
+    {
+      "duration_seconds": 2.443031799999517,
+      "stage": "dependency"
+    },
+    {
+      "duration_seconds": 0.0897408879991417,
+      "stage": "policy"
+    },
+    {
+      "duration_seconds": 0.5619342549998692,
+      "stage": "input_validation"
+    },
+    {
+      "duration_seconds": 0.09073216099932324,
+      "stage": "policy"
+    },
+    {
+      "duration_seconds": 0.09286237100059225,
+      "stage": "policy"
+    },
+    {
+      "duration_seconds": 0.1175982959994144,
+      "stage": "policy"
+    }
+  ],
+  "total_seconds": 7.062397409999903
+}

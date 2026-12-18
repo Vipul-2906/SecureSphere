@@ -1,0 +1,7 @@
+bridge
+host
+kind
+minikube
+none
+securesphere-evaluation
+securesphere_default

@@ -1,0 +1,8 @@
+{
+  "url": "https://api.github.com/repos/OWASP/NodeGoat",
+  "status": 200,
+  "elapsed_seconds": 0.712438900000052,
+  "bytes": 6301,
+  "body_sha256": "504bdad410da9c67c860aea575f96090dd693982ff9d8d0a4845985fcae07ef8",
+  "content_type": "application/json; charset=utf-8"
+}

@@ -1,0 +1,19 @@
+{
+  "result": [
+    {
+      "expressions": [
+        {
+          "value": {
+            "allow": true,
+            "reasons": []
+          },
+          "text": "data.securesphere.decision",
+          "location": {
+            "row": 1,
+            "col": 1
+          }
+        }
+      ]
+    }
+  ]
+}

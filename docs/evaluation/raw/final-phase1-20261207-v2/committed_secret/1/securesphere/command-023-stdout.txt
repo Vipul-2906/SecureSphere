@@ -1,0 +1,24 @@
+{
+  "result": [
+    {
+      "expressions": [
+        {
+          "value": {
+            "allow": false,
+            "reasons": [
+              "failed_stage:build",
+              "failed_stage:source",
+              "missing_evidence:dependency",
+              "missing_evidence:sbom"
+            ]
+          },
+          "text": "data.securesphere.decision",
+          "location": {
+            "row": 1,
+            "col": 1
+          }
+        }
+      ]
+    }
+  ]
+}

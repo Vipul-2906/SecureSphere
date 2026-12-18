@@ -1,0 +1,117 @@
+name: securesphere-hosted
+
+x-api-settings: &api-settings
+  image: ${SECURESPHERE_HOSTED_IMAGE:?Set the hosted API image digest}
+  read_only: true
+  init: true
+  cap_drop: [ALL]
+  security_opt: [no-new-privileges:true]
+  tmpfs: ['/tmp:rw,noexec,nosuid,size=64m,mode=1777']
+  networks: [upstream]
+
+services:
+  edge:
+    image: ${SECURESPHERE_EDGE_IMAGE:?Set a Caddy image digest}
+    entrypoint: [/bin/sh, /etc/caddy/edge.sh]
+    environment:
+      SECURESPHERE_HOSTNAME: ${SECURESPHERE_HOSTNAME:?Set the public DNS name}
+      SECURESPHERE_WORKER_CIDR: ${SECURESPHERE_WORKER_CIDR:?Set a dedicated worker source CIDR}
+    secrets: [ingress]
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - ./edge.sh:/etc/caddy/edge.sh:ro
+      - edge-data:/data
+      - edge-config:/config
+    ports: ['80:80', '443:443']
+    networks: [edge, upstream]
+    restart: unless-stopped
+
+  identity:
+    image: ${SECURESPHERE_IDENTITY_IMAGE:?Set the OAuth2 Proxy image digest}
+    environment:
+      OAUTH2_PROXY_PROVIDER: oidc
+      OAUTH2_PROXY_OIDC_ISSUER_URL: ${SECURESPHERE_OIDC_ISSUER:?Set your OIDC issuer}
+      OAUTH2_PROXY_CLIENT_ID: ${SECURESPHERE_OIDC_CLIENT_ID:?Set the OIDC client ID}
+      OAUTH2_PROXY_CLIENT_SECRET_FILE: /run/secrets/oidc_client
+      OAUTH2_PROXY_COOKIE_SECRET_FILE: /run/secrets/oidc_cookie
+      OAUTH2_PROXY_COOKIE_NAME: __Host-securesphere
+      OAUTH2_PROXY_COOKIE_SECURE: 'true'
+      OAUTH2_PROXY_COOKIE_SAMESITE: lax
+      OAUTH2_PROXY_COOKIE_EXPIRE: 1h
+      OAUTH2_PROXY_CODE_CHALLENGE_METHOD: S256
+      OAUTH2_PROXY_EMAIL_DOMAINS: '*'
+      OAUTH2_PROXY_REDIRECT_URL: https://${SECURESPHERE_HOSTNAME}/oauth2/callback
+      OAUTH2_PROXY_HTTP_ADDRESS: 0.0.0.0:4180
+      OAUTH2_PROXY_UPSTREAMS: http://api:8000/
+      OAUTH2_PROXY_REVERSE_PROXY: 'true'
+      OAUTH2_PROXY_TRUSTED_PROXY_IPS: ${SECURESPHERE_EDGE_SUBNET:-172.31.165.0/28}
+      OAUTH2_PROXY_PASS_AUTHORIZATION_HEADER: 'true'
+      OAUTH2_PROXY_PASS_BASIC_AUTH: 'false'
+      OAUTH2_PROXY_PASS_USER_HEADERS: 'false'
+      OAUTH2_PROXY_REQUEST_LOGGING: 'false'
+    secrets: [oidc_client, oidc_cookie]
+    networks: [edge, authenticated]
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    restart: unless-stopped
+
+  api:
+    <<: *api-settings
+    networks: [upstream, authenticated]
+    environment:
+      SECURESPHERE_HOSTED_ORIGIN: https://${SECURESPHERE_HOSTNAME}
+      SECURESPHERE_OIDC_ISSUER: ${SECURESPHERE_OIDC_ISSUER}
+      SECURESPHERE_OIDC_CLIENT_ID: ${SECURESPHERE_OIDC_CLIENT_ID}
+      SECURESPHERE_DATABASE_URL_FILE: /run/secrets/db_runtime
+      SECURESPHERE_INGRESS_SECRET_FILE: /run/secrets/ingress
+      SECURESPHERE_WORKER_TOKEN_FILE: /run/secrets/worker
+    secrets: [db_runtime, ingress, worker]
+    restart: unless-stopped
+
+  migrate:
+    <<: *api-settings
+    profiles: [ops]
+    command: [alembic, upgrade, head]
+    environment:
+      SECURESPHERE_DATABASE_URL_FILE: /run/secrets/db_owner
+    secrets: [db_owner]
+    healthcheck:
+      disable: true
+
+  admin:
+    <<: *api-settings
+    profiles: [ops]
+    entrypoint: [python, -m, app.hosted_admin]
+    environment:
+      SECURESPHERE_DATABASE_URL_FILE: /run/secrets/db_owner
+    secrets: [db_owner]
+    healthcheck:
+      disable: true
+
+networks:
+  upstream: {}
+  authenticated:
+    internal: true
+  edge:
+    ipam:
+      config:
+        - subnet: ${SECURESPHERE_EDGE_SUBNET:-172.31.165.0/28}
+
+volumes:
+  edge-data: {}
+  edge-config: {}
+
+secrets:
+  db_owner:
+    file: ${SECURESPHERE_DB_OWNER_FILE:?Set the migration database URL file}
+  db_runtime:
+    file: ${SECURESPHERE_DB_RUNTIME_FILE:?Set the runtime database URL file}
+  oidc_client:
+    file: ${SECURESPHERE_OIDC_SECRET_FILE:?Set the OIDC client secret file}
+  oidc_cookie:
+    file: ${SECURESPHERE_OIDC_COOKIE_FILE:?Set the raw 32-byte OAuth cookie secret file}
+  ingress:
+    file: ${SECURESPHERE_INGRESS_SECRET_FILE:?Set the ingress credential file}
+  worker:
+    file: ${SECURESPHERE_WORKER_TOKEN_FILE:?Set the worker credential file}

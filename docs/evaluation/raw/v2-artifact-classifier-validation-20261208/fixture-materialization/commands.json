@@ -1,0 +1,74 @@
+[
+  {
+    "argv": [
+      "git",
+      "-c",
+      "safe.directory=/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/v2-artifact-classifier-validation-20261208/fixtures/tampered_artifact",
+      "init",
+      "--initial-branch=main",
+      "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/v2-artifact-classifier-validation-20261208/fixtures/tampered_artifact"
+    ],
+    "cwd": null,
+    "duration_seconds": 0.5571935980005946,
+    "returncode": 0,
+    "started_at": "2026-12-08T08:15:44.570056+00:00",
+    "stderr_file": "command-000-stderr.txt",
+    "stdout_file": "command-000-stdout.txt"
+  },
+  {
+    "argv": [
+      "git",
+      "-c",
+      "safe.directory=/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/v2-artifact-classifier-validation-20261208/fixtures/tampered_artifact",
+      "-C",
+      "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/v2-artifact-classifier-validation-20261208/fixtures/tampered_artifact",
+      "add",
+      "--all"
+    ],
+    "cwd": null,
+    "duration_seconds": 0.42648025900052744,
+    "returncode": 0,
+    "started_at": "2026-12-08T08:15:45.158553+00:00",
+    "stderr_file": "command-001-stderr.txt",
+    "stdout_file": "command-001-stdout.txt"
+  },
+  {
+    "argv": [
+      "git",
+      "-c",
+      "safe.directory=/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/v2-artifact-classifier-validation-20261208/fixtures/tampered_artifact",
+      "-C",
+      "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/v2-artifact-classifier-validation-20261208/fixtures/tampered_artifact",
+      "-c",
+      "user.name=SecureSphere Evaluation Fixture",
+      "-c",
+      "user.email=evaluation@invalid.invalid",
+      "commit",
+      "-m",
+      "Synthetic evaluation fixture: tampered_artifact"
+    ],
+    "cwd": null,
+    "duration_seconds": 0.87688928800344,
+    "returncode": 0,
+    "started_at": "2026-12-08T08:15:45.611513+00:00",
+    "stderr_file": "command-002-stderr.txt",
+    "stdout_file": "command-002-stdout.txt"
+  },
+  {
+    "argv": [
+      "git",
+      "-c",
+      "safe.directory=/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/v2-artifact-classifier-validation-20261208/fixtures/tampered_artifact",
+      "-C",
+      "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/v2-artifact-classifier-validation-20261208/fixtures/tampered_artifact",
+      "rev-parse",
+      "HEAD"
+    ],
+    "cwd": null,
+    "duration_seconds": 0.08631905600122991,
+    "returncode": 0,
+    "started_at": "2026-12-08T08:15:46.516447+00:00",
+    "stderr_file": "command-003-stderr.txt",
+    "stdout_file": "command-003-stdout.txt"
+  }
+]

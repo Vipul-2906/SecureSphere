@@ -1,0 +1,1 @@
+exception_chain [{"type": "PipelineExecutionError", "message": "Pipeline inputs must use a clean Git checkout and its tracked lockfile."}, {"type": "ValueError", "message": "dirty checkout"}]

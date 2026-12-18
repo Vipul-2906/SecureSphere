@@ -1,0 +1,9 @@
+Collecting Jinja2==3.1.2
+  Downloading Jinja2-3.1.2-py3-none-any.whl.metadata (3.5 kB)
+Collecting MarkupSafe==3.0.3
+  Downloading markupsafe-3.0.3-cp312-cp312-musllinux_1_2_x86_64.whl.metadata (2.7 kB)
+Downloading Jinja2-3.1.2-py3-none-any.whl (133 kB)
+Downloading markupsafe-3.0.3-cp312-cp312-musllinux_1_2_x86_64.whl (23 kB)
+Saved /wheels/Jinja2-3.1.2-py3-none-any.whl
+Saved /wheels/markupsafe-3.0.3-cp312-cp312-musllinux_1_2_x86_64.whl
+Successfully downloaded Jinja2 MarkupSafe

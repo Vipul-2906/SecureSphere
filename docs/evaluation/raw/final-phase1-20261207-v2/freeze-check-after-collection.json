@@ -1,0 +1,28 @@
+{
+  "recorded_at_utc": "2026-12-08T08:05:41.253845+00:00",
+  "operation": "Actual SHA-256 recomputation over provisioned inputs after the measured cohort",
+  "checks": {
+    "config_sha256": {
+      "expected": "5a9b3a51986a774cc8602642483004a59548bd22dde4a8cc3ab5f709aceb6a6a",
+      "actual": "5a9b3a51986a774cc8602642483004a59548bd22dde4a8cc3ab5f709aceb6a6a",
+      "unchanged": true
+    },
+    "trivy_database_sha256": {
+      "expected": "d4d40a3e103d8f169f314683b5fbf7f550ce00afa0826e98d213fc92827ea9dc",
+      "actual": "d4d40a3e103d8f169f314683b5fbf7f550ce00afa0826e98d213fc92827ea9dc",
+      "unchanged": true
+    },
+    "cosign_public_key_sha256": {
+      "expected": "ec54dca68780d69a8b43458c9951cd4ea8acbb45b5757f90262275eae4df87d8",
+      "actual": "ec54dca68780d69a8b43458c9951cd4ea8acbb45b5757f90262275eae4df87d8",
+      "unchanged": true
+    },
+    "fixture_manifest_sha256": {
+      "expected": "4352b8de2220a8b4daf782d1fdea7812a40c69a1aad133e5a8654d9cc8050c74",
+      "actual": "4352b8de2220a8b4daf782d1fdea7812a40c69a1aad133e5a8654d9cc8050c74",
+      "unchanged": true
+    }
+  },
+  "all_unchanged": true,
+  "note": "Post-collection classifier accounting changes are documented separately; no scanner, gate, image, key or database-cache input was changed."
+}

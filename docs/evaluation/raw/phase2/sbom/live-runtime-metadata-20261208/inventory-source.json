@@ -1,0 +1,8 @@
+{
+  "runtime_image": "sha256:73ea0e057111f75b4760f8c55c455224bb0fc5cbaba6e956e8e3e2ce8c9b7460",
+  "method": "actual_prepare_runtime_inventory_export",
+  "environment": {
+    "SECURESPHERE_SBOM_SITE_PACKAGES": "/run/desktop/mnt/host/d/Project/SecureSphere/SecureSphere/docs/evaluation/raw/phase2/sbom/live-runtime-metadata-20261208/inventory"
+  },
+  "limit": "Distribution metadata comparison only; not independent resolution or exhaustive whole-image parity."
+}

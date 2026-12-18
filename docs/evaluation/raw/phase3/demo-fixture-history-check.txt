@@ -1,0 +1,1 @@
+PASS: clean branch has complete locked runtime dependencies; seeded commit is unreferenced and detached-checkout test passes

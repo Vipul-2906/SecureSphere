@@ -1,0 +1,93 @@
+- list: securesphere_monitored_namespaces
+  items: [securesphere-workloads]
+
+- rule: SecureSphere Shell Execution
+  desc: A shell executed in a monitored release container
+  condition: >
+    evt.type in (execve, execveat) and evt.rawres >= 0
+    and container.id != host and k8s.ns.name in (securesphere_monitored_namespaces)
+    and proc.name in (sh, bash, dash, ash, zsh, ksh)
+  output: >
+    Release shell execution (container.id=%container.id container.image.digest=%container.image.digest
+    k8s.ns.name=%k8s.ns.name k8s.pod.name=%k8s.pod.name k8s.pod.uid=%k8s.pod.uid)
+  priority: WARNING
+  source: syscall
+  tags: [securesphere, execution]
+
+- rule: SecureSphere Executable Write
+  desc: A successful write-open in a release executable or application directory
+  condition: >
+    evt.type in (open, openat, openat2) and evt.rawres >= 0 and evt.is_open_write = true
+    and container.id != host and k8s.ns.name in (securesphere_monitored_namespaces)
+    and (fd.name startswith /usr/bin/ or fd.name startswith /usr/sbin/
+    or fd.name startswith /bin/ or fd.name startswith /sbin/ or fd.name startswith /opt/securesphere/python/)
+  output: >
+    Release executable write (container.id=%container.id container.image.digest=%container.image.digest
+    k8s.ns.name=%k8s.ns.name k8s.pod.name=%k8s.pod.name k8s.pod.uid=%k8s.pod.uid)
+  priority: CRITICAL
+  source: syscall
+  tags: [securesphere, integrity]
+
+- rule: SecureSphere Privileged Container
+  desc: Execution in a privileged monitored release container
+  condition: >
+    evt.type in (execve, execveat) and evt.rawres >= 0
+    and container.id != host and container.privileged = true
+    and k8s.ns.name in (securesphere_monitored_namespaces)
+  output: >
+    Privileged release execution (container.id=%container.id container.image.digest=%container.image.digest
+    k8s.ns.name=%k8s.ns.name k8s.pod.name=%k8s.pod.name k8s.pod.uid=%k8s.pod.uid)
+  priority: CRITICAL
+  source: syscall
+  tags: [securesphere, privilege]
+
+- rule: SecureSphere Sensitive File Write Attempt
+  desc: A write-open attempt, including a denied attempt, against account or privilege configuration in a monitored release container
+  condition: >
+    evt.type in (open, openat, openat2) and evt.is_open_write = true
+    and container.id != host and k8s.ns.name in (securesphere_monitored_namespaces)
+    and evt.arg.name in (/etc/passwd, /etc/shadow, /etc/gshadow, /etc/sudoers)
+  output: >
+    Release sensitive file write attempt (container.id=%container.id container.image.digest=%container.image.digest
+    k8s.ns.name=%k8s.ns.name k8s.pod.name=%k8s.pod.name k8s.pod.uid=%k8s.pod.uid)
+  priority: CRITICAL
+  source: syscall
+  tags: [securesphere, integrity]
+
+- rule: SecureSphere Service Account Token Read Attempt
+  desc: A read-open attempt, including a missing or denied token, at the standard Kubernetes service-account token path in a monitored release container
+  condition: >
+    evt.type in (open, openat, openat2) and evt.is_open_read = true
+    and container.id != host and k8s.ns.name in (securesphere_monitored_namespaces)
+    and evt.arg.name = /var/run/secrets/kubernetes.io/serviceaccount/token
+  output: >
+    Release service account token read attempt (container.id=%container.id container.image.digest=%container.image.digest
+    k8s.ns.name=%k8s.ns.name k8s.pod.name=%k8s.pod.name k8s.pod.uid=%k8s.pod.uid)
+  priority: WARNING
+  source: syscall
+  tags: [securesphere, credential_access]
+
+- rule: SecureSphere Unexpected TCP Connection
+  desc: A successful TCP connect to a demo-policy prohibited remote port, including loopback, in a monitored release container
+  condition: >
+    evt.type = connect and evt.rawres >= 0 and fd.typechar in (4, 6) and fd.l4proto = tcp
+    and container.id != host and k8s.ns.name in (securesphere_monitored_namespaces)
+    and fd.rport in (4444, 5555)
+  output: >
+    Release unexpected TCP connection (container.id=%container.id container.image.digest=%container.image.digest
+    k8s.ns.name=%k8s.ns.name k8s.pod.name=%k8s.pod.name k8s.pod.uid=%k8s.pod.uid)
+  priority: WARNING
+  source: syscall
+  tags: [securesphere, network]
+
+- rule: SecureSphere Root UID Switch Attempt
+  desc: A failed setuid to root from a non-root process in a monitored release container
+  condition: >
+    evt.type = setuid and evt.failed = true and evt.arg.uid = 0 and user.uid != 0
+    and container.id != host and k8s.ns.name in (securesphere_monitored_namespaces)
+  output: >
+    Release root UID switch attempt (container.id=%container.id container.image.digest=%container.image.digest
+    k8s.ns.name=%k8s.ns.name k8s.pod.name=%k8s.pod.name k8s.pod.uid=%k8s.pod.uid)
+  priority: CRITICAL
+  source: syscall
+  tags: [securesphere, privilege]

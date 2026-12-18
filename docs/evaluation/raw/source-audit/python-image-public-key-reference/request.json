@@ -1,0 +1,9 @@
+{
+  "url": "https://raw.githubusercontent.com/docker-library/python/master/Dockerfile-linux.template",
+  "status": 200,
+  "recorded_at_utc": "2026-12-08T08:13:48.269898+00:00",
+  "body_sha256": "3f167ead209fd4e56df50f32fe3f18f1bc60c22e9c18211f70cb11798a901beb",
+  "scope": "Primary Docker Library Python build template; public key identifier used to fetch a verification key",
+  "matches_observed_public_fingerprint": true,
+  "retrieves_key_from_public_keyserver": true
+}

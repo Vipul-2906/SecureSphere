@@ -1,0 +1,16 @@
+Executing a harmless shell in our verified application to test runtime withdrawal...
+{
+  "run_id": "run-d2baecd470f5",
+  "image": "localhost:15010/securesphere/application@sha256:3b87633dad8f41433627bf0a50f75e808218be6792d07d512c9e30d45a2d1c74",
+  "pod": "verified-securesphere-577f479554-vkl96",
+  "pod_uid": "35430a29-140a-47cc-8ba4-59ccbbdb74ce",
+  "observed_image_id": "localhost:15010/securesphere/application@sha256:3b87633dad8f41433627bf0a50f75e808218be6792d07d512c9e30d45a2d1c74",
+  "namespace": "securesphere-workloads",
+  "release_trust": "untrusted",
+  "sensor_coverage": "not_assessed",
+  "runtime_evidence_ids": [
+    "runtime-078bb6e2c31739466b0b9ce6a9ba561c91c8271121bfc987bb43e8fe8a4a129e"
+  ],
+  "subsequent_admission": "denied runtime_image_untrusted",
+  "runtime_trigger": "real harmless shell syscall"
+}

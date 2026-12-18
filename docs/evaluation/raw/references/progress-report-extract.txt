@@ -1,0 +1,627 @@
+SecureSphere Project Progress Report
+
+Dec 3, 2026 · @Vipul
+
+Project: SecureSphere: Distributed Secure Software Supply Chain Verification Platform
+
+Team ID: MP2026CSE50 · Guide: Dr. Puneet Sharma, Professor
+
+Team: Vishesh (GE-232023712), Vipul Kumar (GE-232024323), Leena Kaushik (GE-232023433), Aditi Verma (GE-232023189)
+
+Department: Computer Science and Engineering, Graphic Era Deemed to be University, Dehradun
+
+Abstract
+
+SecureSphere is proposed as a policy-gated platform that links security evidence across eight software supply-chain stages, from source commit to runtime. At the current stage, a working backend covers the first three: source verification, dependency scanning, and Software Bill of Materials (SBOM) generation and validation. Their results are stored under one pipeline run ID in a PostgreSQL evidence and audit schema.
+
+The remaining five stages (secure build, artifact signing, container scanning, deployment verification and runtime monitoring) are not yet implemented. The central policy engine, dashboard and baseline comparison are also pending. Database tables for policy decisions exist, but no code evaluates a policy.
+
+Verification for this report ran all 58 automated tests successfully and applied both database migrations to PostgreSQL 16. Controlled probes also exposed limitations. A repository under test can suppress secret detection, the SBOM check compares a lockfile only with itself, and a pipeline run is marked completed even when a stage reports failure. This report reviews 28 literature sources and records the progress, research gaps, deviations from the synopsis, proposed implementation, test results, tentative results and remaining plan.
+
+1. Introduction
+
+Modern software passes through source repositories, third-party packages, build pipelines, signed artifacts, container images and a runtime environment. Each stage can be attacked, and most security controls inspect only one of them. SecureSphere aims to connect these controls so that software running in production can be traced back to a verified source commit.
+
+The synopsis defines eight stages: source repository, dependency scanning, SBOM generation and validation, secure build, artifact signing and verification, container image scanning, deployment verification and runtime integrity monitoring. A central policy engine decides whether a release may proceed, and an audit store keeps the evidence.
+
+1.1 Scope and basis of this report
+
+This report compares the project code as of 3 December 2026 with the submitted synopsis and presentation. It is based on:
+
+A file-by-file review of the project archive: application code, database models and migrations, tests, container files, dependency locks and documents [30].
+
+The synopsis and presentation, including their architecture figures.
+
+A fresh verification run of the tests, migrations, pipeline and selected failure cases (Section 8.4).
+
+Statements in the project's README and documents were checked against the code. Where they differ, this report follows the code.
+
+1.2 Size of the current codebase
+
+Component | Size | Content
+
+Application code | about 1,850 lines of Python | API, three verifiers, pipeline service, database layer
+
+Automated tests | about 1,650 lines, 58 tests | Unit and API tests using mocked scanners and database sessions
+
+Database migrations | 2 revisions | 5 tables with constraints and immutability triggers
+
+Packaging | Dockerfile and Compose file | One API service with pinned scanner binaries
+
+2. Literature Review
+
+2.1 Core studies from the synopsis
+
+The seven studies selected in the synopsis [1]–[7] remain the core of the work. The table restates each and relates it to what has been built so far. Sections 2.2 to 2.8 add 21 further sources, grouped by theme.
+
+Study | Main contribution | Relation to current implementation
+
+Ladisa et al. [1] | Attack taxonomy with 107 vectors, 94 real incidents and 33 safeguards | Defines the wider attack surface; only source and dependency risks are addressed so far
+
+Soeiro et al. [2] | Log Model for how threats propagate through a supply chain | Motivates cross-stage correlation, which is limited to a shared run ID today
+
+Nocera et al. [3] | Cohort study of OWASP Dependency-Check in Apache Java projects; overall and high-severity vulnerabilities fell, low-severity ones rose | Supports dependency scanning; the project uses OSV-Scanner instead
+
+Yu et al. [4] | Differential analysis showing correctness weaknesses in four SBOM generators | Shows SBOMs need independent validation; the current check is only partly independent
+
+Onsori Delicheh and Mens [5] | Security issues and remedies for GitHub Actions workflows | Not yet applied, since the project has no CI/CD workflow
+
+Nyambe et al. [6] | System-level view of SBOM security evaluation | Supports binding the SBOM to artifacts and deployment, which is pending
+
+Bautista Ramos and Yoo [7] | Systematic review of cybersecurity in DevOps | Supports the planned comparative evaluation, which is pending
+
+2.2 Supply chain attacks and threats
+
+Ohm et al. analysed 174 malicious packages used in real attacks on open-source supply chains between November 2015 and November 2019, and organised the injection and execution techniques into attack trees [8]. Okafor et al. described four stages of a supply chain attack and proposed three properties of a secure chain: transparency, validity and separation [9]. Enck and Williams reported the main challenges raised at three summits with 30 industry and government organisations [10]. With the taxonomy in [1] and the propagation model in [2], this work shows why checks confined to one stage are not enough. SecureSphere's evidence store addresses part of transparency; validity is only partly checked and separation is not yet designed in.
+
+2.3 Dependencies and package ecosystems
+
+Zimmermann et al. studied npm and found that single packages and a small number of maintainer accounts can affect large parts of the ecosystem, and that many packages depend on code with known vulnerabilities [11]. Duan et al. studied package managers for interpreted languages and reported 339 new malicious packages, of which registry maintainers confirmed 278 [12]. Imtiaz et al. compared nine software composition analysis tools on one large web application and found that the count of vulnerable Maven dependencies reported ranged from 17 to 332 [13]. Together with the evidence on Dependency-Check adoption [3], this implies that known-vulnerability lookup does not by itself cover malicious packages, and that the choice of scanner affects results.
+
+2.4 Source integrity and secret leakage
+
+Meli et al. examined nearly six months of public GitHub commits and a snapshot of 13% of public repositories, and found secret leakage affecting over 100,000 repositories [14]. Basak et al. compared nine secret detection tools on a benchmark of 818 repositories; Gitleaks had the highest recall, 88%, with a precision of 46% [15]. SecureSphere fails the source stage on any Gitleaks finding, so its false positive rate needs to be measured and exceptions need a controlled process.
+
+2.5 Software Bill of Materials
+
+Xia et al. interviewed 17 practitioners and surveyed 65 to study SBOM practice and the barriers to adoption [16]. Zahan et al. identified five benefits and five challenges of SBOM adoption from 200 internet articles [17]. Balliu et al. examined six SBOM tools on complex Java projects and found that they capture different dependency sets, which raises accuracy problems [18]. With [4] and [6], these studies support validating an SBOM against an independent source and binding it to the built artifact.
+
+2.6 Build pipelines and DevSecOps
+
+Koishybayev et al. defined four security properties for CI/CD systems (admittance control, execution control, code control and access to secrets) and analysed 447,238 workflows from 213,854 GitHub repositories [19]. Rajapakse et al. reviewed DevSecOps adoption and identified 21 challenges and 31 solutions [20]. NIST SP 800-204D sets out strategies for integrating supply chain security into DevSecOps CI/CD pipelines [21]. Lamb and Zacchiroli present reproducible builds as a way to determine whether binaries correspond to their source code [22]. With [5] and [7], this work informs the secure build stage, which is not yet implemented.
+
+2.7 Signing and provenance
+
+Torres-Arias et al. designed in-toto to cryptographically protect the integrity of the supply chain from project inception to deployment, and evaluated it against 30 real compromises [23]. Newman et al. proposed Sigstore to make software signing widely usable, with transparency logs for identities and artifacts [24]. Schorlemmer et al. measured signing in Maven, PyPI, DockerHub and Hugging Face and found that registry policy strongly influences signing adoption [25]. This supports enforcing signatures through policy instead of leaving them optional.
+
+2.8 Container and runtime security
+
+Shu et al. analysed 356,218 Docker Hub images and found that official and community images contained more than 180 vulnerabilities on average, and that vulnerabilities commonly passed from parent to child images [26]. Lin et al. tested 88 exploits and found that 50 of them (56.82%) could launch attacks from inside a container in its default configuration [27]. Findlay et al. showed with bpfbox that eBPF can be used to confine Linux processes through a simple policy language [28]. These results motivate container scanning, deployment verification and runtime monitoring.
+
+3. Problem Statement & Objectives
+
+3.1 Problem statement
+
+Existing controls detect narrow risks within individual stages. They do not continuously verify that the software running in production is the same trusted software produced from a verified source. Gaps between stages let a compromise pass without being seen by the other checks.
+
+The research question presented to the faculty asks whether an evidence-linked policy framework improves attack detection and source-to-runtime traceability over non-integrated CI/CD security, and at what overhead. This question cannot yet be answered with the current prototype.
+
+3.2 Objectives and their status
+
+No. | Objective | Status | Evidence in code and remaining work
+
+1 | End-to-end verification architecture | Partial | 3 of 8 stages run; policy engine and stages 4 to 8 remain
+
+2 | Source integrity verification | Partial | HEAD signature status, worktree state and Gitleaks history scan; no branch or pull-request checks
+
+3 | Vulnerable, malicious or suspicious dependency detection | Partial | Known vulnerabilities through OSV-Scanner; no malicious or suspicious package analysis or severity policy
+
+4 | SBOM generation, validation and artifact binding | Partial | CycloneDX generation and lockfile comparison; no build artifact to bind
+
+5 | Artifact signing and provenance | Not started | No signing or attestation code
+
+6 | Container scanning and policy gates | Not started | No image scanner and no gate logic
+
+7 | Runtime monitoring | Not started | No monitoring code
+
+8 | Centralized, immutable audit trail | Largely built, with gaps | Append-only triggers and SHA-256 digests; truncation is not blocked and run records are editable
+
+9 | Experimental evaluation with simulated attacks | Preliminary | Source-stage detection and latency only
+
+10 | Comparison with conventional CI/CD | Not started | No baseline pipeline
+
+4. Methodologies
+
+This section covers the methods found in existing work and those implemented in the project so far. The proposed method for the complete platform follows in Section 5.
+
+4.1 Methods used in existing work
+
+Method | How it works | Sources | Use in SecureSphere today
+
+Attack taxonomy and modelling | Classifies attack vectors, stages and propagation | [1], [2], [8], [9] | Informs the threat scope only
+
+Software composition analysis | Matches dependencies against vulnerability data | [3], [11], [13] | Implemented with OSV-Scanner
+
+Malicious package analysis | Applies metadata, static and dynamic analysis to registry packages | [12] | Not implemented
+
+Secret detection | Applies detection rules to code and history | [14], [15] | Implemented with Gitleaks
+
+SBOM generation and comparison | Compares the output of SBOM tools with each other or with reference dependencies | [4], [18] | Generation implemented; independent comparison pending
+
+CI/CD workflow analysis | Checks workflows against security properties | [5], [19] | Not implemented
+
+Signing and attestation | Signs artifacts and build steps and verifies them later | [23], [24], [25] | Only the Git commit signature is checked
+
+Reproducible builds | Rebuilds from source and compares the binaries | [22] | Not part of the current proposal
+
+Image scanning and runtime confinement | Scans image contents; observes or restricts kernel-level behaviour | [26], [27], [28] | Not implemented
+
+4.2 Implemented pipeline
+
+One API request, POST /api/v1/pipeline/verify, runs three verifiers in sequence and then writes all results in one database transaction. The figure below shows this flow.
+
+Figure 4.1: implemented verification flow
+
+4.3 Module-wise method
+
+Module | Method as implemented
+
+API (FastAPI) | Five endpoints: health, evidence schema validation, source verification, dependency verification and full pipeline. Paths and scanner locations come from server configuration, never from the request
+
+Source verification | Reads HEAD commit, author, time and signature status; checks for uncommitted changes; runs Gitleaks 8.30.1 on Git history with redaction. A finding or an invalid signature fails the stage; an unsigned commit or a dirty tree gives a warning unless signatures are required
+
+Dependency verification | Runs OSV-Scanner 2.7.1 on one configured lockfile and counts advisory groups per package. Any known vulnerability fails the stage
+
+SBOM generation and validation | Runs Syft 1.57.1 to produce CycloneDX JSON from a pinned requirements file; reports missing, unexpected and mismatched packages and checks the lockfile SHA-256
+
+Pipeline service | Assigns one run ID, keeps going when a stage cannot execute, computes a SHA-256 digest of each evidence object and stores run, evidence and audit events together
+
+Evidence and audit store | PostgreSQL tables for pipeline runs, evidence records, policy decisions, decision-evidence links and audit events; triggers reject changes to evidence, audit events and finalized decisions
+
+Packaging | Multi-stage Dockerfile that verifies scanner checksums and runs as a non-root user; Compose file with a read-only filesystem, dropped capabilities and CPU, memory and process limits
+
+4.4 Technology stack: proposed and used
+
+Area | Proposed in synopsis | Used in code
+
+Language | Python 3.11, Go 1.22, Bash | Python 3.12; no Go code
+
+Backend and storage | FastAPI, PostgreSQL, Elasticsearch | FastAPI, PostgreSQL, SQLAlchemy, Alembic
+
+Secret scanning | Gitleaks or TruffleHog | Gitleaks
+
+Dependency scanning | OWASP Dependency-Check, Trivy, Grype | OSV-Scanner (not in the proposal)
+
+SBOM | Syft; CycloneDX and SPDX | Syft; CycloneDX only
+
+CI/CD | GitHub Actions or Jenkins | None yet
+
+Signing and provenance | Cosign, in-toto | None yet
+
+Container scanning | Trivy or Anchore | None yet
+
+Orchestration | Docker, Kubernetes | Docker and Docker Compose only
+
+Policy and runtime | OPA/Rego, Falco | None yet
+
+Dashboard and metrics | React, Prometheus, Grafana | None yet
+
+5. Proposed Methodology
+
+5.1 Proposed architecture and its build status
+
+The synopsis proposes eight stages with a policy gate between adjacent stages, two-way evidence exchange with the policy engine, a central audit store and a runtime feedback loop. The figure below marks how much of that design exists in code.
+
+Figure 5.1: proposed architecture with build status
+
+5.2 Proposed evidence and decision method
+
+The synopsis fixes the architecture. The steps below are this report's suggested way to carry it out, to be confirmed with the project guide.
+
+Fix the input of each run to one checked-out commit.
+
+Have every stage emit evidence: run ID, stage, tool and version, input digest, result, findings and evidence digest.
+
+Bind the evidence along the chain: commit, SBOM, artifact digest, signature and attestation, image digest and running workload.
+
+After each stage, let the policy engine evaluate Rego rules over the evidence so far and return allow or deny with reasons.
+
+Deny when required evidence is missing, failed or cannot be verified.
+
+Store every decision with links to the evidence it used.
+
+Link runtime alerts to the image digest and commit, so that trust in a release can be withdrawn.
+
+5.3 Deviations of the implementation from the proposal
+
+Aspect | Proposed | Implemented | Effect
+
+Policy gates | A gate between every pair of stages | None; all three stages always run | A failed check stops nothing
+
+Policy engine | Central engine using OPA and Rego | Decision tables and repository functions only; no application code calls them | Every response reports policy_decision: not_evaluated
+
+Evidence flow | Two-way exchange at each stage | One-way write after all stages finish | Earlier evidence does not influence later stages
+
+Source checks | Every commit and pull request, with author and signature validity | HEAD commit signature only; author name is recorded, not verified | Earlier unsigned commits pass unnoticed
+
+Dependency policy | Block disallowed severity levels | No severity levels; any advisory marks the stage as failed | Policy is not configurable
+
+SBOM validation | Cross-check against the resolved dependency tree of the build | Compared with the same lockfile used to generate it, with Python name==version pins only | Packages absent from the lockfile cannot be detected
+
+Evidence linkage | Signature, SBOM and commit hash bound as one unit | Shared run ID; Compose scans the source fixture but takes dependencies and SBOM from SecureSphere's own requirements.txt | In the default setup, one run describes two different codebases
+
+Trigger | CI/CD pipeline with pinned actions and provenance | Manual API call; no workflow files in the archive | Stage 4 has no starting point yet
+
+Audit store | Immutable logs, with Elasticsearch for correlation | PostgreSQL only | No log search or event correlation
+
+6. Previous and Current Gaps
+
+Previous gaps are those identified in earlier research and in the synopsis. Current gaps are those that remain in the project today.
+
+6.1 Previous gaps stated in the synopsis, and current coverage
+
+Research gap from the synopsis | Current coverage
+
+Cross-stage security correlation | Initial: three stages share one run ID; no rules compare their results
+
+Source-to-runtime trust continuity | Not covered: the chain stops at the SBOM
+
+SBOM-to-deployment verification | Initial: the SBOM carries the lockfile digest; nothing binds it to an artifact or image
+
+Integrated security gates | Not covered: no gate allows or blocks a release
+
+Lifecycle-level empirical evaluation | Not covered
+
+Comparison with conventional CI/CD | Not covered
+
+6.2 Further gaps seen in the expanded review
+
+Gap seen in earlier work | Sources | Suggested response in SecureSphere
+
+Known-vulnerability lookup does not cover malicious packages | [8], [12] | Add checks or advisory data for malicious packages
+
+Scanners differ in what they report | [13] | Compare at least two scanners on the test applications
+
+Secret scanners raise false positives | [15] | Measure precision; keep reviewed exceptions under platform control
+
+SBOM tools differ and can be inaccurate | [4], [18] | Validate against the resolved dependencies and the built image
+
+CI/CD workflows can themselves be attacked | [5], [19] | Pin actions, limit privileges and restrict access to secrets
+
+Signing adoption depends heavily on policy | [25] | Make signature verification a mandatory gate
+
+Images inherit vulnerabilities from parent images | [26] | Scan the final image and record the base image digest
+
+Default container configurations leave attacks possible | [27] | Harden the runtime profile and monitor behaviour
+
+6.3 Current gaps in the project
+
+No policy is evaluated and no release is blocked.
+
+Five of the eight proposed stages are absent.
+
+Evidence is linked only by a shared run ID.
+
+High-priority defects remain in the three built stages (Section 8.5).
+
+There is no conventional CI/CD baseline or comparative evaluation.
+
+7. Proposed Implementation
+
+The table gives the planned form of each component. Apart from parts of the first three rows, none of it exists in the current code.
+
+Component | Planned implementation | Evidence produced | Proposed gate rule
+
+Source verification | One commit per run; platform-owned Gitleaks configuration; trusted signer keys | Commit hash, signer, findings | Deny on a secret finding or untrusted signature
+
+Dependency scanning | OSV-Scanner with severity thresholds, compared with the proposed scanners | Advisories with severity | Deny above the agreed severity
+
+SBOM | Syft CycloneDX output, compared with the built image | SBOM digest and differences | Deny on an unexplained mismatch
+
+Secure build | GitHub Actions with pinned actions and least privilege | Build record and artifact digest | Deny artifacts built outside the approved workflow
+
+Signing and provenance | Cosign signatures and in-toto attestations | Signature and attestation | Deny unsigned or altered artifacts
+
+Container scanning | Trivy or an equivalent scanner on the final image | Image digest and findings | Deny above the agreed severity
+
+Policy engine | OPA with Rego rules, called after each stage | Decision, reasons and evidence links | Deny when evidence is missing
+
+Deployment verification | Check the exact image digest before deployment to Minikube or Kind | Deployment decision | Deny a digest without an allow decision
+
+Runtime monitoring | Falco rules with alerts linked to the image digest | Runtime alerts | Alert and mark the release untrusted
+
+Dashboard and metrics | Evidence query API, React views, Prometheus and Grafana | Views and metrics | Reporting only
+
+8. Result and Discussion
+
+The prototype reliably executes its first three stages and stores their evidence. It does not yet block any release, and several checks can be passed by input that should fail them.
+
+8.1 Work completed and work remaining, by stage
+
+Component | Completed | Remaining
+
+Source verification | Commit metadata, signature status, worktree check, redacted history secret scan, API, tests | Trusted signer keys, all-commit and pull-request checks, protection against scan suppression
+
+Dependency scanning | OSV-Scanner integration, advisory counting, API, tests | Severity policy, malicious package detection, other ecosystems and test applications
+
+SBOM | CycloneDX generation, lockfile digest and package comparison, tests | Independent ground truth, SPDX if retained, artifact binding, a standalone SBOM endpoint
+
+Pipeline and evidence | Run ID, evidence contract, partial-failure handling, transactional storage, audit events | Gating, endpoints to query past runs and evidence, authentication
+
+Database | 5 tables, constraints, 2 migrations, immutability triggers | Truncation protection, run record protection, tamper-evident chaining or signing
+
+Policy engine | Tables and repository functions for decisions and their evidence | OPA and Rego policies, evaluation logic, gate results in the API
+
+Packaging | Hardened Dockerfile and Compose service with checksum-pinned scanners | Database service, migrations in the image, portable repository mount
+
+Stages 4 to 8 | None | Secure build, signing, container scanning, deployment verification, runtime monitoring
+
+Dashboard and monitoring | None | React dashboard, Prometheus and Grafana, log search
+
+Evaluation | Threat-model note; source-stage benchmarks | Test applications, attack scenarios, baseline pipeline, comparison metrics
+
+8.2 Progress against the implementation phases
+
+Phase in synopsis | Status
+
+1. Requirements, threat model, test applications | Partial: short threat model; no test applications in the archive
+
+2. Source verification module | Implemented, with the gaps in Section 8.5
+
+3. Dependency scanning module | Implemented for one lockfile; no severity policy
+
+4. SBOM generation and validation | Implemented for pinned Python requirements
+
+5. Secure CI/CD pipeline | Not started; only the platform's own container is hardened
+
+6. Artifact signing and verification | Not started
+
+7. Container image scanning | Not started
+
+8. Policy engine and gates | Database schema only
+
+9. Runtime monitoring and feedback | Not started
+
+10. Audit store and dashboard | Store largely built; dashboard not started
+
+11. Attack simulation and evaluation | Preliminary tests of the source stage only
+
+12. Baseline comparison and documentation | Comparison not started; documentation partly outdated
+
+8.3 Benchmark results recorded by the project
+
+These figures come from the project's benchmark documents (Gitleaks 8.30.1, Docker, Ubuntu on WSL2, 8 GB RAM). The raw CSV files are not in the submitted archive, so they were not independently checked.
+
+Experiment | Runs | Mean latency | Outcome
+
+Source API, clean fixture | 30 | 1,220.96 ms | 30 of 30 reported zero findings
+
+Source API, one fake secret | 30 | 1,214.33 ms | 30 of 30 reported one finding
+
+Direct Gitleaks | 10 | 1,081.45 ms | Earlier, separate experiment
+
+Source API, same comparison | 10 | 1,882.11 ms | Includes Git checks, so not pure API overhead
+
+Scan of 1 MiB repository | 10 | 1,521.03 ms | One commit
+
+Scan of 10 MiB repository | 10 | 4,610.18 ms | One commit
+
+Scan of 50 MiB repository | 10 | 16,801.23 ms | One commit
+
+History length, 1 to 100 scanned commits, 10 MiB | 10 each | 11,869.50 to 12,521.20 ms | No consistent effect of history length
+
+Two points need attention. The 10 MiB repository took about 4.6 s in the size test but about 12.0 s in the one-commit history test, and the documents do not explain the difference. Repeating one fixture 30 times shows repeatability, not detection accuracy, as the benchmark document itself notes.
+
+8.4 Verification run for this report
+
+The checks below were run on 3 and 4 December 2026 on Linux with Python 3.13 and PostgreSQL 16, using the pinned Gitleaks 8.30.1 and Syft 1.57.1. They used temporary repositories with a randomly generated fake token. The Docker image was not built.
+
+Check | Observed result
+
+Automated test suite | 58 of 58 passed; 82% statement coverage, lowest in source_verifier.py at 43%
+
+Database migrations | Applied cleanly; Alembic found no difference between models and schema
+
+Clean repository | Source stage warn (unsigned commit), zero findings
+
+Committed fake secret, including one deleted in a later commit | Detected; source stage fail
+
+SBOM of the project's own lockfile | pass: 26 components, zero discrepancies
+
+Live dependency scan | Not verified: the OSV service was unreachable from the test environment. The run was correctly recorded as failed and kept the other evidence
+
+Failing source stage with a substitute passing dependency stage | Run status completed, decision not_evaluated
+
+Trusted GPG-signed commit, signatures required | pass
+
+Same commit, verifier lacking the public key | fail with verification_error, even when signatures are optional
+
+Same commit, verifier lacking GPG | Reported as unsigned
+
+Update or delete of evidence, audit events or finalized decisions | Rejected by database triggers
+
+Stored evidence digests | All recomputed digests matched
+
+Native latency, mean of 10 runs after 2 warm-ups | Source about 0.80 s; SBOM about 1.27 s (not comparable with the Docker figures above)
+
+8.5 Defects and limitations found
+
+Priority | Finding | Evidence | Recommended fix
+
+High | The scanned repository can suppress secret detection | A committed fake secret went unreported with a repository .gitleaks.toml allowlist, and with a gitleaks:allow comment. Gitleaks reads the target's configuration when none is supplied [29] | Pass a platform-owned configuration, ignore inline allow comments and control ignore files
+
+High | No result blocks anything | A run with a failed source stage is marked completed | Add a policy evaluation step that returns allow or deny
+
+High | The Compose setup cannot serve the full pipeline | No database service or database URL; the image omits migrations. The endpoint returned HTTP 500 without a database URL | Add PostgreSQL, set the URL and run migrations at deployment
+
+High | Default evidence mixes two codebases | Source is the mounted fixture; dependencies and SBOM come from the platform's own requirements | Take all inputs from the same checked-out commit
+
+High | API has no authentication | No access control on any endpoint | Require authentication before exposing the service
+
+Medium | SBOM validation is circular | A lockfile listing only fastapi, without its dependencies, passed | Compare with an installed environment or built image
+
+Medium | Common lockfile forms are rejected | Extras, hash pins and -r includes stopped SBOM validation | Use a standard requirements parser
+
+Medium | Signed commits are unlikely to verify in the container | The Dockerfile installs no GPG and configures no trusted keys (inferred; image not built) | Install the verification tool and mount trusted keys
+
+Medium | Audit trail has gaps | TRUNCATE on audit events succeeded (then rolled back); pipeline run commit hashes could be updated | Add truncate triggers, protect runs and use a restricted database role
+
+Medium | Uncommitted files are not scanned | An uncommitted fake secret gave warn with zero findings | State this limit, or also scan the working directory
+
+Low | Documents lag the code | README and setup notes still describe the first phase; setup notes say evidence is not stored | Update README, setup guide and threat model
+
+Low | Tests do not exercise real integrations | Scanners and database sessions are mocked | Add integration tests with PostgreSQL and the real scanners
+
+8.6 Discussion
+
+The completed work is a sound base. Scanner versions are pinned and checksum-verified, request clients cannot choose server paths, secret values are redacted, and evidence is written atomically. The database triggers enforced their stated rules in testing.
+
+The central claim of the synopsis, linked evidence that controls releases from source to runtime, is not yet demonstrated. Correlation currently means a shared run ID. Expected outcomes such as blocked releases, runtime traceability and a side-by-side comparison depend on the unbuilt stages.
+
+The submitted documents also need alignment. The presentation's workflow adds provenance and correlation steps, while the synopsis lists eight stages. The presentation has five implementation phases and the synopsis twelve. The synopsis cites a research gap label, RG4, that its gap table does not define. It also describes the literature as IEEE-only, although [5] carries an ACM DOI. The expanded review in Section 2 also draws on ACM, USENIX, NDSS, NIST and other sources, so that statement should be revised.
+
+9. Tentative Results
+
+The outcomes below are expectations for the completed project. They are not measurements, and the evaluation may confirm or reject them.
+
+Attack scenario | Expected point of detection | Tentative result | Status today
+
+Committed secret | Source verification | Release denied | Detected in tests but nothing is blocked, and detection can be suppressed
+
+Malicious or vulnerable dependency | Dependency scanning | Release denied | A known vulnerability fails the stage; malicious packages are not analysed
+
+Inconsistent or tampered SBOM | SBOM validation | Release denied | Only compared with the generating lockfile
+
+Unsigned or tampered artifact | Signature and provenance check | Release denied | Not yet possible
+
+Vulnerable container image | Container scanning | Release denied | Not yet possible
+
+Unauthorized runtime file modification | Runtime monitoring | Alert traced to image digest and commit | Not yet possible
+
+Measure | Tentative expectation | Current position
+
+Attack detection | Better than a conventional CI/CD baseline | No baseline exists
+
+False positives | Reported for each stage, with secret detection watched closely [15] | Not measured
+
+Source-to-runtime traceability | Each running image traceable to a verified commit | The chain stops at the SBOM
+
+Time overhead | Some added pipeline time, amount to be measured | Source about 0.80 s and SBOM about 1.27 s in native runs (Section 8.4)
+
+10. Future Work Plan
+
+The next work should first make the existing three stages trustworthy and able to block, then extend the chain. The order below follows technical dependency; dates are to be fixed with the project guide.
+
+Step | Work package | Main tasks | Done when
+
+1 | Harden the current stages | Platform-owned Gitleaks configuration, one source of inputs per run, working Compose stack with PostgreSQL, authentication, audit gaps | A suppressed secret is still detected and the full pipeline runs from a clean checkout
+
+2 | Policy engine and gates | OPA and Rego rules, severity thresholds, signature policy, record and finalize decisions | A failing stage produces a stored deny decision
+
+3 | Test applications and CI/CD | Node.js, Python and Java applications; GitHub Actions with pinned actions, least privilege and provenance | Each commit triggers verification and build
+
+4 | Signing and provenance | Cosign signatures, in-toto attestations, binding of artifact, SBOM and commit hash | An unsigned or altered artifact is denied
+
+5 | Container scanning | Trivy or an equivalent scanner; image-based SBOM comparison | A vulnerable image is denied
+
+6 | Deployment and runtime | Re-check evidence for the exact image digest; deploy on Minikube or Kind; Falco alerts linked to evidence | A runtime file change is traced to its commit
+
+7 | Dashboard and monitoring | Evidence query API, React views, Prometheus and Grafana | Runs, evidence and decisions can be browsed
+
+8 | Evaluation and comparison | Five attack scenarios against SecureSphere and a conventional CI/CD baseline | Detection rate, false positives, detection latency and overhead are reported for both
+
+10.1 Attack scenarios to be evaluated
+
+☐ Malicious or vulnerable dependency
+
+☐ Inconsistent or tampered SBOM
+
+☐ Unsigned or tampered artifact
+
+☐ Vulnerable container image
+
+☐ Unauthorized runtime file modification
+
+10.2 Decisions to confirm with the guide
+
+Whether OSV-Scanner replaces OWASP Dependency-Check, Trivy and Grype, or is compared with them.
+
+Whether Go, Elasticsearch, Kubernetes and SPDX remain in scope.
+
+Whether the target Python version is restated as 3.12.
+
+How the experiments will be repeated with raw data preserved alongside the code.
+
+Whether the literature review must be limited to IEEE publications.
+
+11. Tentative Conclusion
+
+SecureSphere has progressed from proposal to a working backend for source verification, dependency scanning and SBOM validation, with a PostgreSQL evidence and audit schema and a passing test suite. This covers three of the eight proposed stages, each only partly.
+
+The policy engine, the five later stages, the dashboard and the comparative evaluation remain. The implementation also departs from the proposal in its scanner choice, its lack of gates and its one-way evidence flow.
+
+If the planned work is completed, SecureSphere is expected to detect the selected attacks and trace releases to their source better than separate, unlinked checks, at some cost in pipeline time. This remains a hypothesis until it is tested against a baseline.
+
+The immediate priority is to close the high-priority findings and add policy decisions. After that, each new stage can contribute evidence to a chain that is able to stop an untrusted release, which is the project's central objective.
+
+12. References
+
+[1] P. Ladisa, H. Plate, M. Martinez and O. Barais, "SoK: Taxonomy of attacks on open-source software supply chains," in Proc. IEEE Symposium on Security and Privacy, 2023, pp. 1509-1526. Preprint
+
+[2] L. Soeiro, T. Robert and S. Zacchiroli, "Assessing the threat level of software supply chains with the log model," in Proc. IEEE International Conference on Big Data, 2023, pp. 3079-3088. Preprint
+
+[3] S. Nocera, S. Vegas, G. Scanniello and N. Juristo, "Software composition analysis and supply chain security in Apache projects: An empirical study," in Proc. IEEE/ACM International Conference on Mining Software Repositories, 2025. Author copy
+
+[4] S. Yu, W. Song, X. Hu and H. Yin, "On the correctness of metadata-based SBOM generation: A differential analysis approach," in Proc. IEEE/IFIP International Conference on Dependable Systems and Networks, 2024. IEEE Xplore
+
+[5] H. Onsori Delicheh and T. Mens, "Mitigating security issues in GitHub Actions," in Proc. ACM/IEEE EnCyCriS/SVM Workshop, 2024, doi: 10.1145/3643662.3643961.
+
+[6] T. Nyambe, B. Manavi, S. Rudder and J. Daily, "Reframing software bill of materials (SBOM) security evaluation using a model-based systems engineering approach," in Proc. IEEE International Symposium on Systems Engineering, 2025, doi: 10.1109/ISSE65546.2025.11370101.
+
+[7] R. C. Bautista Ramos and S. G. Yoo, "Cybersecurity in DevOps environments: A systematic literature review," IEEE Access, vol. 13, pp. 191959-191979, 2025, doi: 10.1109/ACCESS.2025.3582892.
+
+[8] M. Ohm, H. Plate, A. Sykosch and M. Meier, "Backstabber's knife collection: A review of open source software supply chain attacks," in Proc. DIMVA, 2020, pp. 23-43. Preprint
+
+[9] C. Okafor, T. R. Schorlemmer, S. Torres-Arias and J. C. Davis, "SoK: Analysis of software supply chain security by establishing secure design properties," in Proc. ACM SCORED, 2022, pp. 15-24, doi: 10.1145/3560835.3564556. Preprint
+
+[10] W. Enck and L. Williams, "Top five challenges in software supply chain security: Observations from 30 industry and government organizations," IEEE Security & Privacy, vol. 20, no. 2, pp. 96-100, 2022. Author copy
+
+[11] M. Zimmermann, C.-A. Staicu, C. Tenny and M. Pradel, "Small world with high risks: A study of security threats in the npm ecosystem," in Proc. USENIX Security Symposium, 2019, pp. 995-1010. USENIX
+
+[12] R. Duan, O. Alrawi, R. P. Kasturi, R. Elder, B. Saltaformaggio and W. Lee, "Towards measuring supply chain attacks on package managers for interpreted languages," in Proc. NDSS, 2021, doi: 10.14722/ndss.2021.23055. Preprint
+
+[13] N. Imtiaz, S. Thorn and L. Williams, "A comparative study of vulnerability reporting by software composition analysis tools," in Proc. ACM/IEEE ESEM, 2021, doi: 10.1145/3475716.3475769. Preprint
+
+[14] M. Meli, M. R. McNiece and B. Reaves, "How bad can it git? Characterizing secret leakage in public GitHub repositories," in Proc. NDSS, 2019. NDSS
+
+[15] S. K. Basak, J. Cox, B. Reaves and L. Williams, "A comparative study of software secrets reporting by secret detection tools," in Proc. ACM/IEEE ESEM, 2023. Preprint
+
+[16] B. Xia, T. Bi, Z. Xing, Q. Lu and L. Zhu, "An empirical study on software bill of materials: Where we stand and the road ahead," in Proc. IEEE/ACM ICSE, 2023, pp. 2630-2642, doi: 10.1109/ICSE48619.2023.00219. Preprint
+
+[17] N. Zahan, E. Lin, M. Tamanna, W. Enck and L. Williams, "Software bills of materials are required. Are we there yet?" IEEE Security & Privacy, vol. 21, no. 2, pp. 82-88, 2023, doi: 10.1109/MSEC.2023.3237100. Author copy
+
+[18] M. Balliu et al., "Challenges of producing software bill of materials for Java," IEEE Security & Privacy, vol. 21, no. 6, pp. 12-23, 2023, doi: 10.1109/MSEC.2023.3302956. Preprint
+
+[19] I. Koishybayev, A. Nahapetyan, R. Zachariah, S. Muralee, B. Reaves, A. Kapravelos and A. Machiry, "Characterizing the security of GitHub CI workflows," in Proc. USENIX Security Symposium, 2022, pp. 2747-2763. USENIX
+
+[20] R. N. Rajapakse, M. Zahedi, M. A. Babar and H. Shen, "Challenges and solutions when adopting DevSecOps: A systematic review," Information and Software Technology, vol. 141, art. 106700, 2022, doi: 10.1016/j.infsof.2021.106700. Preprint
+
+[21] R. Chandramouli, F. Kautz and S. Torres-Arias, "Strategies for the integration of software supply chain security in DevSecOps CI/CD pipelines," NIST SP 800-204D, 2024, doi: 10.6028/NIST.SP.800-204D. NIST
+
+[22] C. Lamb and S. Zacchiroli, "Reproducible builds: Increasing the integrity of software supply chains," IEEE Software, vol. 39, no. 2, pp. 62-70, 2022, doi: 10.1109/MS.2021.3073045. Preprint
+
+[23] S. Torres-Arias, H. Afzali, T. K. Kuppusamy, R. Curtmola and J. Cappos, "in-toto: Providing farm-to-table guarantees for bits and bytes," in Proc. USENIX Security Symposium, 2019, pp. 1393-1410. USENIX
+
+[24] Z. Newman, J. S. Meyers and S. Torres-Arias, "Sigstore: Software signing for everybody," in Proc. ACM Conference on Computer and Communications Security, 2022. NSF record
+
+[25] T. R. Schorlemmer, K. G. Kalu, L. Chigges, K. M. Ko, E. A. Ishgair, S. Bagchi, S. Torres-Arias and J. C. Davis, "Signing in four public software package registries: Quantity, quality, and influencing factors," in Proc. IEEE Symposium on Security and Privacy, 2024. Preprint
+
+[26] R. Shu, X. Gu and W. Enck, "A study of security vulnerabilities on Docker Hub," in Proc. ACM CODASPY, 2017. Record
+
+[27] X. Lin, L. Lei, Y. Wang, J. Jing, K. Sun and Q. Zhou, "A measurement study on Linux container security: Attacks and countermeasures," in Proc. ACSAC, 2018, pp. 418-429, doi: 10.1145/3274694.3274720. Author copy
+
+[28] W. Findlay, A. Somayaji and D. Barrera, "bpfbox: Simple precise process confinement with eBPF," in Proc. ACM Cloud Computing Security Workshop, 2020, pp. 91-103, doi: 10.1145/3411495.3421358. Author copy
+
+[29] Gitleaks, "Gitleaks: configuration and usage," project documentation. GitHub
+
+[30] SecureSphere team, project source code, benchmark notes, synopsis and presentation, Team MP2026CSE50, 2026 (unpublished).

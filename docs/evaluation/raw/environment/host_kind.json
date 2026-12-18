@@ -1,0 +1,10 @@
+{
+  "command": [
+    "D:\\Project\\SecureSphere\\.verification\\tools\\kind-windows-amd64.exe",
+    "version"
+  ],
+  "returncode": 0,
+  "stdout": "kind v0.33.0 go1.26.7 windows/amd64\n",
+  "stderr": "",
+  "elapsed_seconds": 0.16468429999986256
+}

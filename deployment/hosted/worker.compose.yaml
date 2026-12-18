@@ -1,0 +1,26 @@
+name: securesphere-hosted-worker
+
+services:
+  worker:
+    image: ${SECURESPHERE_HOSTED_WORKER_IMAGE:?Set the controller image digest}
+    entrypoint: [python, -m, app.hosted_worker]
+    environment:
+      SECURESPHERE_HOSTED_ORIGIN: ${SECURESPHERE_HOSTED_ORIGIN:?Set the HTTPS service origin}
+      SECURESPHERE_WORKER_NAME: ${SECURESPHERE_WORKER_NAME:?Set a unique worker name}
+      SECURESPHERE_ASSESSMENT_IMAGE: ${SECURESPHERE_ASSESSMENT_IMAGE:?Set the scanner image digest}
+      SECURESPHERE_WORKER_TOKEN_FILE: /run/secrets/worker
+    secrets: [worker]
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+    group_add: ['${SECURESPHERE_DOCKER_GROUP:?Set the Docker socket group ID}']
+    init: true
+    read_only: true
+    tmpfs: ['/tmp:rw,noexec,nosuid,size=64m,mode=1777']
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    stop_grace_period: 15m
+    restart: unless-stopped
+
+secrets:
+  worker:
+    file: ${SECURESPHERE_WORKER_TOKEN_FILE:?Set the worker credential file}

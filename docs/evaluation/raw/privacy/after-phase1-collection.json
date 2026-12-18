@@ -1,0 +1,12 @@
+{
+  "recorded_at_utc": "2026-12-08T08:04:15.705033+00:00",
+  "operation": "Exact private-value/private-key-marker search; no credential values exported",
+  "actual_files_checked": 5833,
+  "actual_bytes_checked": 13581256,
+  "private_environment_sources_checked": [
+    "SecureSphere\\.env"
+  ],
+  "evaluation_credentials_checked": true,
+  "matches": [],
+  "limit": "This checks known local credentials and key encodings; it is not a proof of absence of all possible sensitive data."
+}

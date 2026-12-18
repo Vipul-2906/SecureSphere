@@ -1,0 +1,12 @@
+{
+  "argv": [
+    "D:/Project/SecureSphere/.venv/Scripts/python.exe",
+    "evaluation/analyze_results.py"
+  ],
+  "cwd": "D:\\Project\\SecureSphere\\SecureSphere",
+  "started_at_utc": "2026-12-08T08:19:11.501012+00:00",
+  "elapsed_seconds": 0.6313578999979654,
+  "returncode": 0,
+  "stdout": "{\"experiment_id\": \"final-phase1-20261207-v2\", \"records_audited\": 70, \"unavailable_records\": 0, \"unexpected_control_signals\": 0}\n",
+  "stderr": ""
+}

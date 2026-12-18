@@ -1,0 +1,506 @@
+[
+  {
+    "argv": [
+      "git",
+      "-c",
+      "safe.directory=/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/committed_secret",
+      "init",
+      "--initial-branch=main",
+      "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/committed_secret"
+    ],
+    "cwd": null,
+    "duration_seconds": 0.433456472999751,
+    "returncode": 0,
+    "started_at": "2026-12-07T15:14:22.739015+00:00",
+    "stderr_file": "command-000-stderr.txt",
+    "stdout_file": "command-000-stdout.txt"
+  },
+  {
+    "argv": [
+      "git",
+      "-c",
+      "safe.directory=/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/committed_secret",
+      "-C",
+      "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/committed_secret",
+      "add",
+      "--all"
+    ],
+    "cwd": null,
+    "duration_seconds": 0.3098062299995945,
+    "returncode": 0,
+    "started_at": "2026-12-07T15:14:23.204894+00:00",
+    "stderr_file": "command-001-stderr.txt",
+    "stdout_file": "command-001-stdout.txt"
+  },
+  {
+    "argv": [
+      "git",
+      "-c",
+      "safe.directory=/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/committed_secret",
+      "-C",
+      "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/committed_secret",
+      "-c",
+      "user.name=SecureSphere Evaluation Fixture",
+      "-c",
+      "user.email=evaluation@invalid.invalid",
+      "commit",
+      "-m",
+      "Synthetic evaluation fixture: committed_secret"
+    ],
+    "cwd": null,
+    "duration_seconds": 0.6858020239997131,
+    "returncode": 0,
+    "started_at": "2026-12-07T15:14:23.544422+00:00",
+    "stderr_file": "command-002-stderr.txt",
+    "stdout_file": "command-002-stdout.txt"
+  },
+  {
+    "argv": [
+      "git",
+      "-c",
+      "safe.directory=/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/committed_secret",
+      "-C",
+      "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/committed_secret",
+      "rev-parse",
+      "HEAD"
+    ],
+    "cwd": null,
+    "duration_seconds": 0.10747857999922417,
+    "returncode": 0,
+    "started_at": "2026-12-07T15:14:24.264134+00:00",
+    "stderr_file": "command-003-stderr.txt",
+    "stdout_file": "command-003-stdout.txt"
+  },
+  {
+    "argv": [
+      "git",
+      "-c",
+      "safe.directory=/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/vulnerable_dependency",
+      "init",
+      "--initial-branch=main",
+      "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/vulnerable_dependency"
+    ],
+    "cwd": null,
+    "duration_seconds": 0.40160628900048323,
+    "returncode": 0,
+    "started_at": "2026-12-07T15:14:24.881573+00:00",
+    "stderr_file": "command-004-stderr.txt",
+    "stdout_file": "command-004-stdout.txt"
+  },
+  {
+    "argv": [
+      "git",
+      "-c",
+      "safe.directory=/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/vulnerable_dependency",
+      "-C",
+      "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/vulnerable_dependency",
+      "add",
+      "--all"
+    ],
+    "cwd": null,
+    "duration_seconds": 0.28180268600044656,
+    "returncode": 0,
+    "started_at": "2026-12-07T15:14:25.307662+00:00",
+    "stderr_file": "command-005-stderr.txt",
+    "stdout_file": "command-005-stdout.txt"
+  },
+  {
+    "argv": [
+      "git",
+      "-c",
+      "safe.directory=/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/vulnerable_dependency",
+      "-C",
+      "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/vulnerable_dependency",
+      "-c",
+      "user.name=SecureSphere Evaluation Fixture",
+      "-c",
+      "user.email=evaluation@invalid.invalid",
+      "commit",
+      "-m",
+      "Synthetic evaluation fixture: vulnerable_dependency"
+    ],
+    "cwd": null,
+    "duration_seconds": 0.7517580639996595,
+    "returncode": 0,
+    "started_at": "2026-12-07T15:14:25.620729+00:00",
+    "stderr_file": "command-006-stderr.txt",
+    "stdout_file": "command-006-stdout.txt"
+  },
+  {
+    "argv": [
+      "git",
+      "-c",
+      "safe.directory=/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/vulnerable_dependency",
+      "-C",
+      "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/vulnerable_dependency",
+      "rev-parse",
+      "HEAD"
+    ],
+    "cwd": null,
+    "duration_seconds": 0.11193504899893014,
+    "returncode": 0,
+    "started_at": "2026-12-07T15:14:26.400162+00:00",
+    "stderr_file": "command-007-stderr.txt",
+    "stdout_file": "command-007-stdout.txt"
+  },
+  {
+    "argv": [
+      "git",
+      "-c",
+      "safe.directory=/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/unpinned_requirements",
+      "init",
+      "--initial-branch=main",
+      "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/unpinned_requirements"
+    ],
+    "cwd": null,
+    "duration_seconds": 0.3827905650014145,
+    "returncode": 0,
+    "started_at": "2026-12-07T15:14:26.950997+00:00",
+    "stderr_file": "command-008-stderr.txt",
+    "stdout_file": "command-008-stdout.txt"
+  },
+  {
+    "argv": [
+      "git",
+      "-c",
+      "safe.directory=/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/unpinned_requirements",
+      "-C",
+      "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/unpinned_requirements",
+      "add",
+      "--all"
+    ],
+    "cwd": null,
+    "duration_seconds": 0.2605070480003633,
+    "returncode": 0,
+    "started_at": "2026-12-07T15:14:27.363180+00:00",
+    "stderr_file": "command-009-stderr.txt",
+    "stdout_file": "command-009-stdout.txt"
+  },
+  {
+    "argv": [
+      "git",
+      "-c",
+      "safe.directory=/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/unpinned_requirements",
+      "-C",
+      "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/unpinned_requirements",
+      "-c",
+      "user.name=SecureSphere Evaluation Fixture",
+      "-c",
+      "user.email=evaluation@invalid.invalid",
+      "commit",
+      "-m",
+      "Synthetic evaluation fixture: unpinned_requirements"
+    ],
+    "cwd": null,
+    "duration_seconds": 0.6942125130008208,
+    "returncode": 0,
+    "started_at": "2026-12-07T15:14:27.649375+00:00",
+    "stderr_file": "command-010-stderr.txt",
+    "stdout_file": "command-010-stdout.txt"
+  },
+  {
+    "argv": [
+      "git",
+      "-c",
+      "safe.directory=/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/unpinned_requirements",
+      "-C",
+      "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/unpinned_requirements",
+      "rev-parse",
+      "HEAD"
+    ],
+    "cwd": null,
+    "duration_seconds": 0.10187749000033364,
+    "returncode": 0,
+    "started_at": "2026-12-07T15:14:28.376669+00:00",
+    "stderr_file": "command-011-stderr.txt",
+    "stdout_file": "command-011-stdout.txt"
+  },
+  {
+    "argv": [
+      "git",
+      "-c",
+      "safe.directory=/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/tampered_artifact",
+      "init",
+      "--initial-branch=main",
+      "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/tampered_artifact"
+    ],
+    "cwd": null,
+    "duration_seconds": 0.40189642699988326,
+    "returncode": 0,
+    "started_at": "2026-12-07T15:14:28.893164+00:00",
+    "stderr_file": "command-012-stderr.txt",
+    "stdout_file": "command-012-stdout.txt"
+  },
+  {
+    "argv": [
+      "git",
+      "-c",
+      "safe.directory=/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/tampered_artifact",
+      "-C",
+      "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/tampered_artifact",
+      "add",
+      "--all"
+    ],
+    "cwd": null,
+    "duration_seconds": 0.2959581569994043,
+    "returncode": 0,
+    "started_at": "2026-12-07T15:14:29.324950+00:00",
+    "stderr_file": "command-013-stderr.txt",
+    "stdout_file": "command-013-stdout.txt"
+  },
+  {
+    "argv": [
+      "git",
+      "-c",
+      "safe.directory=/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/tampered_artifact",
+      "-C",
+      "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/tampered_artifact",
+      "-c",
+      "user.name=SecureSphere Evaluation Fixture",
+      "-c",
+      "user.email=evaluation@invalid.invalid",
+      "commit",
+      "-m",
+      "Synthetic evaluation fixture: tampered_artifact"
+    ],
+    "cwd": null,
+    "duration_seconds": 0.5754682980004873,
+    "returncode": 0,
+    "started_at": "2026-12-07T15:14:29.644469+00:00",
+    "stderr_file": "command-014-stderr.txt",
+    "stdout_file": "command-014-stdout.txt"
+  },
+  {
+    "argv": [
+      "git",
+      "-c",
+      "safe.directory=/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/tampered_artifact",
+      "-C",
+      "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/tampered_artifact",
+      "rev-parse",
+      "HEAD"
+    ],
+    "cwd": null,
+    "duration_seconds": 0.09469091199935065,
+    "returncode": 0,
+    "started_at": "2026-12-07T15:14:30.244921+00:00",
+    "stderr_file": "command-015-stderr.txt",
+    "stdout_file": "command-015-stdout.txt"
+  },
+  {
+    "argv": [
+      "git",
+      "-c",
+      "safe.directory=/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/vulnerable_image",
+      "init",
+      "--initial-branch=main",
+      "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/vulnerable_image"
+    ],
+    "cwd": null,
+    "duration_seconds": 0.35584135000135575,
+    "returncode": 0,
+    "started_at": "2026-12-07T15:14:30.732765+00:00",
+    "stderr_file": "command-016-stderr.txt",
+    "stdout_file": "command-016-stdout.txt"
+  },
+  {
+    "argv": [
+      "git",
+      "-c",
+      "safe.directory=/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/vulnerable_image",
+      "-C",
+      "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/vulnerable_image",
+      "add",
+      "--all"
+    ],
+    "cwd": null,
+    "duration_seconds": 0.2652226940008404,
+    "returncode": 0,
+    "started_at": "2026-12-07T15:14:31.114304+00:00",
+    "stderr_file": "command-017-stderr.txt",
+    "stdout_file": "command-017-stdout.txt"
+  },
+  {
+    "argv": [
+      "git",
+      "-c",
+      "safe.directory=/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/vulnerable_image",
+      "-C",
+      "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/vulnerable_image",
+      "-c",
+      "user.name=SecureSphere Evaluation Fixture",
+      "-c",
+      "user.email=evaluation@invalid.invalid",
+      "commit",
+      "-m",
+      "Synthetic evaluation fixture: vulnerable_image"
+    ],
+    "cwd": null,
+    "duration_seconds": 0.6977974609999364,
+    "returncode": 0,
+    "started_at": "2026-12-07T15:14:31.406308+00:00",
+    "stderr_file": "command-018-stderr.txt",
+    "stdout_file": "command-018-stdout.txt"
+  },
+  {
+    "argv": [
+      "git",
+      "-c",
+      "safe.directory=/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/vulnerable_image",
+      "-C",
+      "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/vulnerable_image",
+      "rev-parse",
+      "HEAD"
+    ],
+    "cwd": null,
+    "duration_seconds": 0.08996423600001435,
+    "returncode": 0,
+    "started_at": "2026-12-07T15:14:32.127350+00:00",
+    "stderr_file": "command-019-stderr.txt",
+    "stdout_file": "command-019-stdout.txt"
+  },
+  {
+    "argv": [
+      "git",
+      "-c",
+      "safe.directory=/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/digest_mismatch",
+      "init",
+      "--initial-branch=main",
+      "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/digest_mismatch"
+    ],
+    "cwd": null,
+    "duration_seconds": 0.39327290300025197,
+    "returncode": 0,
+    "started_at": "2026-12-07T15:14:32.623110+00:00",
+    "stderr_file": "command-020-stderr.txt",
+    "stdout_file": "command-020-stdout.txt"
+  },
+  {
+    "argv": [
+      "git",
+      "-c",
+      "safe.directory=/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/digest_mismatch",
+      "-C",
+      "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/digest_mismatch",
+      "add",
+      "--all"
+    ],
+    "cwd": null,
+    "duration_seconds": 0.33137375300066196,
+    "returncode": 0,
+    "started_at": "2026-12-07T15:14:33.040925+00:00",
+    "stderr_file": "command-021-stderr.txt",
+    "stdout_file": "command-021-stdout.txt"
+  },
+  {
+    "argv": [
+      "git",
+      "-c",
+      "safe.directory=/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/digest_mismatch",
+      "-C",
+      "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/digest_mismatch",
+      "-c",
+      "user.name=SecureSphere Evaluation Fixture",
+      "-c",
+      "user.email=evaluation@invalid.invalid",
+      "commit",
+      "-m",
+      "Synthetic evaluation fixture: digest_mismatch"
+    ],
+    "cwd": null,
+    "duration_seconds": 0.6772310449996439,
+    "returncode": 0,
+    "started_at": "2026-12-07T15:14:33.399246+00:00",
+    "stderr_file": "command-022-stderr.txt",
+    "stdout_file": "command-022-stdout.txt"
+  },
+  {
+    "argv": [
+      "git",
+      "-c",
+      "safe.directory=/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/digest_mismatch",
+      "-C",
+      "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/digest_mismatch",
+      "rev-parse",
+      "HEAD"
+    ],
+    "cwd": null,
+    "duration_seconds": 0.08722774499983643,
+    "returncode": 0,
+    "started_at": "2026-12-07T15:14:34.104034+00:00",
+    "stderr_file": "command-023-stderr.txt",
+    "stdout_file": "command-023-stdout.txt"
+  },
+  {
+    "argv": [
+      "git",
+      "-c",
+      "safe.directory=/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/clean",
+      "init",
+      "--initial-branch=main",
+      "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/clean"
+    ],
+    "cwd": null,
+    "duration_seconds": 0.44035343600080523,
+    "returncode": 0,
+    "started_at": "2026-12-07T15:14:34.583415+00:00",
+    "stderr_file": "command-024-stderr.txt",
+    "stdout_file": "command-024-stdout.txt"
+  },
+  {
+    "argv": [
+      "git",
+      "-c",
+      "safe.directory=/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/clean",
+      "-C",
+      "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/clean",
+      "add",
+      "--all"
+    ],
+    "cwd": null,
+    "duration_seconds": 0.2698019049985305,
+    "returncode": 0,
+    "started_at": "2026-12-07T15:14:35.047833+00:00",
+    "stderr_file": "command-025-stderr.txt",
+    "stdout_file": "command-025-stdout.txt"
+  },
+  {
+    "argv": [
+      "git",
+      "-c",
+      "safe.directory=/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/clean",
+      "-C",
+      "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/clean",
+      "-c",
+      "user.name=SecureSphere Evaluation Fixture",
+      "-c",
+      "user.email=evaluation@invalid.invalid",
+      "commit",
+      "-m",
+      "Synthetic evaluation fixture: clean"
+    ],
+    "cwd": null,
+    "duration_seconds": 0.6755003620000934,
+    "returncode": 0,
+    "started_at": "2026-12-07T15:14:35.340309+00:00",
+    "stderr_file": "command-026-stderr.txt",
+    "stdout_file": "command-026-stdout.txt"
+  },
+  {
+    "argv": [
+      "git",
+      "-c",
+      "safe.directory=/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/clean",
+      "-C",
+      "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/clean",
+      "rev-parse",
+      "HEAD"
+    ],
+    "cwd": null,
+    "duration_seconds": 0.0843956110002182,
+    "returncode": 0,
+    "started_at": "2026-12-07T15:14:36.044740+00:00",
+    "stderr_file": "command-027-stderr.txt",
+    "stdout_file": "command-027-stdout.txt"
+  }
+]

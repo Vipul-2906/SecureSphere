@@ -1,0 +1,5 @@
+$ docker run --detach --pull never --name securesphere-viva-tests-5d536cd622d6 --label securesphere.viva-tests=true --memory 768m --cpus 1 --pids-limit 128 --tmpfs /var/lib/postgresql/data:rw,nosuid,size=512m --publish 127.0.0.1::5432 --env POSTGRES_PASSWORD=viva-disposable-only --env POSTGRES_DB=securesphere_tests postgres:16
+cb6ab88b96ac40bbab51155039af8bbf948ce815107d92fc158c1e99a11a7ca3
+
+
+exit_code=0

@@ -1,0 +1,47 @@
+{
+  "caught_stage": "",
+  "commit": "e93b00da3f99f5ad0447bc2fd46c4ca083fee98e",
+  "detected": false,
+  "experiment_id": "final-phase1-20261207-v2",
+  "gate_decision": "not_configured",
+  "kind": "vulnerable_image",
+  "method": "baseline",
+  "observed_at": "2026-12-07T15:24:35.619991+00:00",
+  "outcome": "completed",
+  "raw_record": "final-phase1-20261207-v2/vulnerable_image/2/baseline/record.json",
+  "reason_codes": [],
+  "replicate": 2,
+  "scenario": "vulnerable_image",
+  "scope": "checkout/install/test/build/image assembly only; no security or admission verifier configured",
+  "stage_timings": [
+    {
+      "duration_seconds": 3.562804163000692,
+      "stage": "checkout"
+    },
+    {
+      "duration_seconds": 2.4504054059998452,
+      "stage": "build_profile"
+    },
+    {
+      "duration_seconds": 0.7816439020007238,
+      "stage": "profile_detail:build"
+    },
+    {
+      "duration_seconds": 0.8342484069999045,
+      "stage": "profile_detail:install"
+    },
+    {
+      "duration_seconds": 0.11255709500073863,
+      "stage": "profile_detail:test"
+    },
+    {
+      "duration_seconds": 1.3729236330000276,
+      "stage": "container_build"
+    },
+    {
+      "duration_seconds": 0.3927033170002687,
+      "stage": "cleanup"
+    }
+  ],
+  "total_seconds": 8.81421617200067
+}

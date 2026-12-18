@@ -1,0 +1,166 @@
+[
+    {
+        "Id": "sha256:73ea0e057111f75b4760f8c55c455224bb0fc5cbaba6e956e8e3e2ce8c9b7460",
+        "RepoTags": [
+            "securesphere-evaluation-runtime:1.0.0"
+        ],
+        "RepoDigests": [
+            "securesphere-evaluation-runtime@sha256:73ea0e057111f75b4760f8c55c455224bb0fc5cbaba6e956e8e3e2ce8c9b7460"
+        ],
+        "Comment": "buildkit.dockerfile.v0",
+        "Created": "2026-12-06T01:54:17.275714647Z",
+        "Config": {
+            "User": "10001:10001",
+            "Env": [
+                "PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "LANG=C.UTF-8",
+                "GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+                "PYTHON_VERSION=3.12.16",
+                "PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c",
+                "PYTHONDONTWRITEBYTECODE=1",
+                "PYTHONUNBUFFERED=1"
+            ],
+            "Entrypoint": [
+                "python",
+                "-m",
+                "uvicorn",
+                "app.main:app",
+                "--host",
+                "0.0.0.0",
+                "--port",
+                "8000"
+            ],
+            "WorkingDir": "/opt/securesphere/python",
+            "Labels": {
+                "securesphere.evaluation": "true",
+                "securesphere.evaluation.fixture": "clean-runtime"
+            }
+        },
+        "Architecture": "amd64",
+        "Os": "linux",
+        "Size": 204956455,
+        "RootFS": {
+            "Type": "layers",
+            "Layers": [
+                "sha256:75f1d9657d880da5f75298e8f40e9928bb6e260c50d26f97af196845307e3064",
+                "sha256:d6c38381cc85b3dfb2dc52f4ad75386f844a220358291e69c060b0c6bda7f493",
+                "sha256:c55c05421254604f61c029616b7e7f3de8d875d262a12f30ead74640bc93398a",
+                "sha256:33245a72efc0b5e9c6338ed25da088588bda96f70b9a58e02de970f1a72a55a4",
+                "sha256:ee8828c5d744057fb226ce49f3748631aa71cffb1aa69cd82e44e2af9ed7e880",
+                "sha256:f9e4afcdc9e90f5c95a071ec520a78522064e35dfc862c3d2d86d468df534297",
+                "sha256:1269414e4847bd91dccb1cf0c09614c7378cb20049aad61305da7f87bb607821"
+            ]
+        },
+        "Metadata": {
+            "LastTagTime": "2026-12-07T14:50:17.807142237Z"
+        },
+        "Descriptor": {
+            "mediaType": "application/vnd.oci.image.index.v1+json",
+            "digest": "sha256:73ea0e057111f75b4760f8c55c455224bb0fc5cbaba6e956e8e3e2ce8c9b7460",
+            "size": 856
+        },
+        "Identity": {
+            "Pull": [
+                {
+                    "Repository": "docker.io/library/securesphere-base-2174b04bfda7477c8703f13a32175cec"
+                },
+                {
+                    "Repository": "docker.io/library/securesphere-base-245072fd86bf4aaea6c3b9f0e06e0253"
+                },
+                {
+                    "Repository": "docker.io/library/securesphere-base-eb0b5e2d363449b1ad51b17aa61756e7"
+                },
+                {
+                    "Repository": "docker.io/library/securesphere-evaluation-baseline-016ea8d0c86e4f48803580f451b6ad8c"
+                },
+                {
+                    "Repository": "docker.io/library/securesphere-evaluation-baseline-0e1381e88cae406a9fea06373ad07771"
+                },
+                {
+                    "Repository": "docker.io/library/securesphere-evaluation-baseline-19f87e2fe6284444bfdbe8c4e8c02c04"
+                },
+                {
+                    "Repository": "docker.io/library/securesphere-evaluation-baseline-266935bb3ef44fbfab92398421a40ab5"
+                },
+                {
+                    "Repository": "docker.io/library/securesphere-evaluation-baseline-41da2b45253d41a3aa234ebd95b76ae1"
+                },
+                {
+                    "Repository": "docker.io/library/securesphere-evaluation-baseline-45fd0f5082e24ccc897cad3451fad8c5"
+                },
+                {
+                    "Repository": "docker.io/library/securesphere-evaluation-baseline-48420b68d0204b4e8637520f2d580986"
+                },
+                {
+                    "Repository": "docker.io/library/securesphere-evaluation-baseline-51916ce1e7c64005a55a56ed1bdcc308"
+                },
+                {
+                    "Repository": "docker.io/library/securesphere-evaluation-baseline-51dd925c97624ba5b6107201761a834c"
+                },
+                {
+                    "Repository": "docker.io/library/securesphere-evaluation-baseline-649b1f0bfb4840b694aedb69fa988778"
+                },
+                {
+                    "Repository": "docker.io/library/securesphere-evaluation-baseline-655507d24a5d4a9b803b4840af6322d4"
+                },
+                {
+                    "Repository": "docker.io/library/securesphere-evaluation-baseline-690816457de94fdeb9a86962eed1698f"
+                },
+                {
+                    "Repository": "docker.io/library/securesphere-evaluation-baseline-6af5f8d8627845c7a1722e648df4f61c"
+                },
+                {
+                    "Repository": "docker.io/library/securesphere-evaluation-baseline-6bf87f6cface48f2a8414de39969963b"
+                },
+                {
+                    "Repository": "docker.io/library/securesphere-evaluation-baseline-6f66813c9cd949909fdeab124c404751"
+                },
+                {
+                    "Repository": "docker.io/library/securesphere-evaluation-baseline-8ad86db1fb74436a8730049f69126d2c"
+                },
+                {
+                    "Repository": "docker.io/library/securesphere-evaluation-baseline-8b34e96bab3c4b64a9c4ae01606f270a"
+                },
+                {
+                    "Repository": "docker.io/library/securesphere-evaluation-baseline-8bfc424eba2a4fa9823f9d71ca1eb1ef"
+                },
+                {
+                    "Repository": "docker.io/library/securesphere-evaluation-baseline-91e9fe3e6c8440c9b888f9d3017be33c"
+                },
+                {
+                    "Repository": "docker.io/library/securesphere-evaluation-baseline-9a0e6babff7441dba2a7e39e6402c2b8"
+                },
+                {
+                    "Repository": "docker.io/library/securesphere-evaluation-baseline-aaab75a2a2ed42769bdcd500b13c53b6"
+                },
+                {
+                    "Repository": "docker.io/library/securesphere-evaluation-baseline-b21b7d5970d648228e7dabc4520e7c74"
+                },
+                {
+                    "Repository": "docker.io/library/securesphere-evaluation-baseline-c1437e0ebd454f23b62988b368a32cb8"
+                },
+                {
+                    "Repository": "docker.io/library/securesphere-evaluation-baseline-c2a24ff46abf48d284d3437fd261d172"
+                },
+                {
+                    "Repository": "docker.io/library/securesphere-evaluation-baseline-dc1eb96e671742cbaa46d7320f149488"
+                },
+                {
+                    "Repository": "docker.io/library/securesphere-evaluation-baseline-e7e51eaa16f44ce480de9dbbd029c812"
+                },
+                {
+                    "Repository": "docker.io/library/securesphere-evaluation-baseline-f95c4b245ad54111808f4c5add9f5f4f"
+                },
+                {
+                    "Repository": "docker.io/library/securesphere-evaluation-runtime"
+                }
+            ],
+            "Build": [
+                {
+                    "Ref": "29t16ioia5lnsoe34nvfjrvjx",
+                    "CreatedAt": "2026-12-07T14:50:17.827707747Z"
+                }
+            ]
+        }
+    }
+]

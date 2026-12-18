@@ -1,0 +1,1 @@
+[0000]  WARN unable to get filesystem cache at /home/appuser/.cache/syft: unable to create directory at '/home/appuser/.cache/syft': mkdir /home/appuser/.cache: read-only file system

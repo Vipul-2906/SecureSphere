@@ -1,0 +1,26 @@
+{
+  "result": [
+    {
+      "expressions": [
+        {
+          "value": {
+            "allow": false,
+            "reasons": [
+              "artifact_signatures_not_verified",
+              "failed_stage:build",
+              "failed_stage:signing",
+              "failed_stage:source",
+              "missing_evidence:dependency",
+              "missing_evidence:sbom"
+            ]
+          },
+          "text": "data.securesphere.decision",
+          "location": {
+            "row": 1,
+            "col": 1
+          }
+        }
+      ]
+    }
+  ]
+}

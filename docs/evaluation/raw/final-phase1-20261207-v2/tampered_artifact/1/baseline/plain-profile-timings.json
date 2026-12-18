@@ -1,0 +1,14 @@
+{
+  "build": {
+    "duration_seconds": 0.7733901829997194,
+    "returncode": 0
+  },
+  "install": {
+    "duration_seconds": 0.6921801309999864,
+    "returncode": 0
+  },
+  "test": {
+    "duration_seconds": 0.10358158199960599,
+    "returncode": 0
+  }
+}

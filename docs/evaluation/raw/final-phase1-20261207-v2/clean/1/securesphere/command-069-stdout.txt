@@ -1,0 +1,8 @@
+Version: 1.23.0
+Build Commit: 7c0ba9de299900febb624e46c8255fdf97847b12
+Build Timestamp: 2026-11-26T17:33:33Z
+Build Hostname: 
+Go Version: go1.27.4
+Platform: linux/amd64
+Rego Version: v1
+WebAssembly: available

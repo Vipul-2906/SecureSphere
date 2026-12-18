@@ -1,0 +1,23 @@
+{
+  "command": [
+    "docker",
+    "run",
+    "--rm",
+    "--label",
+    "securesphere.evaluation=true",
+    "--label",
+    "securesphere.evaluation.owner=securesphere-phase2-sbom",
+    "--network",
+    "none",
+    "--read-only",
+    "--entrypoint",
+    "python",
+    "sha256:73ea0e057111f75b4760f8c55c455224bb0fc5cbaba6e956e8e3e2ce8c9b7460",
+    "-I",
+    "-c",
+    "import sys,tarfile,sysconfig\nfrom pathlib import Path\nroot=Path(sysconfig.get_paths()['purelib'])\nwith tarfile.open(fileobj=sys.stdout.buffer,mode='w|') as archive:\n for path in sorted(root.glob('*.dist-info/METADATA')):\n  archive.add(path,arcname=path.relative_to(root).as_posix(),recursive=False)\n"
+  ],
+  "started_at": "2026-12-08T08:37:52.644191+00:00",
+  "duration_seconds": 0.8991609999939101,
+  "returncode": 0
+}

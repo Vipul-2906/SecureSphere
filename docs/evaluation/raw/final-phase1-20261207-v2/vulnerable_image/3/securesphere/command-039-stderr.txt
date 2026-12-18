@@ -1,0 +1,3 @@
+Using statement from: /tmp/securesphere-sign-bqs4n3yy/statement.json
+Wrote bundle to file /tmp/securesphere-sign-bqs4n3yy/artifacts/securesphere-signatures/0000.attestation.sigstore.json
+Signing artifact...

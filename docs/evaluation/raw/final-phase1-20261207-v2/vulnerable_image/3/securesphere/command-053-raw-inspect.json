@@ -1,0 +1,90 @@
+[
+    {
+        "Id": "sha256:1fc5896634147d8cac12310309def8742b4d0d80a6d874ca74537bcacf979d7e",
+        "RepoTags": [
+            "securesphere-evaluation-vulnerable-runtime:1.0.0"
+        ],
+        "RepoDigests": [
+            "securesphere-evaluation-vulnerable-runtime@sha256:1fc5896634147d8cac12310309def8742b4d0d80a6d874ca74537bcacf979d7e"
+        ],
+        "Comment": "buildkit.dockerfile.v0",
+        "Created": "2026-12-07T14:50:46.510387322Z",
+        "Config": {
+            "User": "10001:10001",
+            "Env": [
+                "PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "LANG=C.UTF-8",
+                "GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+                "PYTHON_VERSION=3.12.16",
+                "PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c",
+                "PYTHONDONTWRITEBYTECODE=1",
+                "PYTHONUNBUFFERED=1"
+            ],
+            "Entrypoint": [
+                "python",
+                "-m",
+                "uvicorn",
+                "app.main:app",
+                "--host",
+                "0.0.0.0",
+                "--port",
+                "8000"
+            ],
+            "WorkingDir": "/opt/securesphere/python",
+            "Labels": {
+                "securesphere.evaluation": "true",
+                "securesphere.evaluation.fixture": "vulnerable-runtime"
+            }
+        },
+        "Architecture": "amd64",
+        "Os": "linux",
+        "Size": 246912270,
+        "RootFS": {
+            "Type": "layers",
+            "Layers": [
+                "sha256:75f1d9657d880da5f75298e8f40e9928bb6e260c50d26f97af196845307e3064",
+                "sha256:d6c38381cc85b3dfb2dc52f4ad75386f844a220358291e69c060b0c6bda7f493",
+                "sha256:c55c05421254604f61c029616b7e7f3de8d875d262a12f30ead74640bc93398a",
+                "sha256:33245a72efc0b5e9c6338ed25da088588bda96f70b9a58e02de970f1a72a55a4",
+                "sha256:ee8828c5d744057fb226ce49f3748631aa71cffb1aa69cd82e44e2af9ed7e880",
+                "sha256:f9e4afcdc9e90f5c95a071ec520a78522064e35dfc862c3d2d86d468df534297",
+                "sha256:1269414e4847bd91dccb1cf0c09614c7378cb20049aad61305da7f87bb607821",
+                "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef",
+                "sha256:226a34024bdb567b4ae18fe8c3331f49d28824d9c36fbdffa214047a3648f1a6"
+            ]
+        },
+        "Metadata": {
+            "LastTagTime": "2026-12-07T14:50:47.880828404Z"
+        },
+        "Descriptor": {
+            "mediaType": "application/vnd.oci.image.index.v1+json",
+            "digest": "sha256:1fc5896634147d8cac12310309def8742b4d0d80a6d874ca74537bcacf979d7e",
+            "size": 856
+        },
+        "Identity": {
+            "Pull": [
+                {
+                    "Repository": "docker.io/library/securesphere-base-33cfe27032f0435796d3b366361fa21f"
+                },
+                {
+                    "Repository": "docker.io/library/securesphere-base-f26333727cf74c9eb9fd28948739c7ab"
+                },
+                {
+                    "Repository": "docker.io/library/securesphere-evaluation-baseline-168c95be2cc24403ab0ab9545a9ba6db"
+                },
+                {
+                    "Repository": "docker.io/library/securesphere-evaluation-baseline-2b7a821d654048fa8aac3838dfd125aa"
+                },
+                {
+                    "Repository": "docker.io/library/securesphere-evaluation-baseline-cfeb400b582f4bbc97af743e6d017b13"
+                }
+            ],
+            "Build": [
+                {
+                    "Ref": "pdq0urs2ly8whker63ntncbbw",
+                    "CreatedAt": "2026-12-07T14:50:49.684384461Z"
+                }
+            ]
+        }
+    }
+]

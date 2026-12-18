@@ -1,0 +1,38 @@
+{
+  "apiVersion": "apps/v1",
+  "kind": "Deployment",
+  "metadata": {"name": "verified-app", "namespace": "securesphere-workloads"},
+  "spec": {
+    "replicas": 1,
+    "selector": {"matchLabels": {"app": "verified-app"}},
+    "template": {
+      "metadata": {
+        "labels": {"app": "verified-app"},
+        "annotations": {"securesphere.io/run-id": "REPLACE_WITH_APPROVED_RUN"}
+      },
+      "spec": {
+        "automountServiceAccountToken": false,
+        "securityContext": {
+          "runAsNonRoot": true,
+          "runAsUser": 10001,
+          "runAsGroup": 10001,
+          "seccompProfile": {"type": "RuntimeDefault"}
+        },
+        "containers": [{
+          "name": "app",
+          "image": "registry.example.test/team/app@sha256:REPLACE_WITH_APPROVED_MANIFEST_DIGEST",
+          "imagePullPolicy": "Always",
+          "securityContext": {
+            "allowPrivilegeEscalation": false,
+            "readOnlyRootFilesystem": true,
+            "capabilities": {"drop": ["ALL"]}
+          },
+          "resources": {
+            "requests": {"cpu": "100m", "memory": "128Mi"},
+            "limits": {"cpu": "1", "memory": "512Mi"}
+          }
+        }]
+      }
+    }
+  }
+}

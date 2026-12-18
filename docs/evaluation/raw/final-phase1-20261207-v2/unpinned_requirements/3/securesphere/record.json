@@ -1,0 +1,27 @@
+{
+  "caught_stage": "input_validation",
+  "commit": "736207dc0f5f579b52199fdc8c8bd89274231442",
+  "detected": true,
+  "experiment_id": "final-phase1-20261207-v2",
+  "gate_decision": "input_rejected",
+  "kind": "unpinned_requirements",
+  "method": "securesphere",
+  "observed_at": "2026-12-07T15:17:52.232698+00:00",
+  "outcome": "security_detected",
+  "raw_record": "final-phase1-20261207-v2/unpinned_requirements/3/securesphere/record.json",
+  "reason_codes": [
+    "PipelineExecutionError",
+    "SBOMVerificationError"
+  ],
+  "replicate": 3,
+  "run_id": "",
+  "scenario": "unpinned_requirements",
+  "scope": "real six-stage verification and database-backed admission policy; no Kubernetes request or runtime event",
+  "stage_timings": [
+    {
+      "duration_seconds": 0.6587662910005747,
+      "stage": "input_validation"
+    }
+  ],
+  "total_seconds": 0.7020456440004637
+}

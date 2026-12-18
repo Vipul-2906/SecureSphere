@@ -1,0 +1,9 @@
+Tue Dec 08 08:32:29 2026: Falco version: 0.45.2 (x86_64)
+Tue Dec 08 08:32:29 2026: Falco initialized with configuration files:
+Tue Dec 08 08:32:29 2026:    /workspace/docs/evaluation/raw/phase2/falco/validation-config.yaml | schema validation: ok
+Tue Dec 08 08:32:29 2026: System info: Linux version 6.6.87.2-microsoft-standard-WSL2 (root@439a258ad544) (gcc (GCC) 11.2.0, GNU ld (GNU Binutils) 2.37) #1 SMP PREEMPT_DYNAMIC Thu Jun  5 18:30:46 UTC 2025
+Tue Dec 08 08:32:29 2026: [libs]: Cannot read host init process proc root: 2
+Tue Dec 08 08:32:29 2026: Loaded plugin 'container@0.7.6' from file /usr/share/falco/plugins/libcontainer.so
+Tue Dec 08 08:32:29 2026: [libs]: Cannot read host init process proc root: 2
+Tue Dec 08 08:32:29 2026: Validating rules file(s):
+Tue Dec 08 08:32:29 2026:    /workspace/backend/app/policies/runtime_rules.yaml

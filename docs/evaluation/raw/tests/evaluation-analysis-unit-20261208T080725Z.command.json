@@ -1,0 +1,16 @@
+{
+  "command": [
+    "D:\\Project\\SecureSphere\\.venv\\Scripts\\python.exe",
+    "-m",
+    "pytest",
+    "backend/tests/test_evaluation_analysis.py",
+    "-q",
+    "-p",
+    "no:cacheprovider",
+    "--junitxml=D:\\Project\\SecureSphere\\SecureSphere\\docs\\evaluation\\raw\\tests\\evaluation-analysis-unit-20261208T080725Z.xml",
+    "--basetemp=D:/Project/SecureSphere/.verification/analysis-unit-20261208T080725Z"
+  ],
+  "cwd": "D:\\Project\\SecureSphere\\SecureSphere",
+  "exit_code": 0,
+  "recorded_at": "2026-12-08T08:07:27.777251+00:00"
+}

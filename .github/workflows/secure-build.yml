@@ -1,0 +1,154 @@
+name: Secure verification, build, signing and image gate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: secure-build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify-and-build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_PASSWORD: ephemeral-ci-database
+          POSTGRES_DB: securesphere_ci
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U postgres -d securesphere_ci"
+          --health-interval 5s --health-timeout 5s --health-retries 12
+    env:
+      PYTHONPATH: ${{ github.workspace }}/backend
+      SECURESPHERE_DATABASE_URL: postgresql+psycopg://postgres:ephemeral-ci-database@localhost:5432/securesphere_ci
+      SECURESPHERE_TEST_DATABASE_URL: postgresql+psycopg://postgres:ephemeral-ci-database@localhost:5432/securesphere_ci
+      SECURESPHERE_SOURCE_REPO: ${{ github.workspace }}
+      SECURESPHERE_DEPENDENCY_LOCKFILE: ${{ github.workspace }}/backend/requirements.txt
+      SECURESPHERE_BUILD_ENABLED: "true"
+      SECURESPHERE_TEST_COSIGN: cosign
+      SECURESPHERE_TEST_OPA: opa
+      SECURESPHERE_POLICY_ENABLED: "true"
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: "3.12"
+      - name: Import pinned GitHub public commit-verification key
+        shell: bash
+        run: |
+          set -euo pipefail
+          export GNUPGHOME="$RUNNER_TEMP/securesphere-gpg"
+          mkdir -m 700 "$GNUPGHOME"
+          curl --fail --silent --show-error --location https://github.com/web-flow.gpg --output "$RUNNER_TEMP/github-web-flow.gpg"
+          echo "6e8af687f60cf3f403151c8fb1b26e95e6f9e424ca60cc8f3787bd4466a3ef84  $RUNNER_TEMP/github-web-flow.gpg" | sha256sum --check
+          gpg --batch --import "$RUNNER_TEMP/github-web-flow.gpg"
+          echo "GNUPGHOME=$GNUPGHOME" >> "$GITHUB_ENV"
+      - name: Install controller dependencies
+        run: python -m pip install -r backend/requirements-dev.txt
+      - name: Provision pinned tools and builder
+        shell: bash
+        run: |
+          set -euo pipefail
+          docker build -t securesphere-verifier:ci .
+          docker build -t securesphere-builder:ci -f build/Dockerfile .
+          mkdir -p "$RUNNER_TEMP/securesphere-tools"
+          container=$(docker create securesphere-verifier:ci)
+          trap 'docker rm -f "$container" >/dev/null' EXIT
+          for tool in gitleaks osv-scanner syft cosign opa; do
+            docker cp "$container:/usr/local/bin/$tool" "$RUNNER_TEMP/securesphere-tools/$tool"
+            chmod +x "$RUNNER_TEMP/securesphere-tools/$tool"
+          done
+          echo "$RUNNER_TEMP/securesphere-tools" >> "$GITHUB_PATH"
+          echo "SECURESPHERE_BUILD_IMAGE=$(docker image inspect --format '{{.Id}}' securesphere-builder:ci)" >> "$GITHUB_ENV"
+          echo "SECURESPHERE_ARTIFACT_ROOT=$RUNNER_TEMP/securesphere-artifacts" >> "$GITHUB_ENV"
+      - name: Migrate and test
+        run: |
+          python -m alembic upgrade head
+          python -m alembic check
+          python -m pytest backend/tests -q
+      - name: Verify and build the checked commit
+        if: github.event_name == 'pull_request' || github.ref != 'refs/heads/main' || vars.SECURESPHERE_SIGNING_ENABLED != 'true'
+        run: python -m app.ci --output "$RUNNER_TEMP/securesphere-evidence/pipeline.json"
+      - name: Provision signing keys for trusted main run
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && vars.SECURESPHERE_SIGNING_ENABLED == 'true'
+        shell: bash
+        env:
+          SIGNING_KEY: ${{ secrets.SECURESPHERE_SIGNING_KEY }}
+          SIGNING_PUBLIC_KEY: ${{ secrets.SECURESPHERE_SIGNING_PUBLIC_KEY }}
+        run: |
+          set -euo pipefail
+          test -n "$SIGNING_KEY" && test -n "$SIGNING_PUBLIC_KEY"
+          umask 077
+          printf '%s' "$SIGNING_KEY" > "$RUNNER_TEMP/securesphere-signing.key"
+          printf '%s' "$SIGNING_PUBLIC_KEY" > "$RUNNER_TEMP/securesphere-signing.pub"
+          echo "SECURESPHERE_SIGNING_KEY=$RUNNER_TEMP/securesphere-signing.key" >> "$GITHUB_ENV"
+          echo "SECURESPHERE_SIGNING_PUBLIC_KEY=$RUNNER_TEMP/securesphere-signing.pub" >> "$GITHUB_ENV"
+      - name: Provision runtime and vulnerability database
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && vars.SECURESPHERE_SIGNING_ENABLED == 'true' && vars.SECURESPHERE_CONTAINER_ENABLED == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          docker build -t securesphere-runtime:ci -f runtime/Dockerfile .
+          mkdir -p "$RUNNER_TEMP/trivy-cache"
+          docker run --rm --user "$(id -u):$(id -g)" --env HOME=/tmp --mount "type=bind,source=$RUNNER_TEMP/trivy-cache,target=/cache" --entrypoint trivy securesphere-verifier:ci image --download-db-only --cache-dir /cache --disable-telemetry --no-progress
+          {
+            echo "SECURESPHERE_RUNTIME_BASE=$(docker image inspect --format '{{.Id}}' securesphere-runtime:ci)"
+            echo "SECURESPHERE_TRIVY_IMAGE=$(docker image inspect --format '{{.Id}}' securesphere-verifier:ci)"
+            echo "SECURESPHERE_TRIVY_CACHE=$RUNNER_TEMP/trivy-cache"
+            echo "SECURESPHERE_IMAGE_OUTPUT_ROOT=$RUNNER_TEMP/securesphere-images"
+          } >> "$GITHUB_ENV"
+      - name: Verify, build and sign the trusted main commit
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && vars.SECURESPHERE_SIGNING_ENABLED == 'true'
+        env:
+          SECURESPHERE_SIGNING_ENABLED: "true"
+          SECURESPHERE_CONTAINER_ENABLED: ${{ vars.SECURESPHERE_CONTAINER_ENABLED || 'false' }}
+          COSIGN_PASSWORD: ${{ secrets.SECURESPHERE_SIGNING_PASSWORD }}
+        run: python -m app.ci --output "$RUNNER_TEMP/securesphere-evidence/pipeline.json"
+      - name: Remove temporary signing keys
+        if: always()
+        shell: bash
+        run: rm -f "$RUNNER_TEMP/securesphere-signing.key" "$RUNNER_TEMP/securesphere-signing.pub"
+      - name: Preserve verification evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: verification-evidence-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/securesphere-evidence/pipeline.json
+          if-no-files-found: warn
+          retention-days: 14
+      - name: Preserve successful build artifacts
+        if: success()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: build-artifacts-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/securesphere-artifacts/run-*/**
+          if-no-files-found: error
+          retention-days: 14
+      - name: Preserve image scan reports
+        if: always() && github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && vars.SECURESPHERE_SIGNING_ENABLED == 'true' && vars.SECURESPHERE_CONTAINER_ENABLED == 'true'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: image-scan-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/securesphere-images/run-*/container-*/*.json
+          if-no-files-found: warn
+          retention-days: 14
+      - name: Preserve allowed final images
+        if: success() && github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && vars.SECURESPHERE_SIGNING_ENABLED == 'true' && vars.SECURESPHERE_CONTAINER_ENABLED == 'true'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: verified-image-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/securesphere-images/run-*/container-*/image.tar
+          if-no-files-found: error
+          retention-days: 14

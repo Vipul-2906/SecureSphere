@@ -1,0 +1,648 @@
+[
+  {
+    "duration_seconds": 0.9614893739999388,
+    "result": {
+      "commit_hash": "0ca92bb6d90a530f870698d20aa7021042bec6e6",
+      "lockfile_sha256": "d1d4bf194572f1d467cbdd9b09aef63bacc854a4b18376e1cc291dcd7bac7abc",
+      "requirements_sha256": {
+        "requirements.txt": "d1d4bf194572f1d467cbdd9b09aef63bacc854a4b18376e1cc291dcd7bac7abc"
+      }
+    },
+    "stage": "input_validation",
+    "started_at": "2026-12-07T15:30:37.121614+00:00"
+  },
+  {
+    "duration_seconds": 3.4809727470001235,
+    "result": {
+      "checked_at": "2026-12-07T15:30:41.590050+00:00",
+      "details": {
+        "author_name": "SecureSphere Evaluation Fixture",
+        "commit_hash": "0ca92bb6d90a530f870698d20aa7021042bec6e6",
+        "commit_subject": "Synthetic evaluation fixture: digest_mismatch",
+        "committed_at": "2026-12-07T15:14:33Z",
+        "failures": [],
+        "input_identity": {
+          "commit_hash": "0ca92bb6d90a530f870698d20aa7021042bec6e6",
+          "lockfile_sha256": "d1d4bf194572f1d467cbdd9b09aef63bacc854a4b18376e1cc291dcd7bac7abc",
+          "requirements_sha256": {
+            "requirements.txt": "d1d4bf194572f1d467cbdd9b09aef63bacc854a4b18376e1cc291dcd7bac7abc"
+          }
+        },
+        "repository": "digest_mismatch",
+        "secret_scan": {
+          "findings_count": 0,
+          "status": "clean",
+          "tool": "gitleaks",
+          "version": "8.30.1"
+        },
+        "secret_scan_scope": "committed_history_only",
+        "signature_required": false,
+        "signature_status": "unsigned",
+        "warnings": [
+          "Commit signature is not confirmed as trusted: unsigned"
+        ],
+        "working_tree_status": "clean"
+      },
+      "evidence_id": "source-faa993d10638",
+      "findings_count": 0,
+      "pipeline_run_id": "run-220cede7f19b",
+      "policy_decision": "not_evaluated",
+      "stage": "source",
+      "status": "warn",
+      "summary": "Commit 0ca92bb6d90a; 0 secret finding(s); signature unsigned; working tree clean.",
+      "tool_name": "git+gitleaks"
+    },
+    "stage": "source",
+    "started_at": "2026-12-07T15:30:38.109108+00:00"
+  },
+  {
+    "duration_seconds": 0.15622569500010286,
+    "result": {
+      "checked_at": "2026-12-07T15:30:41.615908+00:00",
+      "decision": "allow",
+      "evidence_ids": [
+        "source-faa993d10638"
+      ],
+      "input_sha256": "c045082cb2e8dc86f70dd3dda9060782ebfa81e9796300bc0cfe3be38c51e91b",
+      "opa_version": "1.23.0",
+      "policy_id": "securesphere-stage-gate",
+      "policy_scope": "verification",
+      "policy_sha256": "4bccedeeb51c72e7df241430db823eb61a3cf4f9c5866ecf780aff39a46454ab",
+      "policy_version": "1.1.0",
+      "reasons": [],
+      "stage": "source"
+    },
+    "stage": "policy",
+    "started_at": "2026-12-07T15:30:41.615765+00:00"
+  },
+  {
+    "duration_seconds": 1.3844398509991152,
+    "result": {
+      "checked_at": "2026-12-07T15:30:43.178484+00:00",
+      "details": {
+        "findings": [],
+        "input_identity": {
+          "commit_hash": "0ca92bb6d90a530f870698d20aa7021042bec6e6",
+          "lockfile_sha256": "d1d4bf194572f1d467cbdd9b09aef63bacc854a4b18376e1cc291dcd7bac7abc",
+          "requirements_sha256": {
+            "requirements.txt": "d1d4bf194572f1d467cbdd9b09aef63bacc854a4b18376e1cc291dcd7bac7abc"
+          }
+        },
+        "lockfile": "requirements.txt",
+        "packages_scanned": 1,
+        "scanner": {
+          "name": "osv-scanner",
+          "version": "2.7.1"
+        }
+      },
+      "evidence_id": "dependency-1b9f9d048cc6",
+      "findings_count": 0,
+      "pipeline_run_id": "run-220cede7f19b",
+      "policy_decision": "not_evaluated",
+      "stage": "dependency",
+      "status": "pass",
+      "summary": "Scanned 1 package(s); 0 known vulnerability group(s).",
+      "tool_name": "osv-scanner"
+    },
+    "stage": "dependency",
+    "started_at": "2026-12-07T15:30:41.794078+00:00"
+  },
+  {
+    "duration_seconds": 0.09465128500050923,
+    "result": {
+      "checked_at": "2026-12-07T15:30:43.190326+00:00",
+      "decision": "allow",
+      "evidence_ids": [
+        "source-faa993d10638",
+        "dependency-1b9f9d048cc6"
+      ],
+      "input_sha256": "45aace95b4ade30b5aadc45a5c573afa0ab3c6f9c8253aa6c9e5b469c88994de",
+      "opa_version": "1.23.0",
+      "policy_id": "securesphere-stage-gate",
+      "policy_scope": "verification",
+      "policy_sha256": "4bccedeeb51c72e7df241430db823eb61a3cf4f9c5866ecf780aff39a46454ab",
+      "policy_version": "1.1.0",
+      "reasons": [],
+      "stage": "dependency"
+    },
+    "stage": "policy",
+    "started_at": "2026-12-07T15:30:43.190162+00:00"
+  },
+  {
+    "duration_seconds": 1.874383532000138,
+    "result": {
+      "checked_at": "2026-12-07T15:30:45.173074+00:00",
+      "details": {
+        "input_identity": {
+          "commit_hash": "0ca92bb6d90a530f870698d20aa7021042bec6e6",
+          "lockfile_sha256": "d1d4bf194572f1d467cbdd9b09aef63bacc854a4b18376e1cc291dcd7bac7abc",
+          "requirements_sha256": {
+            "requirements.txt": "d1d4bf194572f1d467cbdd9b09aef63bacc854a4b18376e1cc291dcd7bac7abc"
+          }
+        },
+        "lockfile": "requirements.txt",
+        "lockfile_sha256": "d1d4bf194572f1d467cbdd9b09aef63bacc854a4b18376e1cc291dcd7bac7abc",
+        "normalized_input_sha256": "d1d4bf194572f1d467cbdd9b09aef63bacc854a4b18376e1cc291dcd7bac7abc",
+        "sbom": {
+          "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
+          "bomFormat": "CycloneDX",
+          "components": [
+            {
+              "bom-ref": "pkg:pypi/packaging@26.3?package-id=a2fe3b1123ed31c6",
+              "cpe": "cpe:2.3:a:python-packaging:python-packaging:26.3:*:*:*:*:*:*:*",
+              "name": "packaging",
+              "properties": [
+                {
+                  "name": "syft:package:foundBy",
+                  "value": "python-package-cataloger"
+                },
+                {
+                  "name": "syft:package:language",
+                  "value": "python"
+                },
+                {
+                  "name": "syft:package:type",
+                  "value": "python"
+                },
+                {
+                  "name": "syft:package:metadataType",
+                  "value": "python-pip-requirements-entry"
+                },
+                {
+                  "name": "syft:cpe23",
+                  "value": "cpe:2.3:a:python-packaging:python_packaging:26.3:*:*:*:*:*:*:*"
+                },
+                {
+                  "name": "syft:cpe23",
+                  "value": "cpe:2.3:a:python_packaging:python-packaging:26.3:*:*:*:*:*:*:*"
+                },
+                {
+                  "name": "syft:cpe23",
+                  "value": "cpe:2.3:a:python_packaging:python_packaging:26.3:*:*:*:*:*:*:*"
+                },
+                {
+                  "name": "syft:cpe23",
+                  "value": "cpe:2.3:a:packaging:python-packaging:26.3:*:*:*:*:*:*:*"
+                },
+                {
+                  "name": "syft:cpe23",
+                  "value": "cpe:2.3:a:packaging:python_packaging:26.3:*:*:*:*:*:*:*"
+                },
+                {
+                  "name": "syft:cpe23",
+                  "value": "cpe:2.3:a:python-packaging:packaging:26.3:*:*:*:*:*:*:*"
+                },
+                {
+                  "name": "syft:cpe23",
+                  "value": "cpe:2.3:a:python_packaging:packaging:26.3:*:*:*:*:*:*:*"
+                },
+                {
+                  "name": "syft:cpe23",
+                  "value": "cpe:2.3:a:python:python-packaging:26.3:*:*:*:*:*:*:*"
+                },
+                {
+                  "name": "syft:cpe23",
+                  "value": "cpe:2.3:a:python:python_packaging:26.3:*:*:*:*:*:*:*"
+                },
+                {
+                  "name": "syft:cpe23",
+                  "value": "cpe:2.3:a:packaging:packaging:26.3:*:*:*:*:*:*:*"
+                },
+                {
+                  "name": "syft:cpe23",
+                  "value": "cpe:2.3:a:python:packaging:26.3:*:*:*:*:*:*:*"
+                },
+                {
+                  "name": "syft:location:0:path",
+                  "value": "/requirements.txt"
+                }
+              ],
+              "purl": "pkg:pypi/packaging@26.3",
+              "type": "library",
+              "version": "26.3"
+            },
+            {
+              "bom-ref": "26ca2b7dc025d550",
+              "hashes": [
+                {
+                  "alg": "SHA-1",
+                  "content": "3dc09b96ae9697fb54b2d61615b19b32a245cfae"
+                },
+                {
+                  "alg": "SHA-256",
+                  "content": "d1d4bf194572f1d467cbdd9b09aef63bacc854a4b18376e1cc291dcd7bac7abc"
+                }
+              ],
+              "name": "/requirements.txt",
+              "type": "file"
+            }
+          ],
+          "metadata": {
+            "component": {
+              "bom-ref": "e6298c7000d07766",
+              "name": "requirements.txt",
+              "type": "file",
+              "version": "sha256:d1d4bf194572f1d467cbdd9b09aef63bacc854a4b18376e1cc291dcd7bac7abc"
+            },
+            "timestamp": "2026-12-07T15:30:45Z",
+            "tools": {
+              "components": [
+                {
+                  "author": "anchore",
+                  "name": "syft",
+                  "type": "application",
+                  "version": "1.57.1"
+                }
+              ]
+            }
+          },
+          "serialNumber": "urn:uuid:27e90538-9865-4708-83c3-e464c4103d15",
+          "specVersion": "1.7",
+          "version": 1
+        },
+        "sbom_sha256": "a72db18b7b63923506815cacd75b443b876a74d1376a1a782fdf64f13323f624",
+        "scanner": {
+          "name": "syft",
+          "version": "1.57.1"
+        },
+        "validation": {
+          "expected_packages": 1,
+          "file_components": 1,
+          "findings_count": 0,
+          "independent_inventory_verified": false,
+          "library_components": 1,
+          "lockfile_digest_matches": true,
+          "metadata_component_matches": true,
+          "missing_packages": [],
+          "scope": "lockfile_consistency_only",
+          "source_file_component_present": true,
+          "spec_version": "1.7",
+          "unexpected_packages": [],
+          "version_mismatches": []
+        }
+      },
+      "evidence_id": "sbom-396392579a8d",
+      "findings_count": 0,
+      "pipeline_run_id": "run-220cede7f19b",
+      "policy_decision": "not_evaluated",
+      "stage": "sbom",
+      "status": "warn",
+      "summary": "Generated CycloneDX 1.7 SBOM; validated 1 library component(s); 0 discrepancy(s). Independent dependency completeness is not verified.",
+      "tool_name": "syft"
+    },
+    "stage": "sbom",
+    "started_at": "2026-12-07T15:30:43.298725+00:00"
+  },
+  {
+    "duration_seconds": 0.09948339400034456,
+    "result": {
+      "checked_at": "2026-12-07T15:30:45.187288+00:00",
+      "decision": "allow",
+      "evidence_ids": [
+        "source-faa993d10638",
+        "dependency-1b9f9d048cc6",
+        "sbom-396392579a8d"
+      ],
+      "input_sha256": "7454927fc301bef6aa59788f05f88ad31642ac48cb381b11d2c725879c7e766a",
+      "opa_version": "1.23.0",
+      "policy_id": "securesphere-stage-gate",
+      "policy_scope": "verification",
+      "policy_sha256": "4bccedeeb51c72e7df241430db823eb61a3cf4f9c5866ecf780aff39a46454ab",
+      "policy_version": "1.1.0",
+      "reasons": [],
+      "stage": "sbom"
+    },
+    "stage": "policy",
+    "started_at": "2026-12-07T15:30:45.186966+00:00"
+  },
+  {
+    "duration_seconds": 0.5488773769993713,
+    "result": {
+      "commit_hash": "0ca92bb6d90a530f870698d20aa7021042bec6e6",
+      "lockfile_sha256": "d1d4bf194572f1d467cbdd9b09aef63bacc854a4b18376e1cc291dcd7bac7abc",
+      "requirements_sha256": {
+        "requirements.txt": "d1d4bf194572f1d467cbdd9b09aef63bacc854a4b18376e1cc291dcd7bac7abc"
+      }
+    },
+    "stage": "input_validation",
+    "started_at": "2026-12-07T15:30:45.297840+00:00"
+  },
+  {
+    "duration_seconds": 3.320383483000114,
+    "result": {
+      "checked_at": "2026-12-07T15:30:49.179254+00:00",
+      "details": {
+        "artifact_directory": "run-220cede7f19b",
+        "artifacts": [
+          {
+            "path": "securesphere_evaluation_fixture-0.0.1-py3-none-any.whl",
+            "sha256": "1f589530f2ede44af20eb548147d9dfbcd59dabfe7768c7908fc337948e7aff6",
+            "size_bytes": 2169
+          }
+        ],
+        "build_profile": {
+          "command": [
+            "python",
+            "-I",
+            "/opt/securesphere-evaluation/build_profile.py"
+          ],
+          "image": "sha256:4f2aebdbb0de43db096a190364fa54b1a4a9aa9d2bd6527a7731f4834ab98e16",
+          "max_artifact_bytes": 134217728,
+          "sandbox_version": "1",
+          "timeout_seconds": 300
+        },
+        "build_profile_sha256": "a977e51d6ab639cc687e912b38352da427ac5fdf2628ccc36310c557ef03a1a0",
+        "commit_hash": "0ca92bb6d90a530f870698d20aa7021042bec6e6",
+        "input_identity": {
+          "commit_hash": "0ca92bb6d90a530f870698d20aa7021042bec6e6",
+          "lockfile_sha256": "d1d4bf194572f1d467cbdd9b09aef63bacc854a4b18376e1cc291dcd7bac7abc",
+          "requirements_sha256": {
+            "requirements.txt": "d1d4bf194572f1d467cbdd9b09aef63bacc854a4b18376e1cc291dcd7bac7abc"
+          }
+        },
+        "isolation": {
+          "capabilities": [],
+          "network": "none",
+          "no_new_privileges": true,
+          "read_only_root": true,
+          "user": "10001:10001"
+        },
+        "sbom_sha256": "a72db18b7b63923506815cacd75b443b876a74d1376a1a782fdf64f13323f624",
+        "signature_status": "not_signed",
+        "source_archive_sha256": "51a3027fad8c99c2eb7b6975783b84167167fade132727047c7829b31d3479d9",
+        "started_at": "2026-12-07T15:30:45.875826+00:00",
+        "workflow": null,
+        "workflow_identity_verified": false
+      },
+      "evidence_id": "build-0540c83224d9",
+      "findings_count": 0,
+      "pipeline_run_id": "run-220cede7f19b",
+      "policy_decision": "not_evaluated",
+      "stage": "build",
+      "status": "pass",
+      "summary": "Built 1 artifact(s) from commit 0ca92bb6d90a in an isolated container.",
+      "tool_name": "docker-isolated-build"
+    },
+    "stage": "build",
+    "started_at": "2026-12-07T15:30:45.858948+00:00"
+  },
+  {
+    "duration_seconds": 0.9519750210001803,
+    "result": {
+      "commit_hash": "0ca92bb6d90a530f870698d20aa7021042bec6e6",
+      "lockfile_sha256": "d1d4bf194572f1d467cbdd9b09aef63bacc854a4b18376e1cc291dcd7bac7abc",
+      "requirements_sha256": {
+        "requirements.txt": "d1d4bf194572f1d467cbdd9b09aef63bacc854a4b18376e1cc291dcd7bac7abc"
+      }
+    },
+    "stage": "input_validation",
+    "started_at": "2026-12-07T15:30:49.199480+00:00"
+  },
+  {
+    "duration_seconds": 0.14657636300034937,
+    "result": {
+      "checked_at": "2026-12-07T15:30:50.173028+00:00",
+      "decision": "allow",
+      "evidence_ids": [
+        "source-faa993d10638",
+        "dependency-1b9f9d048cc6",
+        "sbom-396392579a8d",
+        "build-0540c83224d9"
+      ],
+      "input_sha256": "f10e6cd98a0ae29e18e80cabfc2b42579a9228354cbd520bf1f0927e5adeed0e",
+      "opa_version": "1.23.0",
+      "policy_id": "securesphere-stage-gate",
+      "policy_scope": "verification",
+      "policy_sha256": "4bccedeeb51c72e7df241430db823eb61a3cf4f9c5866ecf780aff39a46454ab",
+      "policy_version": "1.1.0",
+      "reasons": [],
+      "stage": "build"
+    },
+    "stage": "policy",
+    "started_at": "2026-12-07T15:30:50.172713+00:00"
+  },
+  {
+    "duration_seconds": 1.345774153000093,
+    "result": {
+      "checked_at": "2026-12-07T15:30:51.563952+00:00",
+      "details": {
+        "artifacts": [
+          {
+            "path": "securesphere_evaluation_fixture-0.0.1-py3-none-any.whl",
+            "sha256": "1f589530f2ede44af20eb548147d9dfbcd59dabfe7768c7908fc337948e7aff6",
+            "size_bytes": 2169
+          }
+        ],
+        "attestation_status": "verified",
+        "build_evidence_sha256": "ffd978551964a19e152c9a70a6bdc7bfa859f2287163907d027a85fe70abeaf8",
+        "builder_id": "urn:securesphere:builder:docker:v1",
+        "bundles": [
+          {
+            "attestation_bundle_sha256": "e35d6ae9e0d41ed600d7102055b7a12c3c45d3f67282c681874ed0afe6aed0be",
+            "path": "securesphere_evaluation_fixture-0.0.1-py3-none-any.whl",
+            "signature_bundle_sha256": "c4a642f81414a25db270b8c2addc7769e020d90811b0647699522643dfd36f51"
+          }
+        ],
+        "commit_hash": "0ca92bb6d90a530f870698d20aa7021042bec6e6",
+        "operation": "signed_and_verified",
+        "predicate_type": "https://slsa.dev/provenance/v1",
+        "release_manifest_sha256": "2d252f4f3d13345bcb144f95cc0db3b9de12f01af798b4f5806a12a7d2f7e1d7",
+        "sbom_sha256": "a72db18b7b63923506815cacd75b443b876a74d1376a1a782fdf64f13323f624",
+        "signature_status": "verified",
+        "transparency_log_verified": false,
+        "trust_mode": "operator_public_key",
+        "trusted_public_key_file_sha256": "ec54dca68780d69a8b43458c9951cd4ea8acbb45b5757f90262275eae4df87d8",
+        "workflow_identity_verified": false
+      },
+      "evidence_id": "signing-7e5c9a79a153",
+      "findings_count": 0,
+      "pipeline_run_id": "run-220cede7f19b",
+      "policy_decision": "not_evaluated",
+      "stage": "signing",
+      "status": "pass",
+      "summary": "Artifact signatures and in-toto provenance verified against configured trust.",
+      "tool_name": "cosign",
+      "tool_version": "v3.1.6"
+    },
+    "stage": "signing",
+    "started_at": "2026-12-07T15:30:50.339762+00:00"
+  },
+  {
+    "duration_seconds": 0.5988670330007153,
+    "result": {
+      "commit_hash": "0ca92bb6d90a530f870698d20aa7021042bec6e6",
+      "lockfile_sha256": "d1d4bf194572f1d467cbdd9b09aef63bacc854a4b18376e1cc291dcd7bac7abc",
+      "requirements_sha256": {
+        "requirements.txt": "d1d4bf194572f1d467cbdd9b09aef63bacc854a4b18376e1cc291dcd7bac7abc"
+      }
+    },
+    "stage": "input_validation",
+    "started_at": "2026-12-07T15:30:51.697095+00:00"
+  },
+  {
+    "duration_seconds": 0.1027344220001396,
+    "result": {
+      "checked_at": "2026-12-07T15:30:52.310773+00:00",
+      "decision": "allow",
+      "evidence_ids": [
+        "source-faa993d10638",
+        "dependency-1b9f9d048cc6",
+        "sbom-396392579a8d",
+        "build-0540c83224d9",
+        "signing-7e5c9a79a153"
+      ],
+      "input_sha256": "5b3379304c28a5b83541cea3989c969baecd0d1e5814266269c6b04dde72a185",
+      "opa_version": "1.23.0",
+      "policy_id": "securesphere-stage-gate",
+      "policy_scope": "verification",
+      "policy_sha256": "4bccedeeb51c72e7df241430db823eb61a3cf4f9c5866ecf780aff39a46454ab",
+      "policy_version": "1.1.0",
+      "reasons": [],
+      "stage": "signing"
+    },
+    "stage": "policy",
+    "started_at": "2026-12-07T15:30:52.310264+00:00"
+  },
+  {
+    "duration_seconds": 81.13867997600028,
+    "result": {
+      "checked_at": "2026-12-07T15:32:13.112709+00:00",
+      "details": {
+        "artifact_binding_verified": true,
+        "artifact_sha256": "1f589530f2ede44af20eb548147d9dfbcd59dabfe7768c7908fc337948e7aff6",
+        "base_image_id": "sha256:73ea0e057111f75b4760f8c55c455224bb0fc5cbaba6e956e8e3e2ce8c9b7460",
+        "base_repo_digests": [
+          "securesphere-evaluation-runtime@sha256:73ea0e057111f75b4760f8c55c455224bb0fc5cbaba6e956e8e3e2ce8c9b7460"
+        ],
+        "blocking_findings": 0,
+        "build_evidence_sha256": "ffd978551964a19e152c9a70a6bdc7bfa859f2287163907d027a85fe70abeaf8",
+        "commit_hash": "0ca92bb6d90a530f870698d20aa7021042bec6e6",
+        "findings": [],
+        "findings_truncated": false,
+        "image_archive_sha256": "2b8254cdf6f5546c7542ae28077d7e3f6934c4a5a160c8bae8107e667d9b7839",
+        "image_config_digest": "sha256:03bfb535c293b599c935ca782ad438bf0dda2c7e6471b4f162b4295a4fdbd701",
+        "image_directory": "run-220cede7f19b/container-696dc8d2f244",
+        "image_id": "sha256:224d34a6696983997fea5d64a41a70caf902bdb9c1490d08ce6dfdad531209c6",
+        "image_manifest_digest": "sha256:224d34a6696983997fea5d64a41a70caf902bdb9c1490d08ce6dfdad531209c6",
+        "image_signed": false,
+        "minimum_severity": "HIGH",
+        "packaging_profile": {
+          "command": [
+            "python",
+            "-m",
+            "evaluation_fixture"
+          ],
+          "runtime_base": "sha256:73ea0e057111f75b4760f8c55c455224bb0fc5cbaba6e956e8e3e2ce8c9b7460",
+          "runtime_base_id": "sha256:73ea0e057111f75b4760f8c55c455224bb0fc5cbaba6e956e8e3e2ce8c9b7460",
+          "template_sha256": "3fd6952aaace1809134d6dd4e53fc64caf74550f4df158b7a51d00d770b4944a"
+        },
+        "report_sha256": "ffb4530f9cad69884b9d76d32460660f6141c48566ab7214d22cc39b80d722f0",
+        "severity_counts": {
+          "CRITICAL": 0,
+          "HIGH": 0,
+          "LOW": 0,
+          "MEDIUM": 0,
+          "UNKNOWN": 0
+        },
+        "signature_evidence_sha256": "21f9930a8b83a9e48db470bf64c422feddc163a96acf65dcd785b38ce5463ccb",
+        "signature_verification": {
+          "checked_at": "2026-12-07T15:30:52.774708+00:00",
+          "details": {
+            "artifacts": [
+              {
+                "path": "securesphere_evaluation_fixture-0.0.1-py3-none-any.whl",
+                "sha256": "1f589530f2ede44af20eb548147d9dfbcd59dabfe7768c7908fc337948e7aff6",
+                "size_bytes": 2169
+              }
+            ],
+            "attestation_status": "verified",
+            "build_evidence_sha256": "ffd978551964a19e152c9a70a6bdc7bfa859f2287163907d027a85fe70abeaf8",
+            "builder_id": "urn:securesphere:builder:docker:v1",
+            "bundles": [
+              {
+                "attestation_bundle_sha256": "e35d6ae9e0d41ed600d7102055b7a12c3c45d3f67282c681874ed0afe6aed0be",
+                "path": "securesphere_evaluation_fixture-0.0.1-py3-none-any.whl",
+                "signature_bundle_sha256": "c4a642f81414a25db270b8c2addc7769e020d90811b0647699522643dfd36f51"
+              }
+            ],
+            "commit_hash": "0ca92bb6d90a530f870698d20aa7021042bec6e6",
+            "predicate_type": "https://slsa.dev/provenance/v1",
+            "release_manifest_sha256": "2d252f4f3d13345bcb144f95cc0db3b9de12f01af798b4f5806a12a7d2f7e1d7",
+            "sbom_sha256": "a72db18b7b63923506815cacd75b443b876a74d1376a1a782fdf64f13323f624",
+            "signature_status": "verified",
+            "transparency_log_verified": false,
+            "trust_mode": "operator_public_key",
+            "trusted_public_key_file_sha256": "ec54dca68780d69a8b43458c9951cd4ea8acbb45b5757f90262275eae4df87d8",
+            "workflow_identity_verified": false
+          },
+          "evidence_id": "signing-52b587bb5113",
+          "findings_count": 0,
+          "pipeline_run_id": "run-220cede7f19b",
+          "policy_decision": "not_evaluated",
+          "stage": "signing",
+          "status": "pass",
+          "summary": "Artifact signatures and in-toto provenance verified against configured trust.",
+          "tool_name": "cosign",
+          "tool_version": "v3.1.6"
+        },
+        "vulnerability_database": {
+          "database_sha256": "d4d40a3e103d8f169f314683b5fbf7f550ce00afa0826e98d213fc92827ea9dc",
+          "metadata": {
+            "DownloadedAt": "2026-12-07T09:58:24.128243441Z",
+            "NextUpdate": "2026-12-08T07:04:39.731363155Z",
+            "UpdatedAt": "2026-12-07T07:04:39.731363656Z",
+            "Version": 2
+          }
+        }
+      },
+      "evidence_id": "container-696dc8d2f244",
+      "findings_count": 0,
+      "pipeline_run_id": "run-220cede7f19b",
+      "policy_decision": "not_evaluated",
+      "stage": "container",
+      "status": "pass",
+      "summary": "Final image scan found 0 vulnerabilities; 0 meet the blocking threshold.",
+      "tool_name": "trivy",
+      "tool_version": "0.77.0"
+    },
+    "stage": "container",
+    "started_at": "2026-12-07T15:30:52.427527+00:00"
+  },
+  {
+    "duration_seconds": 1.0578625060006743,
+    "result": {
+      "commit_hash": "0ca92bb6d90a530f870698d20aa7021042bec6e6",
+      "lockfile_sha256": "d1d4bf194572f1d467cbdd9b09aef63bacc854a4b18376e1cc291dcd7bac7abc",
+      "requirements_sha256": {
+        "requirements.txt": "d1d4bf194572f1d467cbdd9b09aef63bacc854a4b18376e1cc291dcd7bac7abc"
+      }
+    },
+    "stage": "input_validation",
+    "started_at": "2026-12-07T15:32:13.588498+00:00"
+  },
+  {
+    "duration_seconds": 0.1994651109998813,
+    "result": {
+      "checked_at": "2026-12-07T15:32:14.676825+00:00",
+      "decision": "allow",
+      "evidence_ids": [
+        "source-faa993d10638",
+        "dependency-1b9f9d048cc6",
+        "sbom-396392579a8d",
+        "build-0540c83224d9",
+        "signing-7e5c9a79a153",
+        "container-696dc8d2f244"
+      ],
+      "input_sha256": "dffa9e48a95d05409bff1cbbbd6fc0a71817e751f87221b567a4b8f202f23ab3",
+      "opa_version": "1.23.0",
+      "policy_id": "securesphere-stage-gate",
+      "policy_scope": "verification",
+      "policy_sha256": "4bccedeeb51c72e7df241430db823eb61a3cf4f9c5866ecf780aff39a46454ab",
+      "policy_version": "1.1.0",
+      "reasons": [],
+      "stage": "container"
+    },
+    "stage": "policy",
+    "started_at": "2026-12-07T15:32:14.675968+00:00"
+  }
+]

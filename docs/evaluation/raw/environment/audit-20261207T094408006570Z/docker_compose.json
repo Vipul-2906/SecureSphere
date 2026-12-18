@@ -1,0 +1,11 @@
+{
+  "command": [
+    "docker",
+    "compose",
+    "version"
+  ],
+  "returncode": 0,
+  "stdout": "Docker Compose version v5.6.0\n",
+  "stderr": "",
+  "elapsed_seconds": 0.1920771999994031
+}

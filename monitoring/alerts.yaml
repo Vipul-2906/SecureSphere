@@ -1,0 +1,18 @@
+groups:
+  - name: securesphere-reporting
+    rules:
+      - alert: SecureSphereReportingUnavailable
+        expr: up{job="securesphere"} == 0
+        for: 2m
+        labels:
+          severity: warning
+        annotations:
+          summary: SecureSphere reporting scrape is unavailable
+          description: Check API/database and scrape credentials. This alert does not assess runtime sensors.
+      - alert: SecureSphereRuntimeImageRevoked
+        expr: securesphere_runtime_revoked_images > 0
+        labels:
+          severity: warning
+        annotations:
+          summary: Persisted runtime image revocations exist
+          description: Investigate immutable runtime decisions in the evidence console. Running workloads are not automatically stopped.

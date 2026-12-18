@@ -1,0 +1,59 @@
+Looking in links: /opt/securesphere-evaluation/wheels
+Processing /opt/securesphere-evaluation/wheels/packaging-26.3-py3-none-any.whl (from -r requirements.txt (line 1))
+Installing collected packages: packaging
+Successfully installed packaging-26.3
+test_health_payload (test_fixture.ApplicationTests.test_health_payload) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+OK
+* Getting build dependencies for wheel...
+running egg_info
+creating securesphere_evaluation_fixture.egg-info
+writing securesphere_evaluation_fixture.egg-info/PKG-INFO
+writing dependency_links to securesphere_evaluation_fixture.egg-info/dependency_links.txt
+writing requirements to securesphere_evaluation_fixture.egg-info/requires.txt
+writing top-level names to securesphere_evaluation_fixture.egg-info/top_level.txt
+writing manifest file 'securesphere_evaluation_fixture.egg-info/SOURCES.txt'
+reading manifest file 'securesphere_evaluation_fixture.egg-info/SOURCES.txt'
+writing manifest file 'securesphere_evaluation_fixture.egg-info/SOURCES.txt'
+* Building wheel...
+running bdist_wheel
+running build
+running build_py
+creating build/lib/evaluation_fixture
+copying evaluation_fixture/__main__.py -> build/lib/evaluation_fixture
+copying evaluation_fixture/__init__.py -> build/lib/evaluation_fixture
+running egg_info
+writing securesphere_evaluation_fixture.egg-info/PKG-INFO
+writing dependency_links to securesphere_evaluation_fixture.egg-info/dependency_links.txt
+writing requirements to securesphere_evaluation_fixture.egg-info/requires.txt
+writing top-level names to securesphere_evaluation_fixture.egg-info/top_level.txt
+reading manifest file 'securesphere_evaluation_fixture.egg-info/SOURCES.txt'
+writing manifest file 'securesphere_evaluation_fixture.egg-info/SOURCES.txt'
+warning: build_py: byte-compiling is disabled, skipping.
+
+installing to build/bdist.linux-x86_64/wheel
+running install
+running install_lib
+creating build/bdist.linux-x86_64/wheel
+creating build/bdist.linux-x86_64/wheel/evaluation_fixture
+copying build/lib/evaluation_fixture/__init__.py -> build/bdist.linux-x86_64/wheel/./evaluation_fixture
+copying build/lib/evaluation_fixture/__main__.py -> build/bdist.linux-x86_64/wheel/./evaluation_fixture
+warning: install_lib: byte-compiling is disabled, skipping.
+
+running install_egg_info
+Copying securesphere_evaluation_fixture.egg-info to build/bdist.linux-x86_64/wheel/./securesphere_evaluation_fixture-0.0.1-py3.12.egg-info
+running install_scripts
+creating build/bdist.linux-x86_64/wheel/securesphere_evaluation_fixture-0.0.1.dist-info/WHEEL
+creating '/out/.tmp-5su74eua/securesphere_evaluation_fixture-0.0.1-py3-none-any.whl' and adding 'build/bdist.linux-x86_64/wheel' to it
+adding 'evaluation_fixture/__init__.py'
+adding 'evaluation_fixture/__main__.py'
+adding 'securesphere_evaluation_fixture-0.0.1.dist-info/METADATA'
+adding 'securesphere_evaluation_fixture-0.0.1.dist-info/WHEEL'
+adding 'securesphere_evaluation_fixture-0.0.1.dist-info/top_level.txt'
+adding 'securesphere_evaluation_fixture-0.0.1.dist-info/RECORD'
+removing build/bdist.linux-x86_64/wheel
+Successfully built securesphere_evaluation_fixture-0.0.1-py3-none-any.whl
+SECURESPHERE_EVALUATION_TIMINGS={"build": {"duration_seconds": 0.783827145000032, "returncode": 0}, "install": {"duration_seconds": 0.7145969889988919, "returncode": 0}, "test": {"duration_seconds": 0.1111186109992559, "returncode": 0}}

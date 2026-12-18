@@ -1,0 +1,15 @@
+{
+  "command": [
+    "D:/Project/SecureSphere/.venv/Scripts/python.exe",
+    "-m",
+    "pytest",
+    "tests/test_sbom_verifier.py",
+    "tests/test_sbom_demo_inventory.py",
+    "tests/test_local_isolation.py",
+    "-q"
+  ],
+  "cwd": "D:\\Project\\SecureSphere\\SecureSphere\\backend",
+  "started_at": "2026-12-08T08:39:08.544771+00:00",
+  "duration_seconds": 5.522905800011358,
+  "returncode": 0
+}

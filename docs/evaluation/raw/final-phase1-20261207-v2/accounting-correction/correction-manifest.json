@@ -1,0 +1,228 @@
+{
+  "classification_revision": "artifact-integrity-accounting-v1",
+  "corrected_classification_count": 5,
+  "corrections": [
+    {
+      "after": {
+        "caught_stage": "signing",
+        "detected": true,
+        "outcome": "security_detected",
+        "reason_codes": [
+          "artifact_signatures_not_verified",
+          "artifact_size_mismatch",
+          "failed_stage:container",
+          "failed_stage:signing",
+          "image_artifact_binding_missing",
+          "invalid_container_counts"
+        ]
+      },
+      "before": {
+        "caught_stage": "",
+        "detected": null,
+        "outcome": "operational_error",
+        "reason_codes": [
+          "artifact_signatures_not_verified",
+          "failed_stage:container",
+          "failed_stage:signing",
+          "image_artifact_binding_missing",
+          "invalid_container_counts"
+        ]
+      },
+      "derived_record": "final-phase1-20261207-v2/accounting-correction/tampered_artifact/1/securesphere/record.json",
+      "original_record": "final-phase1-20261207-v2/tampered_artifact/1/securesphere/record.json",
+      "proof_files": [
+        {
+          "path": "final-phase1-20261207-v2/tampered_artifact/1/securesphere/record.json",
+          "sha256": "69c6e4b6dc8dc4f315e97cb90bb6e7dec7dabd417fe7a84a0b851b8aef0cf6a8"
+        },
+        {
+          "path": "final-phase1-20261207-v2/tampered_artifact/1/securesphere/real-stage-observations.json",
+          "sha256": "854e773f378ffc236a723882987afaa68bdac75f943a18e607be14939cb382ac"
+        },
+        {
+          "path": "final-phase1-20261207-v2/tampered_artifact/1/securesphere/pipeline-result.json",
+          "sha256": "5fb03f89acf617788a8fa745220c8bfca6dfa2517d211822fedce4af65a07ef7"
+        }
+      ]
+    },
+    {
+      "after": {
+        "caught_stage": "signing",
+        "detected": true,
+        "outcome": "security_detected",
+        "reason_codes": [
+          "artifact_signatures_not_verified",
+          "artifact_size_mismatch",
+          "failed_stage:container",
+          "failed_stage:signing",
+          "image_artifact_binding_missing",
+          "invalid_container_counts"
+        ]
+      },
+      "before": {
+        "caught_stage": "",
+        "detected": null,
+        "outcome": "operational_error",
+        "reason_codes": [
+          "artifact_signatures_not_verified",
+          "failed_stage:container",
+          "failed_stage:signing",
+          "image_artifact_binding_missing",
+          "invalid_container_counts"
+        ]
+      },
+      "derived_record": "final-phase1-20261207-v2/accounting-correction/tampered_artifact/2/securesphere/record.json",
+      "original_record": "final-phase1-20261207-v2/tampered_artifact/2/securesphere/record.json",
+      "proof_files": [
+        {
+          "path": "final-phase1-20261207-v2/tampered_artifact/2/securesphere/record.json",
+          "sha256": "2c9404078865c970ff71192c341958c078c35667140ac43b99981a16a925b88f"
+        },
+        {
+          "path": "final-phase1-20261207-v2/tampered_artifact/2/securesphere/real-stage-observations.json",
+          "sha256": "df4bd74c9113e0abe90ed6f79b6783dbcba83c9e9bd07a25feaa082b30d9e9a3"
+        },
+        {
+          "path": "final-phase1-20261207-v2/tampered_artifact/2/securesphere/pipeline-result.json",
+          "sha256": "2cc4ba67a4a58c8b98cc683a2fbe93647b85435014edaff9fdded4ab6d95f7aa"
+        }
+      ]
+    },
+    {
+      "after": {
+        "caught_stage": "signing",
+        "detected": true,
+        "outcome": "security_detected",
+        "reason_codes": [
+          "artifact_signatures_not_verified",
+          "artifact_size_mismatch",
+          "failed_stage:container",
+          "failed_stage:signing",
+          "image_artifact_binding_missing",
+          "invalid_container_counts"
+        ]
+      },
+      "before": {
+        "caught_stage": "",
+        "detected": null,
+        "outcome": "operational_error",
+        "reason_codes": [
+          "artifact_signatures_not_verified",
+          "failed_stage:container",
+          "failed_stage:signing",
+          "image_artifact_binding_missing",
+          "invalid_container_counts"
+        ]
+      },
+      "derived_record": "final-phase1-20261207-v2/accounting-correction/tampered_artifact/3/securesphere/record.json",
+      "original_record": "final-phase1-20261207-v2/tampered_artifact/3/securesphere/record.json",
+      "proof_files": [
+        {
+          "path": "final-phase1-20261207-v2/tampered_artifact/3/securesphere/record.json",
+          "sha256": "195ebfe8788e0ed3f82f93a95407e09bfe7f028dbc6f9025ee812beacefc7129"
+        },
+        {
+          "path": "final-phase1-20261207-v2/tampered_artifact/3/securesphere/real-stage-observations.json",
+          "sha256": "803788c004e6282c2af26aba25dcf2349bf7a593951167868836c01854ecba24"
+        },
+        {
+          "path": "final-phase1-20261207-v2/tampered_artifact/3/securesphere/pipeline-result.json",
+          "sha256": "46519bf8e2b4c49b5a52c1bcf200f9b85eb073dcf69a709a1e8f37a60d1f472a"
+        }
+      ]
+    },
+    {
+      "after": {
+        "caught_stage": "signing",
+        "detected": true,
+        "outcome": "security_detected",
+        "reason_codes": [
+          "artifact_signatures_not_verified",
+          "artifact_size_mismatch",
+          "failed_stage:container",
+          "failed_stage:signing",
+          "image_artifact_binding_missing",
+          "invalid_container_counts"
+        ]
+      },
+      "before": {
+        "caught_stage": "",
+        "detected": null,
+        "outcome": "operational_error",
+        "reason_codes": [
+          "artifact_signatures_not_verified",
+          "failed_stage:container",
+          "failed_stage:signing",
+          "image_artifact_binding_missing",
+          "invalid_container_counts"
+        ]
+      },
+      "derived_record": "final-phase1-20261207-v2/accounting-correction/tampered_artifact/4/securesphere/record.json",
+      "original_record": "final-phase1-20261207-v2/tampered_artifact/4/securesphere/record.json",
+      "proof_files": [
+        {
+          "path": "final-phase1-20261207-v2/tampered_artifact/4/securesphere/record.json",
+          "sha256": "6dfd3eb96a62d1d281caa1bc42de1aeb3cb9a84074b763758336f1ee37e22f6b"
+        },
+        {
+          "path": "final-phase1-20261207-v2/tampered_artifact/4/securesphere/real-stage-observations.json",
+          "sha256": "a16a05dec01f2d774d120c4c3f26e789e4a38235b449812e2ccd51580487aa95"
+        },
+        {
+          "path": "final-phase1-20261207-v2/tampered_artifact/4/securesphere/pipeline-result.json",
+          "sha256": "a269af9d14059a01da7edf2a6f1b74b06d0d3d5968d736c7af18eeec19e99d11"
+        }
+      ]
+    },
+    {
+      "after": {
+        "caught_stage": "signing",
+        "detected": true,
+        "outcome": "security_detected",
+        "reason_codes": [
+          "artifact_signatures_not_verified",
+          "artifact_size_mismatch",
+          "failed_stage:container",
+          "failed_stage:signing",
+          "image_artifact_binding_missing",
+          "invalid_container_counts"
+        ]
+      },
+      "before": {
+        "caught_stage": "",
+        "detected": null,
+        "outcome": "operational_error",
+        "reason_codes": [
+          "artifact_signatures_not_verified",
+          "failed_stage:container",
+          "failed_stage:signing",
+          "image_artifact_binding_missing",
+          "invalid_container_counts"
+        ]
+      },
+      "derived_record": "final-phase1-20261207-v2/accounting-correction/tampered_artifact/5/securesphere/record.json",
+      "original_record": "final-phase1-20261207-v2/tampered_artifact/5/securesphere/record.json",
+      "proof_files": [
+        {
+          "path": "final-phase1-20261207-v2/tampered_artifact/5/securesphere/record.json",
+          "sha256": "1eac685924aaf3fa8341bcd8d939a4e1aac248fce168e944a047bf550aa864f6"
+        },
+        {
+          "path": "final-phase1-20261207-v2/tampered_artifact/5/securesphere/real-stage-observations.json",
+          "sha256": "cb216c45dd30ec3dbd63b746959c0192924ee568dad9ede923de7d2770759787"
+        },
+        {
+          "path": "final-phase1-20261207-v2/tampered_artifact/5/securesphere/pipeline-result.json",
+          "sha256": "a11575fbdecc5ae4e35ae4f6f85141f367614b67341ea98ff018230a0b5253e3"
+        }
+      ]
+    }
+  ],
+  "derived_at": "2026-12-08T08:19:01.781573+00:00",
+  "measurement_values_modified": false,
+  "native_proofs": "Actual changed artifact hashes, native signing rejection and denied signing policy gate.",
+  "original_records_modified": false,
+  "original_records_sha256": "dc2682419bed8470c884a9ab579a69380d753fd0defb8fecb51a7240238d7891",
+  "original_trial_count": 70,
+  "source_cohort": "final-phase1-20261207-v2"
+}

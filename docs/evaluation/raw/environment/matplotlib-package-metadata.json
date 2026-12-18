@@ -1,0 +1,5 @@
+{
+  "url": "https://pypi.org/pypi/matplotlib/json",
+  "version": "3.11.2",
+  "requires_python": ">=3.11"
+}

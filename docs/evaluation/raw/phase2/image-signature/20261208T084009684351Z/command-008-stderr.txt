@@ -1,0 +1,3 @@
+Using payload from: C:\Users\vipul\AppData\Local\Temp\securesphere-image-sign-emd6r9_d\image-manifest.json
+Signing artifact...
+Wrote bundle to file C:\Users\vipul\AppData\Local\Temp\securesphere-image-sign-emd6r9_d\image-manifest.signature.sigstore.json

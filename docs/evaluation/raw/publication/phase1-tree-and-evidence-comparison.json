@@ -1,0 +1,11 @@
+{
+  "reference_source_commit": "0ebbd1a8eedafb4ec0b842f46eee6d52d40f5199",
+  "canonical_commit": "545b438059da73dfcb07945c5c6f8614de51bba3",
+  "actual_files_compared": 6982,
+  "missing": [],
+  "extra": [],
+  "changed": [],
+  "recorded_evidence_hash_mismatches": [],
+  "identical_tree": true,
+  "recorded_hashes_preserved": true
+}

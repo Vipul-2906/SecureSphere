@@ -1,0 +1,12 @@
+{
+  "argv": [
+    "C:/Users/vipul/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "../.verification/extract_requirements_report.py"
+  ],
+  "cwd": "D:\\Project\\SecureSphere\\SecureSphere",
+  "started_at_utc": "2026-12-08T08:29:30.684749+00:00",
+  "elapsed_seconds": 0.5426433999964502,
+  "returncode": 0,
+  "stdout": "{\"source\": \"SecureSphere Project Progress Report.docx\", \"source_sha256\": \"3fa2663e98e7a77e7ab29655725738b8f7fb134ee8610a6b280a9da12f7a5cdc\", \"extracted_at_utc\": \"2026-12-08T08:29:31.179032+00:00\", \"method\": \"python-docx read-only paragraphs and tables in document order\", \"extracted_text_sha256\": \"dd87d43ec1bb089b32afa0952efde30fad7dd75fed9f21ecb359024251b2e166\", \"scope\": \"Only the external progress report designated by the user; other external documents were not consulted.\"}\n",
+  "stderr": ""
+}

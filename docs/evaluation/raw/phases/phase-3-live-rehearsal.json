@@ -1,0 +1,81 @@
+{
+  "recorded_at_utc": "2026-12-08T10:18:27+00:00",
+  "completed_work": "Phase 3 isolated live demo rehearsal and final end-to-end checks",
+  "test_suite": {
+    "passed": 781,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "elapsed_seconds": 103.93,
+    "raw_directory": "docs/evaluation/raw/tests/after-final-phase-5"
+  },
+  "preflight": {
+    "passed": 13,
+    "failed": 0,
+    "raw_output": "docs/evaluation/raw/phase3/preflight-final.txt"
+  },
+  "clean_release": {
+    "run_id": "run-d2baecd470f5",
+    "status": "completed",
+    "policy_decision": "allow",
+    "stages": [
+      {"stage": "source", "status": "warn", "findings": 0},
+      {"stage": "dependency", "status": "pass", "findings": 0},
+      {"stage": "sbom", "status": "pass", "findings": 0},
+      {"stage": "build", "status": "pass", "findings": 0},
+      {"stage": "signing", "status": "pass", "findings": 0},
+      {"stage": "container", "status": "pass", "findings": 0}
+    ],
+    "image_digest_matches_pod_image_id": true,
+    "raw_output": "docs/evaluation/raw/phase3/live-demo-clean-rerun.txt"
+  },
+  "secret_gate": {
+    "policy_decision": "deny",
+    "source_status": "fail",
+    "source_findings": 1,
+    "raw_output": "docs/evaluation/raw/phase3/live-demo-secret-denial.txt"
+  },
+  "artifact_tamper": {
+    "verifier_status": "fail",
+    "rejection_reason": "artifact_size_mismatch",
+    "original_artifact_unchanged": true,
+    "raw_output": "docs/evaluation/raw/phase3/live-demo-artifact-tamper.txt"
+  },
+  "digest_mismatch": {
+    "decision": "deny",
+    "reason": "image_digest_not_approved",
+    "mode": "read-only dry run",
+    "raw_output": "docs/evaluation/raw/phase3/live-demo-digest-mismatch.txt"
+  },
+  "runtime": {
+    "runtime_evidence_recorded": true,
+    "release_trust": "untrusted",
+    "subsequent_admission": "denied runtime_image_untrusted",
+    "sensor_coverage": "not_assessed",
+    "raw_trigger": "docs/evaluation/raw/phase3/live-demo-runtime-trigger.txt",
+    "raw_response": "docs/evaluation/raw/phase3/live-demo-runtime-response.txt"
+  },
+  "immutability": {
+    "finalized_decision_update_rejected": true,
+    "transaction_rolled_back": true,
+    "raw_output": "docs/evaluation/raw/phase3/live-demo-immutability.txt"
+  },
+  "replay": {
+    "stages": 8,
+    "read_only": true,
+    "output_location": "../.securesphere-integration/demo-replay.json",
+    "raw_output": "docs/evaluation/raw/phase3/live-demo-replay-export.txt"
+  },
+  "isolation": {
+    "integration_compose_project": "securesphere-integration",
+    "existing_compose_project": "securesphere",
+    "existing_api_and_database_observed_healthy": true,
+    "existing_project_volumes_preserved": true,
+    "existing_project_resources_targeted": false
+  },
+  "limitations": [
+    "Runtime sensor_coverage remains not_assessed; one correlated event is not continuous sensor coverage.",
+    "The end-to-end release scenario uses a controlled local demo fixture, not arbitrary GitHub targets.",
+    "SecureSphere remains a local prototype, not production-grade PKI or authorization infrastructure."
+  ]
+}

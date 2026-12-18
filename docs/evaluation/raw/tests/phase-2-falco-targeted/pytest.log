@@ -1,0 +1,7 @@
+$ D:\Project\SecureSphere\.venv\Scripts\python.exe -m pytest backend/tests/test_runtime_rules.py backend/tests/test_runtime_verifier.py backend/tests/test_runtime_api.py backend/tests/test_runtime_database.py -q -p no:cacheprovider --basetemp D:\Project\SecureSphere\.verification\viva-tests-phase-2-falco-targeted --junitxml D:\Project\SecureSphere\SecureSphere\docs\evaluation\raw\tests\phase-2-falco-targeted\pytest.xml
+........................................................................ [ 90%]
+........                                                                 [100%]
+80 passed in 42.33s
+
+
+exit_code=0

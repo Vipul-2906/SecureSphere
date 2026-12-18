@@ -1,0 +1,143 @@
+[
+  {
+    "argv": [
+      "git",
+      "clone",
+      "--local",
+      "--no-hardlinks",
+      "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/vulnerable_image",
+      "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/vulnerable_image/4/baseline/checkout"
+    ],
+    "cwd": null,
+    "duration_seconds": 2.64084462000028,
+    "returncode": 0,
+    "started_at": "2026-12-07T15:28:19.377304+00:00",
+    "stderr_file": "command-000-stderr.txt",
+    "stdout_file": "command-000-stdout.txt"
+  },
+  {
+    "argv": [
+      "docker",
+      "run",
+      "--name",
+      "securesphere-evaluation-baseline-1fd981fcb6b74a0990e5e0ce4660735d",
+      "--pull=never",
+      "--network=none",
+      "--label",
+      "securesphere.evaluation=true",
+      "--label",
+      "securesphere.evaluation.owner=securesphere-evaluation",
+      "--read-only",
+      "--user",
+      "10001:10001",
+      "--cap-drop=ALL",
+      "--security-opt=no-new-privileges:true",
+      "--pids-limit=128",
+      "--memory=512m",
+      "--memory-swap=512m",
+      "--cpus=1",
+      "--log-driver=none",
+      "--tmpfs",
+      "/work:rw,nosuid,nodev,size=256m,mode=1777",
+      "--tmpfs",
+      "/out:rw,noexec,nosuid,nodev,size=128m,mode=1777",
+      "--tmpfs",
+      "/tmp:rw,noexec,nosuid,nodev,size=64m,mode=1777",
+      "--mount",
+      "type=bind,source=/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/vulnerable_image/4/baseline/checkout,target=/src,readonly",
+      "--env",
+      "HOME=/tmp",
+      "--env",
+      "PYTHONDONTWRITEBYTECODE=1",
+      "--entrypoint",
+      "python",
+      "sha256:4f2aebdbb0de43db096a190364fa54b1a4a9aa9d2bd6527a7731f4834ab98e16",
+      "-I",
+      "-c",
+      "\nfrom pathlib import Path\nimport json, os, shutil, subprocess, sys, tarfile, time\nshutil.copytree('/src', '/work/source', ignore=shutil.ignore_patterns('.git', '__pycache__'))\nos.chdir('/work/source')\nstarted=time.perf_counter()\nwith open('/tmp/profile.log','wb') as log:\n result=subprocess.run(['python','-I','/opt/securesphere-evaluation/build_profile.py'],\n  stdin=subprocess.DEVNULL,stdout=log,stderr=subprocess.STDOUT)\nPath('/tmp/profile-status.json').write_text(json.dumps({'returncode':result.returncode,\n 'profile_wall_seconds':time.perf_counter()-started}))\nwith tarfile.open(fileobj=sys.stdout.buffer,mode='w|') as out:\n for p in sorted(Path('/out').rglob('*')):\n  if p.is_file():out.add(p,arcname='artifacts/'+p.relative_to('/out').as_posix(),recursive=False)\n out.add('/tmp/profile.log',arcname='meta/profile.log',recursive=False)\n out.add('/tmp/profile-status.json',arcname='meta/profile-status.json',recursive=False)\n"
+    ],
+    "cwd": null,
+    "duration_seconds": 2.639013595000506,
+    "returncode": 0,
+    "started_at": "2026-12-07T15:28:22.068115+00:00",
+    "stderr_file": "command-001-stderr.txt",
+    "stdout_file": "command-001-stdout.bin"
+  },
+  {
+    "argv": [
+      "docker",
+      "image",
+      "tag",
+      "sha256:1fc5896634147d8cac12310309def8742b4d0d80a6d874ca74537bcacf979d7e",
+      "securesphere-evaluation-baseline-1fd981fcb6b74a0990e5e0ce4660735d:base"
+    ],
+    "cwd": null,
+    "duration_seconds": 0.09454804999950284,
+    "returncode": 0,
+    "started_at": "2026-12-07T15:28:25.418327+00:00",
+    "stderr_file": "command-002-stderr.txt",
+    "stdout_file": "command-002-stdout.txt"
+  },
+  {
+    "argv": [
+      "docker",
+      "build",
+      "--pull=false",
+      "--network=none",
+      "--no-cache",
+      "--provenance=false",
+      "--quiet",
+      "--tag",
+      "securesphere-evaluation-baseline-1fd981fcb6b74a0990e5e0ce4660735d:image",
+      "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/vulnerable_image/4/baseline/image-context"
+    ],
+    "cwd": null,
+    "duration_seconds": 1.8534885150002083,
+    "returncode": 0,
+    "started_at": "2026-12-07T15:28:25.583999+00:00",
+    "stderr_file": "command-003-stderr.txt",
+    "stdout_file": "command-003-stdout.txt"
+  },
+  {
+    "argv": [
+      "docker",
+      "rm",
+      "--force",
+      "securesphere-evaluation-baseline-1fd981fcb6b74a0990e5e0ce4660735d"
+    ],
+    "cwd": null,
+    "duration_seconds": 0.10476155300057144,
+    "returncode": 0,
+    "started_at": "2026-12-07T15:28:27.495931+00:00",
+    "stderr_file": "command-004-stderr.txt",
+    "stdout_file": "command-004-stdout.txt"
+  },
+  {
+    "argv": [
+      "docker",
+      "image",
+      "rm",
+      "securesphere-evaluation-baseline-1fd981fcb6b74a0990e5e0ce4660735d:image"
+    ],
+    "cwd": null,
+    "duration_seconds": 0.1195904079995671,
+    "returncode": 0,
+    "started_at": "2026-12-07T15:28:27.654009+00:00",
+    "stderr_file": "command-005-stderr.txt",
+    "stdout_file": "command-005-stdout.txt"
+  },
+  {
+    "argv": [
+      "docker",
+      "image",
+      "rm",
+      "securesphere-evaluation-baseline-1fd981fcb6b74a0990e5e0ce4660735d:base"
+    ],
+    "cwd": null,
+    "duration_seconds": 0.04479301699939242,
+    "returncode": 0,
+    "started_at": "2026-12-07T15:28:27.816976+00:00",
+    "stderr_file": "command-006-stderr.txt",
+    "stdout_file": "command-006-stdout.txt"
+  }
+]

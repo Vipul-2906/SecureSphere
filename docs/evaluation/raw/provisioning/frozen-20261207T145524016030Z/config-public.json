@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "work_root": "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation",
+  "network": "securesphere-evaluation",
+  "controller_user": "10001:0",
+  "builder_image": "sha256:4f2aebdbb0de43db096a190364fa54b1a4a9aa9d2bd6527a7731f4834ab98e16",
+  "runtime_image": "sha256:73ea0e057111f75b4760f8c55c455224bb0fc5cbaba6e956e8e3e2ce8c9b7460",
+  "vulnerable_runtime_image": "sha256:1fc5896634147d8cac12310309def8742b4d0d80a6d874ca74537bcacf979d7e",
+  "api_image": "sha256:9c7feb7ac1c8ecd2c678e3ba48d6038a9004258e3246ba5d89892fdf1c9527d8",
+  "scanner_image": "sha256:9c7feb7ac1c8ecd2c678e3ba48d6038a9004258e3246ba5d89892fdf1c9527d8",
+  "controller_image": "sha256:20bfd244e926253d3643796e0791ffc1b770e38de8ebbac98344ea55300ded6b",
+  "trivy_cache": "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/cache",
+  "private_key": "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/signing/cosign.key",
+  "public_key": "/run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/signing/cosign.pub",
+  "database_container": "securesphere-evaluation-db"
+}

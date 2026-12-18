@@ -1,0 +1,96 @@
+{
+  "caught_stage": "deployment",
+  "commit": "0ca92bb6d90a530f870698d20aa7021042bec6e6",
+  "detected": true,
+  "experiment_id": "final-phase1-20261207-v2",
+  "gate_decision": "deny",
+  "kind": "digest_mismatch",
+  "method": "securesphere",
+  "observed_at": "2026-12-07T15:37:19.963855+00:00",
+  "outcome": "security_detected",
+  "raw_record": "final-phase1-20261207-v2/digest_mismatch/4/securesphere/record.json",
+  "reason_codes": [
+    "deployment_authority_missing",
+    "failed_stage:deployment",
+    "image_digest_not_approved"
+  ],
+  "replicate": 4,
+  "run_id": "run-ec515527dd24",
+  "scenario": "digest_mismatch",
+  "scope": "real six-stage verification and database-backed admission policy; no Kubernetes request or runtime event",
+  "stage_timings": [
+    {
+      "duration_seconds": 0.973632645998805,
+      "stage": "input_validation"
+    },
+    {
+      "duration_seconds": 3.1267158500013466,
+      "stage": "source"
+    },
+    {
+      "duration_seconds": 0.10420730999976513,
+      "stage": "policy"
+    },
+    {
+      "duration_seconds": 1.2742176880001352,
+      "stage": "dependency"
+    },
+    {
+      "duration_seconds": 0.10934586400071566,
+      "stage": "policy"
+    },
+    {
+      "duration_seconds": 1.6143892330001108,
+      "stage": "sbom"
+    },
+    {
+      "duration_seconds": 0.10566179000124976,
+      "stage": "policy"
+    },
+    {
+      "duration_seconds": 0.545746504998533,
+      "stage": "input_validation"
+    },
+    {
+      "duration_seconds": 3.1039245249994565,
+      "stage": "build"
+    },
+    {
+      "duration_seconds": 1.1072055679996993,
+      "stage": "input_validation"
+    },
+    {
+      "duration_seconds": 0.15518214400071884,
+      "stage": "policy"
+    },
+    {
+      "duration_seconds": 1.4454570119996788,
+      "stage": "signing"
+    },
+    {
+      "duration_seconds": 1.0462783650000347,
+      "stage": "input_validation"
+    },
+    {
+      "duration_seconds": 0.15629871000055573,
+      "stage": "policy"
+    },
+    {
+      "duration_seconds": 81.71874356300032,
+      "stage": "container"
+    },
+    {
+      "duration_seconds": 0.8497570020008425,
+      "stage": "input_validation"
+    },
+    {
+      "duration_seconds": 0.149820180999086,
+      "stage": "policy"
+    },
+    {
+      "duration_seconds": 0.3182050750001508,
+      "stage": "deployment"
+    }
+  ],
+  "total_seconds": 98.38502807899931
+}

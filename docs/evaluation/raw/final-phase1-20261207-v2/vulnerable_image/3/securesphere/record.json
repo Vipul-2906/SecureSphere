@@ -1,0 +1,92 @@
+{
+  "caught_stage": "container",
+  "commit": "e93b00da3f99f5ad0447bc2fd46c4ca083fee98e",
+  "detected": true,
+  "experiment_id": "final-phase1-20261207-v2",
+  "gate_decision": "deny",
+  "kind": "vulnerable_image",
+  "method": "securesphere",
+  "observed_at": "2026-12-07T15:26:33.277285+00:00",
+  "outcome": "security_detected",
+  "raw_record": "final-phase1-20261207-v2/vulnerable_image/3/securesphere/record.json",
+  "reason_codes": [
+    "container_severity:CRITICAL",
+    "container_severity:HIGH",
+    "failed_stage:container"
+  ],
+  "replicate": 3,
+  "run_id": "run-dc46a3ab5135",
+  "scenario": "vulnerable_image",
+  "scope": "real six-stage verification and database-backed admission policy; no Kubernetes request or runtime event",
+  "stage_timings": [
+    {
+      "duration_seconds": 0.9555822250003985,
+      "stage": "input_validation"
+    },
+    {
+      "duration_seconds": 3.4732151179996436,
+      "stage": "source"
+    },
+    {
+      "duration_seconds": 0.1612079120004637,
+      "stage": "policy"
+    },
+    {
+      "duration_seconds": 1.527623453999695,
+      "stage": "dependency"
+    },
+    {
+      "duration_seconds": 0.1301402839999355,
+      "stage": "policy"
+    },
+    {
+      "duration_seconds": 1.885655042999133,
+      "stage": "sbom"
+    },
+    {
+      "duration_seconds": 0.16083490799974243,
+      "stage": "policy"
+    },
+    {
+      "duration_seconds": 0.9041597029990953,
+      "stage": "input_validation"
+    },
+    {
+      "duration_seconds": 3.6952834490002715,
+      "stage": "build"
+    },
+    {
+      "duration_seconds": 0.9133230319985159,
+      "stage": "input_validation"
+    },
+    {
+      "duration_seconds": 0.13278060800075764,
+      "stage": "policy"
+    },
+    {
+      "duration_seconds": 1.4466677929995058,
+      "stage": "signing"
+    },
+    {
+      "duration_seconds": 0.8531953420006175,
+      "stage": "input_validation"
+    },
+    {
+      "duration_seconds": 0.13768367499869782,
+      "stage": "policy"
+    },
+    {
+      "duration_seconds": 91.18939372899877,
+      "stage": "container"
+    },
+    {
+      "duration_seconds": 0.9159966609986441,
+      "stage": "input_validation"
+    },
+    {
+      "duration_seconds": 0.16549513999962073,
+      "stage": "policy"
+    }
+  ],
+  "total_seconds": 109.16471680599898
+}

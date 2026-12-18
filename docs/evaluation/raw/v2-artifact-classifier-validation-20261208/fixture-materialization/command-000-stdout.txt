@@ -1,0 +1,1 @@
+Initialized empty Git repository in /run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/v2-artifact-classifier-validation-20261208/fixtures/tampered_artifact/.git/

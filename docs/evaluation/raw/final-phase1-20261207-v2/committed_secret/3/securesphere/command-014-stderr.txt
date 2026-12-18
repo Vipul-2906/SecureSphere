@@ -1,0 +1,3 @@
+3:15PM INF 1 commits scanned.
+3:15PM INF scanned ~2167 bytes (2.17 KB) in 673ms
+3:15PM WRN leaks found: 1

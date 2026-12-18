@@ -1,0 +1,54 @@
+{
+  "deployment_executed": false,
+  "dry_run": false,
+  "evidence": {
+    "checked_at": "2026-12-07T15:45:45.560090+00:00",
+    "details": {
+      "deployment_authorized": true,
+      "dry_run": false,
+      "image": "localhost:15010/securesphere/evaluation@sha256:b0702a34b97cbaf631edd452f741f5433b0024f6ef12c79d81f7e9cecb614d1b",
+      "image_digest": "sha256:b0702a34b97cbaf631edd452f741f5433b0024f6ef12c79d81f7e9cecb614d1b",
+      "namespace": "securesphere-evaluation",
+      "reasons": [],
+      "request": {
+        "controlled_digest_mutation": false,
+        "evaluation": true,
+        "method": "policy_preflight"
+      },
+      "verification_decision_id": "0bf3a97c-ab66-4ecc-8e52-54df9977232d"
+    },
+    "evidence_id": "deployment-3181644017ed",
+    "findings_count": 0,
+    "pipeline_run_id": "run-93d35f8194c9",
+    "stage": "deployment",
+    "status": "pass",
+    "summary": "Deployment digest approved.",
+    "tool_name": "securesphere-admission"
+  },
+  "persisted": true,
+  "pipeline_run_id": "run-93d35f8194c9",
+  "policy_decision": "allow",
+  "policy_decision_id": "1d096a9e-b0c7-4e70-a517-0ec8875aab02",
+  "policy_evaluation": {
+    "checked_at": "2026-12-07T15:45:45.850880+00:00",
+    "decision": "allow",
+    "evidence_ids": [
+      "source-66d505c98b4d",
+      "dependency-5765ff8bd3f5",
+      "sbom-0fd37a75b844",
+      "build-da4ec31a608a",
+      "signing-4e2f0c41c88e",
+      "container-10ca4745b8d7",
+      "deployment-3181644017ed"
+    ],
+    "input_sha256": "63949ae393fe107d31dc9f3cde07c2bfb2172c208d278e406ea4f53e0907d7ee",
+    "opa_version": "1.23.0",
+    "policy_id": "securesphere-deployment-gate",
+    "policy_scope": "deployment-admission",
+    "policy_sha256": "4bccedeeb51c72e7df241430db823eb61a3cf4f9c5866ecf780aff39a46454ab",
+    "policy_version": "1.1.0",
+    "reasons": [],
+    "stage": "deployment"
+  },
+  "scope": "exact-image-admission"
+}

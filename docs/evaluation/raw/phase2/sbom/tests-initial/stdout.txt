@@ -1,0 +1,33 @@
+....................F................................................... [ 58%]
+....................................................                     [100%]
+================================== FAILURES ===================================
+_ test_dual_output_rejects_missing_or_malformed_spdx[<lambda>-configured lockfile] _
+
+tmp_path = WindowsPath('C:/Users/vipul/AppData/Local/Temp/pytest-of-vipul/pytest-20/test_dual_output_rejects_missi6')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x0000028A71F72930>
+change = <function <lambda> at 0x0000028A71DF2980>
+match = 'configured lockfile'
+
+    @pytest.mark.parametrize("change,match", [
+        (lambda bom: None, "non-empty SPDX"),
+        (lambda bom: [], "unexpected SPDX"),
+        (lambda bom: {**bom, "spdxVersion": "SPDX-2.2"}, "header"),
+        (lambda bom: {**bom, "dataLicense": "unknown"}, "header"),
+        (lambda bom: {**bom, "creationInfo": {}}, "creation"),
+        (lambda bom: {**bom, "packages": {}}, "list"),
+        (lambda bom: {**bom, "files": []}, "configured lockfile"),
+        (lambda bom: {**bom, "relationships": []}, "link"),
+    ])
+    def test_dual_output_rejects_missing_or_malformed_spdx(tmp_path, monkeypatch, change, match):
+        lockfile, bom = _fixture_files(tmp_path)
+        _install_fake_syft(monkeypatch, bom, change)
+>       with pytest.raises(sbom_verifier.SBOMVerificationError, match=match):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: Regex pattern did not match.
+E         Expected regex: 'configured lockfile'
+E         Actual message: 'The SPDX document contains an invalid relationship.'
+
+tests\test_sbom_verifier.py:387: AssertionError
+=========================== short test summary info ===========================
+FAILED tests\test_sbom_verifier.py::test_dual_output_rejects_missing_or_malformed_spdx[<lambda>-configured lockfile]
+1 failed, 123 passed in 4.33s

@@ -1,0 +1,39 @@
+{$SECURESPHERE_HOSTNAME} {
+    header {
+        Strict-Transport-Security "max-age=31536000"
+        X-Content-Type-Options nosniff
+        Referrer-Policy no-referrer
+    }
+
+    @worker {
+        path /_workers/*
+        remote_ip {$SECURESPHERE_WORKER_CIDR}
+    }
+    route {
+        handle @worker {
+            request_body {
+                max_size 9MB
+            }
+            reverse_proxy api:8000 {
+                header_up -X-SecureSphere-Ingress
+            }
+        }
+        handle /_workers/* {
+            respond 404
+        }
+        handle {
+            request_body {
+                max_size 64KB
+            }
+            reverse_proxy identity:4180 {
+                header_up -Authorization
+                header_up -X-Forwarded-Uri
+                header_up -X-Forwarded-User
+                header_up -X-Forwarded-Email
+                header_up -X-Forwarded-Groups
+                header_up -X-Forwarded-Preferred-Username
+                header_up X-SecureSphere-Ingress {$SECURESPHERE_INGRESS_SECRET}
+            }
+        }
+    }
+}

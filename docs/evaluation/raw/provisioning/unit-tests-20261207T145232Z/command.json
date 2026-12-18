@@ -1,0 +1,16 @@
+{
+  "command": [
+    "D:/Project/SecureSphere/.venv/Scripts/python.exe",
+    "-m",
+    "pytest",
+    "backend/tests/test_evaluation_provision.py",
+    "-q",
+    "-p",
+    "no:cacheprovider",
+    "--basetemp",
+    "D:/Project/SecureSphere/.verification/provision-unit-final",
+    "--junitxml=docs\\evaluation\\raw\\provisioning\\unit-tests-20261207T145232Z\\results.xml"
+  ],
+  "returncode": 0,
+  "elapsed_seconds": 1.2763553000004322
+}

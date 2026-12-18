@@ -1,0 +1,8 @@
+scenario,n,mean,min,max,sample_stddev,interpretation
+committed_secret,5,-3.4431363049992796,-4.828876300998672,-2.5654518859992095,0.8563096950646744,elapsed difference; early blocking includes avoided later work
+vulnerable_dependency,5,-1.4482026107994899,-5.866789338000672,1.7891040619997511,2.7784077779064495,elapsed difference; early blocking includes avoided later work
+unpinned_requirements,5,-7.905025602199748,-8.314061212000524,-7.101532679000229,0.4692565918551765,elapsed difference; early blocking includes avoided later work
+tampered_artifact,5,6.587629704400024,5.633735023999179,9.079360647001522,1.4073462649457074,elapsed difference; early blocking includes avoided later work
+vulnerable_image,5,105.42608925580025,97.41360493700085,114.73279492000074,7.4903519139609065,elapsed difference; early blocking includes avoided later work
+digest_mismatch,5,94.25182216100002,83.34849434200078,122.93623542999921,16.257704532861663,elapsed difference; early blocking includes avoided later work
+clean,5,144.6788821742004,100.06606857899897,169.93220652200034,26.48108492174678,elapsed difference; early blocking includes avoided later work

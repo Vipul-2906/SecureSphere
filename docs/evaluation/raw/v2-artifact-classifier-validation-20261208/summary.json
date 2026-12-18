@@ -1,0 +1,151 @@
+{
+  "paired_clean_overhead": null,
+  "scenario_latency": [
+    {
+      "max": 10.976361809000082,
+      "mean": 9.474778025198612,
+      "method": "baseline",
+      "min": 8.804775339998741,
+      "n": 5,
+      "scenario": "tampered_artifact",
+      "stddev": 0.867054512473496
+    },
+    {
+      "max": 20.37176554799953,
+      "mean": 17.778177395800594,
+      "method": "securesphere",
+      "min": 16.46493460500278,
+      "n": 5,
+      "scenario": "tampered_artifact",
+      "stddev": 1.5162200247883877
+    }
+  ],
+  "stage_latency": [
+    {
+      "max": 2.979564837001817,
+      "mean": 2.423980442600441,
+      "method": "baseline",
+      "min": 2.2225829560011334,
+      "n": 5,
+      "stage": "build_profile",
+      "stddev": 0.3132854118444229
+    },
+    {
+      "max": 4.417894914997305,
+      "mean": 4.109168135798972,
+      "method": "baseline",
+      "min": 3.911054031999811,
+      "n": 5,
+      "stage": "checkout",
+      "stddev": 0.22493387233416626
+    },
+    {
+      "max": 0.4517293550015893,
+      "mean": 0.40502055000033577,
+      "method": "baseline",
+      "min": 0.38078890800170484,
+      "n": 5,
+      "stage": "cleanup",
+      "stddev": 0.027780526260250828
+    },
+    {
+      "max": 1.9534431069987477,
+      "mean": 1.4895751118012412,
+      "method": "baseline",
+      "min": 1.3097231570027361,
+      "n": 5,
+      "stage": "container_build",
+      "stddev": 0.2670362046836382
+    },
+    {
+      "max": 0.8249820000019099,
+      "mean": 0.7840195110002242,
+      "method": "baseline",
+      "min": 0.7488252010007272,
+      "n": 5,
+      "stage": "profile_detail:build",
+      "stddev": 0.03342043238019337
+    },
+    {
+      "max": 0.9924029739995603,
+      "mean": 0.7554224097999395,
+      "method": "baseline",
+      "min": 0.6731990429980215,
+      "n": 5,
+      "stage": "profile_detail:install",
+      "stddev": 0.13544495893177672
+    },
+    {
+      "max": 0.1257043160003377,
+      "mean": 0.11272509480040753,
+      "method": "baseline",
+      "min": 0.1046760049976001,
+      "n": 5,
+      "stage": "profile_detail:test",
+      "stddev": 0.008203876109105638
+    },
+    {
+      "max": 3.775373074997333,
+      "mean": 3.4380603715995677,
+      "method": "securesphere",
+      "min": 3.17513328700079,
+      "n": 5,
+      "stage": "build",
+      "stddev": 0.25957366275914895
+    },
+    {
+      "max": 2.1159185969991086,
+      "mean": 1.7374936571992294,
+      "method": "securesphere",
+      "min": 1.4033826339982625,
+      "n": 5,
+      "stage": "dependency",
+      "stddev": 0.29631894008749804
+    },
+    {
+      "max": 1.1462441849980678,
+      "mean": 0.9675911356494907,
+      "method": "securesphere",
+      "min": 0.7943195900006685,
+      "n": 20,
+      "stage": "input_validation",
+      "stddev": 0.08955537646865425
+    },
+    {
+      "max": 0.2699436439979763,
+      "mean": 0.16364244346623308,
+      "method": "securesphere",
+      "min": 0.12818243699803133,
+      "n": 30,
+      "stage": "policy",
+      "stddev": 0.03062936647966399
+    },
+    {
+      "max": 3.083763391001412,
+      "mean": 2.022449962999963,
+      "method": "securesphere",
+      "min": 1.5632203050008684,
+      "n": 5,
+      "stage": "sbom",
+      "stddev": 0.6267451177349862
+    },
+    {
+      "max": 2.230151008003304,
+      "mean": 1.7081443644012324,
+      "method": "securesphere",
+      "min": 1.5142295400000876,
+      "n": 5,
+      "stage": "signing",
+      "stddev": 0.29464414283282586
+    },
+    {
+      "max": 3.949855432001641,
+      "mean": 3.5003961170004914,
+      "method": "securesphere",
+      "min": 3.3239247479978076,
+      "n": 5,
+      "stage": "source",
+      "stddev": 0.25583901363905515
+    }
+  ]
+}

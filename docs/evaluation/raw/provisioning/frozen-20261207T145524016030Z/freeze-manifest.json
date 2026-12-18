@@ -1,0 +1,21 @@
+{
+  "frozen_at_utc": "2026-12-07T14:55:30.450240+00:00",
+  "config_sha256": "5a9b3a51986a774cc8602642483004a59548bd22dde4a8cc3ab5f709aceb6a6a",
+  "trivy_database_sha256": "d4d40a3e103d8f169f314683b5fbf7f550ce00afa0826e98d213fc92827ea9dc",
+  "cosign_public_key_sha256": "ec54dca68780d69a8b43458c9951cd4ea8acbb45b5757f90262275eae4df87d8",
+  "seed": {
+    "component": "Django",
+    "version": "2.2",
+    "method": "actual wheel contents copied into otherwise-clean runtime; no vulnerable code executed"
+  },
+  "runtime_precheck": "docs\\evaluation\\raw\\provisioning\\runtime-scan-20261207T145202660262Z\\summary.json",
+  "image_ids": {
+    "builder_image": "sha256:4f2aebdbb0de43db096a190364fa54b1a4a9aa9d2bd6527a7731f4834ab98e16",
+    "runtime_image": "sha256:73ea0e057111f75b4760f8c55c455224bb0fc5cbaba6e956e8e3e2ce8c9b7460",
+    "vulnerable_runtime_image": "sha256:1fc5896634147d8cac12310309def8742b4d0d80a6d874ca74537bcacf979d7e",
+    "api_image": "sha256:9c7feb7ac1c8ecd2c678e3ba48d6038a9004258e3246ba5d89892fdf1c9527d8",
+    "scanner_image": "sha256:9c7feb7ac1c8ecd2c678e3ba48d6038a9004258e3246ba5d89892fdf1c9527d8",
+    "controller_image": "sha256:20bfd244e926253d3643796e0791ffc1b770e38de8ebbac98344ea55300ded6b"
+  },
+  "private_material_exported": false
+}

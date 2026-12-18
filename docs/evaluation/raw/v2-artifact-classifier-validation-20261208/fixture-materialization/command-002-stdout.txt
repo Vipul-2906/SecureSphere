@@ -1,0 +1,8 @@
+[main (root-commit) b51667c] Synthetic evaluation fixture: tampered_artifact
+ 6 files changed, 74 insertions(+)
+ create mode 100644 .gitignore
+ create mode 100644 evaluation_fixture/__init__.py
+ create mode 100644 evaluation_fixture/__main__.py
+ create mode 100644 pyproject.toml
+ create mode 100644 requirements.txt
+ create mode 100644 tests/test_fixture.py

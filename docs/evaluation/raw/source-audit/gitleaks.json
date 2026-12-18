@@ -1,0 +1,22 @@
+[
+ {
+  "RuleID": "generic-api-key",
+  "Description": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+  "StartLine": 16,
+  "EndLine": 16,
+  "StartColumn": 44,
+  "EndColumn": 132,
+  "Match": "seeded-secret.env.in\": \"REDACTED\"",
+  "Secret": "REDACTED",
+  "File": "docs/evaluation/raw/fixtures/fixture-validation.json",
+  "SymlinkFile": "",
+  "Commit": "618ed6fdf2df39b1385f609999d71c485ff66789",
+  "Entropy": 3.8139637,
+  "Author": "Leena Kaushik",
+  "Email": "leenakaushikncc@gmail.com",
+  "Date": "2026-12-07T09:56:02Z",
+  "Message": "Add controlled evaluation fixtures and comparison protocol",
+  "Tags": [],
+  "Fingerprint": "618ed6fdf2df39b1385f609999d71c485ff66789:docs/evaluation/raw/fixtures/fixture-validation.json:generic-api-key:16"
+ }
+]

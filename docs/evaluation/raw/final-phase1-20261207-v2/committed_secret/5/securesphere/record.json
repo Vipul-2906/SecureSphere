@@ -1,0 +1,58 @@
+{
+  "caught_stage": "source",
+  "commit": "1ab1c63bf0557f551859fba93afb3a21eebdb04c",
+  "detected": true,
+  "experiment_id": "final-phase1-20261207-v2",
+  "gate_decision": "deny",
+  "kind": "committed_secret",
+  "method": "securesphere",
+  "observed_at": "2026-12-07T15:15:55.186703+00:00",
+  "outcome": "security_detected",
+  "raw_record": "final-phase1-20261207-v2/committed_secret/5/securesphere/record.json",
+  "reason_codes": [
+    "artifact_signatures_not_verified",
+    "failed_stage:build",
+    "failed_stage:container",
+    "failed_stage:signing",
+    "failed_stage:source",
+    "image_artifact_binding_missing",
+    "invalid_container_counts",
+    "missing_evidence:dependency",
+    "missing_evidence:sbom"
+  ],
+  "replicate": 5,
+  "run_id": "run-7c1d552cf31c",
+  "scenario": "committed_secret",
+  "scope": "real six-stage verification and database-backed admission policy; no Kubernetes request or runtime event",
+  "stage_timings": [
+    {
+      "duration_seconds": 0.9137687829988863,
+      "stage": "input_validation"
+    },
+    {
+      "duration_seconds": 3.5635136620003323,
+      "stage": "source"
+    },
+    {
+      "duration_seconds": 0.14087764999931096,
+      "stage": "policy"
+    },
+    {
+      "duration_seconds": 0.9290548469998612,
+      "stage": "input_validation"
+    },
+    {
+      "duration_seconds": 0.1593634889995883,
+      "stage": "policy"
+    },
+    {
+      "duration_seconds": 0.12881809400096245,
+      "stage": "policy"
+    },
+    {
+      "duration_seconds": 0.14756185299847857,
+      "stage": "policy"
+    }
+  ],
+  "total_seconds": 6.240596406001714
+}

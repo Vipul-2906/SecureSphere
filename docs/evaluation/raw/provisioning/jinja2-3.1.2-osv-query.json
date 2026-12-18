@@ -1,0 +1,32 @@
+{
+  "method": "POST",
+  "url": "https://api.osv.dev/v1/query",
+  "query": {
+    "package": {
+      "name": "Jinja2",
+      "ecosystem": "PyPI"
+    },
+    "version": "3.1.2"
+  },
+  "status": 200,
+  "elapsed_seconds": 0.8315285999997286,
+  "advisory_ids": [
+    "GHSA-cpwx-vrp4-4pq7",
+    "GHSA-gmj6-6f8f-6699",
+    "GHSA-h5c8-rqwp-cp95",
+    "GHSA-h75v-3vvj-5mfj",
+    "GHSA-q2x7-8rv6-6q7h",
+    "PYSEC-2026-1471",
+    "PYSEC-2026-1472",
+    "PYSEC-2026-1473",
+    "PYSEC-2026-1474",
+    "PYSEC-2026-1475"
+  ],
+  "cve_aliases": [
+    "CVE-2024-22195",
+    "CVE-2024-34064",
+    "CVE-2024-56201",
+    "CVE-2024-56326",
+    "CVE-2025-27516"
+  ]
+}

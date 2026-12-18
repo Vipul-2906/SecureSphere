@@ -1,0 +1,1 @@
+Initialized empty Git repository in /run/desktop/mnt/host/d/Project/SecureSphere/.securesphere-evaluation/experiments/final-phase1-20261207-v2/fixtures/clean/.git/

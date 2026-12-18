@@ -1,0 +1,4 @@
+PASS | exact-digest admission denied a changed SHA-256 reference
+Decision: deny
+Reason codes: deployment_authority_missing, failed_stage:deployment, image_digest_not_approved
+Mode: read-only dry run; no image was asserted to exist and no workload was created.

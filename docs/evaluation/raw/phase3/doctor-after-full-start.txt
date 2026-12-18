@@ -1,0 +1,35 @@
+{
+  "profile": "delivery",
+  "docker": true,
+  "api": {
+    "service": "SecureSphere API",
+    "status": "ok",
+    "version": "1.0.0"
+  },
+  "worker": {
+    "status": "ok",
+    "service": "trusted-runner",
+    "verification_stages": 6,
+    "busy": false,
+    "assessment_worker": "ready"
+  },
+  "assessments": {
+    "available": true,
+    "worker_status": "ready",
+    "private_repositories": false,
+    "limits": {
+      "queue_limit": 10,
+      "snapshot_mib": 256
+    },
+    "checks": [
+      "secrets",
+      "dependencies",
+      "sbom",
+      "configuration",
+      "static_analysis"
+    ],
+    "scope": "repository_snapshot",
+    "release_authorization": false
+  },
+  "workspace": "http://127.0.0.1:18000/scan/"
+}

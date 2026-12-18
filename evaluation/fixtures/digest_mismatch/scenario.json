@@ -1,0 +1,5 @@
+{
+  "mutation": "digest_mismatch",
+  "boundary": "admission request after a real clean gated release",
+  "scope": "present a different explicit sha256 image manifest digest; do not change stored evidence or policy"
+}

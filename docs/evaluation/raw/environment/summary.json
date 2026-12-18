@@ -1,0 +1,65 @@
+{
+  "observed_at_utc": "2026-12-07T09:42:09.112872+00:00",
+  "read_only": true,
+  "commands": {
+    "python": {
+      "returncode": 0,
+      "raw_file": "docs\\evaluation\\raw\\environment\\python.json"
+    },
+    "host_opa": {
+      "returncode": 0,
+      "raw_file": "docs\\evaluation\\raw\\environment\\host_opa.json"
+    },
+    "host_cosign": {
+      "returncode": 0,
+      "raw_file": "docs\\evaluation\\raw\\environment\\host_cosign.json"
+    },
+    "host_kind": {
+      "returncode": 0,
+      "raw_file": "docs\\evaluation\\raw\\environment\\host_kind.json"
+    },
+    "git": {
+      "returncode": 0,
+      "raw_file": "docs\\evaluation\\raw\\environment\\git.json"
+    },
+    "docker_version": {
+      "returncode": 1,
+      "raw_file": "docs\\evaluation\\raw\\environment\\docker_version.json"
+    },
+    "docker_daemon": {
+      "returncode": 1,
+      "raw_file": "docs\\evaluation\\raw\\environment\\docker_daemon.json"
+    },
+    "docker_compose": {
+      "returncode": 0,
+      "raw_file": "docs\\evaluation\\raw\\environment\\docker_compose.json"
+    },
+    "docker_containers": {
+      "returncode": 1,
+      "raw_file": "docs\\evaluation\\raw\\environment\\docker_containers.json"
+    },
+    "docker_images": {
+      "returncode": 1,
+      "raw_file": "docs\\evaluation\\raw\\environment\\docker_images.json"
+    }
+  },
+  "network": {
+    "github": {
+      "url": "https://api.github.com/repos/OWASP/NodeGoat",
+      "status": 200,
+      "elapsed_seconds": 0.71313310000005,
+      "bytes": 6301,
+      "body_sha256": "504bdad410da9c67c860aea575f96090dd693982ff9d8d0a4845985fcae07ef8",
+      "content_type": "application/json; charset=utf-8"
+    },
+    "osv": {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-23hp-3jrh-7fpw",
+      "status": 200,
+      "elapsed_seconds": 0.5722155000003113,
+      "bytes": 4670,
+      "body_sha256": "b1cc321d8d179a5aad1b1ffed64f1f34ce3bae420ff7817ebb6ac8f46cd548a9",
+      "content_type": "application/json"
+    }
+  },
+  "tool_version_limitation": "Only host tool versions were executed. Cached container image inspection is metadata-only; image tool binaries were not executed because this audit must not start or exec any container."
+}

@@ -1,0 +1,12 @@
+{
+  "argv": [
+    "D:/Project/SecureSphere/.verification/evaluation-plots/Scripts/python.exe",
+    "evaluation/plot_results.py"
+  ],
+  "cwd": "D:\\Project\\SecureSphere\\SecureSphere",
+  "started_at_utc": "2026-12-08T08:20:04.250506+00:00",
+  "elapsed_seconds": 3.4803217000007862,
+  "returncode": 0,
+  "stdout": "{\"charts\": \"D:\\\\Project\\\\SecureSphere\\\\SecureSphere\\\\evaluation\\\\charts\", \"provenance\": \"D:\\\\Project\\\\SecureSphere\\\\SecureSphere\\\\docs\\\\evaluation\\\\raw\\\\final-phase1-20261207-v2\\\\plot-provenance.json\", \"paired_clean_controls\": 5}\n",
+  "stderr": ""
+}

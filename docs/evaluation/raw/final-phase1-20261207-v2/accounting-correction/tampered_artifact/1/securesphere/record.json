@@ -1,0 +1,97 @@
+{
+  "caught_stage": "signing",
+  "classification_correction": {
+    "native_rejection_reason": "artifact_size_mismatch",
+    "original_caught_stage": "",
+    "original_detected": null,
+    "original_outcome": "operational_error",
+    "reason": "Native size/digest binding rejection was not recognized by the former evaluator classifier."
+  },
+  "classification_revision": "artifact-integrity-accounting-v1",
+  "commit": "e216e649e16300acdedb8a6724ed10a6fa61eaee",
+  "detected": true,
+  "experiment_id": "final-phase1-20261207-v2",
+  "gate_decision": "deny",
+  "kind": "tampered_artifact",
+  "method": "securesphere",
+  "observed_at": "2026-12-07T15:18:38.502837+00:00",
+  "original_record": "final-phase1-20261207-v2/tampered_artifact/1/securesphere/record.json",
+  "original_record_sha256": "69c6e4b6dc8dc4f315e97cb90bb6e7dec7dabd417fe7a84a0b851b8aef0cf6a8",
+  "outcome": "security_detected",
+  "raw_record": "final-phase1-20261207-v2/accounting-correction/tampered_artifact/1/securesphere/record.json",
+  "reason_codes": [
+    "artifact_signatures_not_verified",
+    "artifact_size_mismatch",
+    "failed_stage:container",
+    "failed_stage:signing",
+    "image_artifact_binding_missing",
+    "invalid_container_counts"
+  ],
+  "replicate": 1,
+  "run_id": "run-65f7345667a6",
+  "scenario": "tampered_artifact",
+  "scope": "real six-stage verification and database-backed admission policy; no Kubernetes request or runtime event",
+  "stage_timings": [
+    {
+      "duration_seconds": 0.9282510779994482,
+      "stage": "input_validation"
+    },
+    {
+      "duration_seconds": 3.3664671700007602,
+      "stage": "source"
+    },
+    {
+      "duration_seconds": 0.15064212099969154,
+      "stage": "policy"
+    },
+    {
+      "duration_seconds": 2.0290331249998417,
+      "stage": "dependency"
+    },
+    {
+      "duration_seconds": 0.17257890200016845,
+      "stage": "policy"
+    },
+    {
+      "duration_seconds": 2.2104914920000738,
+      "stage": "sbom"
+    },
+    {
+      "duration_seconds": 0.14658439300001191,
+      "stage": "policy"
+    },
+    {
+      "duration_seconds": 0.9096627859998989,
+      "stage": "input_validation"
+    },
+    {
+      "duration_seconds": 3.5357033729997056,
+      "stage": "build"
+    },
+    {
+      "duration_seconds": 0.9540826369993738,
+      "stage": "input_validation"
+    },
+    {
+      "duration_seconds": 0.15734140399945318,
+      "stage": "policy"
+    },
+    {
+      "duration_seconds": 1.6934956860004604,
+      "stage": "signing"
+    },
+    {
+      "duration_seconds": 0.9745737230005034,
+      "stage": "input_validation"
+    },
+    {
+      "duration_seconds": 0.1377041370014922,
+      "stage": "policy"
+    },
+    {
+      "duration_seconds": 0.13840084999901592,
+      "stage": "policy"
+    }
+  ],
+  "total_seconds": 17.990089590000935
+}

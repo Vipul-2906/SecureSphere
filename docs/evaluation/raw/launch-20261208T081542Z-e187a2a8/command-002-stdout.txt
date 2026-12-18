@@ -1,0 +1,21 @@
+{"experiment_id": "v2-artifact-classifier-validation-20261208", "scenario": "tampered_artifact", "replicate": 1, "method": "baseline", "status": "running"}
+{"scenario": "tampered_artifact", "replicate": 1, "method": "baseline", "outcome": "completed", "detected": false, "caught_stage": "", "gate_decision": "not_configured", "total_seconds": 10.976361809000082}
+{"experiment_id": "v2-artifact-classifier-validation-20261208", "scenario": "tampered_artifact", "replicate": 1, "method": "securesphere", "status": "running"}
+{"scenario": "tampered_artifact", "replicate": 1, "method": "securesphere", "outcome": "security_detected", "detected": true, "caught_stage": "signing", "gate_decision": "deny", "total_seconds": 20.37176554799953}
+{"experiment_id": "v2-artifact-classifier-validation-20261208", "scenario": "tampered_artifact", "replicate": 2, "method": "securesphere", "status": "running"}
+{"scenario": "tampered_artifact", "replicate": 2, "method": "securesphere", "outcome": "security_detected", "detected": true, "caught_stage": "signing", "gate_decision": "deny", "total_seconds": 17.710051697999006}
+{"experiment_id": "v2-artifact-classifier-validation-20261208", "scenario": "tampered_artifact", "replicate": 2, "method": "baseline", "status": "running"}
+{"scenario": "tampered_artifact", "replicate": 2, "method": "baseline", "outcome": "completed", "detected": false, "caught_stage": "", "gate_decision": "not_configured", "total_seconds": 9.146414523998828}
+{"experiment_id": "v2-artifact-classifier-validation-20261208", "scenario": "tampered_artifact", "replicate": 3, "method": "baseline", "status": "running"}
+{"scenario": "tampered_artifact", "replicate": 3, "method": "baseline", "outcome": "completed", "detected": false, "caught_stage": "", "gate_decision": "not_configured", "total_seconds": 9.408964931997616}
+{"experiment_id": "v2-artifact-classifier-validation-20261208", "scenario": "tampered_artifact", "replicate": 3, "method": "securesphere", "status": "running"}
+{"scenario": "tampered_artifact", "replicate": 3, "method": "securesphere", "outcome": "security_detected", "detected": true, "caught_stage": "signing", "gate_decision": "deny", "total_seconds": 17.222103332998813}
+{"experiment_id": "v2-artifact-classifier-validation-20261208", "scenario": "tampered_artifact", "replicate": 4, "method": "securesphere", "status": "running"}
+{"scenario": "tampered_artifact", "replicate": 4, "method": "securesphere", "outcome": "security_detected", "detected": true, "caught_stage": "signing", "gate_decision": "deny", "total_seconds": 16.46493460500278}
+{"experiment_id": "v2-artifact-classifier-validation-20261208", "scenario": "tampered_artifact", "replicate": 4, "method": "baseline", "status": "running"}
+{"scenario": "tampered_artifact", "replicate": 4, "method": "baseline", "outcome": "completed", "detected": false, "caught_stage": "", "gate_decision": "not_configured", "total_seconds": 8.804775339998741}
+{"experiment_id": "v2-artifact-classifier-validation-20261208", "scenario": "tampered_artifact", "replicate": 5, "method": "baseline", "status": "running"}
+{"scenario": "tampered_artifact", "replicate": 5, "method": "baseline", "outcome": "completed", "detected": false, "caught_stage": "", "gate_decision": "not_configured", "total_seconds": 9.03737352099779}
+{"experiment_id": "v2-artifact-classifier-validation-20261208", "scenario": "tampered_artifact", "replicate": 5, "method": "securesphere", "status": "running"}
+{"scenario": "tampered_artifact", "replicate": 5, "method": "securesphere", "outcome": "security_detected", "detected": true, "caught_stage": "signing", "gate_decision": "deny", "total_seconds": 17.12203179500284}
+{"experiment_id": "v2-artifact-classifier-validation-20261208", "records": 10, "finished_at": "2026-12-08T08:18:05.326638+00:00"}

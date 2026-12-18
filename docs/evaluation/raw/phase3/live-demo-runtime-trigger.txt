@@ -1,0 +1,2 @@
+Expected denied root UID switch attempt
+Syscall executed. Inspect real Falco evidence and trust status; command completion alone does not establish detection.

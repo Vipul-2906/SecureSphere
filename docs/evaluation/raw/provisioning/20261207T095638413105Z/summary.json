@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "status": "provisioned",
+  "state_directory": "D:\\Project\\SecureSphere\\.securesphere-evaluation",
+  "image_ids": {
+    "builder_image": "sha256:2f20e8758c7082e09d6b04be875c487f6e7d613885f6f5f61cc9b8e71bd09db3",
+    "runtime_image": "sha256:e3878405c767579a63a442fcdecc09b3d473d602e836dcab627b9782b7d681e6",
+    "vulnerable_runtime_image": "sha256:d5420ee6f296a821a068d5edaf6243c0d3a2b485705ac9f4f2db70c94092d4d6",
+    "api_image": "sha256:51220f8ebd9177e56cd41b6bdc2eb87a58e0e78eaf6cd10d0ea42bfd190edaca",
+    "scanner_image": "sha256:51220f8ebd9177e56cd41b6bdc2eb87a58e0e78eaf6cd10d0ea42bfd190edaca",
+    "controller_image": "sha256:07a3164726fa8dc519e6e94db0218de5fe8502dcce85b7bff75b3b81ecac81cf"
+  },
+  "trivy_database_sha256": "d4d40a3e103d8f169f314683b5fbf7f550ce00afa0826e98d213fc92827ea9dc",
+  "raw_directory": "docs\\evaluation\\raw\\provisioning\\20261207T095638413105Z",
+  "existing_stacks_modified": false,
+  "notes": "Vulnerable image presence/severity is not assumed; experiments must record actual Trivy findings."
+}

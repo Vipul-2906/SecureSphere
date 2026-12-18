@@ -1,0 +1,16 @@
+{
+  "argv": [
+    "D:/Project/SecureSphere/.venv/Scripts/python.exe",
+    "evaluation/correct_artifact_accounting.py",
+    "--cohort",
+    "docs/evaluation/raw/final-phase1-20261207-v2",
+    "--publish-to",
+    "evaluation"
+  ],
+  "cwd": "D:\\Project\\SecureSphere\\SecureSphere",
+  "started_at_utc": "2026-12-08T08:19:01.291482+00:00",
+  "elapsed_seconds": 0.5933061999967322,
+  "returncode": 0,
+  "stdout": "{\n  \"source_cohort\": \"final-phase1-20261207-v2\",\n  \"derived_directory\": \"D:\\\\Project\\\\SecureSphere\\\\SecureSphere\\\\docs\\\\evaluation\\\\raw\\\\final-phase1-20261207-v2\\\\accounting-correction\",\n  \"original_trial_count\": 70,\n  \"corrected_classification_count\": 5,\n  \"original_records_modified\": false,\n  \"measurement_values_modified\": false\n}\n",
+  "stderr": ""
+}

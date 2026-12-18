@@ -1,0 +1,13 @@
+{
+  "recorded_at_utc": "2026-12-08T08:56:45.114707+00:00",
+  "operation": "Exact private-value/private-key-marker search; no credential values exported",
+  "actual_files_checked": 6791,
+  "actual_bytes_checked": 17109085,
+  "private_environment_sources_checked": [
+    "SecureSphere\\.env",
+    ".securesphere-phase2-image-signature\\signing.env"
+  ],
+  "evaluation_credentials_checked": true,
+  "matches": [],
+  "limit": "This checks known local credentials and key encodings; it is not a proof of absence of all possible sensitive data."
+}

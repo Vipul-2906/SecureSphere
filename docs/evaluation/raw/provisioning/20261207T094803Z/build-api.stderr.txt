@@ -1,0 +1,99 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 7.65kB 0.0s done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for docker.io/library/python:3.12-slim-trixie
+#2 DONE 0.1s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 329B 0.0s done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 DONE 0.0s
+
+#5 [tools 1/7] FROM docker.io/library/python:3.12-slim-trixie@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#5 resolve docker.io/library/python:3.12-slim-trixie@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016 0.0s done
+#5 DONE 0.1s
+
+#4 [internal] load build context
+#4 transferring context: 754.28kB 0.3s done
+#4 DONE 0.3s
+
+#6 [stage-1 10/16] WORKDIR /app
+#6 CACHED
+
+#7 [tools 7/7] RUN set -eux;     test "0.77.0" = "0.77.0"; test "1.23.0" = "1.23.0";     arch="$(dpkg --print-architecture)";     case "$arch" in       amd64) trivy_arch="64bit"; trivy_sha="c9504e6ff8184b91e8e7266c84ad8538f76347f1e5488e07cb083855883cd9a6"; opa_sha="5a3fe2aee94c370a5cdf59acca2101e2a48ae17d2cf911d45f0af6cdd3fe4e6a" ;;       arm64) trivy_arch="ARM64"; trivy_sha="fd74c0251b136a68532f1cdbe38c3a52c2da1b4f11b0b81f643babfbc36ca595"; opa_sha="488a597d39a09eb2909663f75d6ab918bcf38cd31a67c4475eb73313938fbd6b" ;;       *) exit 1 ;;     esac;     curl --fail --silent --show-error --location "https://github.com/aquasecurity/trivy/releases/download/v0.77.0/trivy_0.77.0_Linux-${trivy_arch}.tar.gz" -o /tmp/trivy.tar.gz;     printf '%s  /tmp/trivy.tar.gz\n' "$trivy_sha" | sha256sum --check;     tar -xzf /tmp/trivy.tar.gz -C /tmp trivy; install -m 0755 /tmp/trivy /usr/local/bin/trivy;     curl --fail --silent --show-error --location "https://github.com/open-policy-agent/opa/releases/download/v1.23.0/opa_linux_${arch}_static" -o /tmp/opa;     printf '%s  /tmp/opa\n' "$opa_sha" | sha256sum --check;     install -m 0755 /tmp/opa /usr/local/bin/opa;     trivy --version; opa version; rm -f /tmp/trivy.tar.gz /tmp/trivy /tmp/opa
+#7 CACHED
+
+#8 [tools 3/7] RUN set -eux;     arch="$(dpkg --print-architecture)";     case "$arch" in       amd64) gitleaks_arch="x64" ;;       arm64) gitleaks_arch="arm64" ;;       *) echo "Unsupported architecture: $arch"; exit 1 ;;     esac;     archive="gitleaks_8.30.1_linux_${gitleaks_arch}.tar.gz";     base_url="https://github.com/gitleaks/gitleaks/releases/download/v8.30.1";     curl --fail --silent --show-error --location       "${base_url}/${archive}" -o "/tmp/${archive}";     curl --fail --silent --show-error --location       "${base_url}/gitleaks_8.30.1_checksums.txt"       -o /tmp/gitleaks_checksums.txt;     grep -E "^[0-9a-f]{64}[[:space:]]+${archive}$"       /tmp/gitleaks_checksums.txt > /tmp/gitleaks-checksum.txt;     test "$(wc -l < /tmp/gitleaks-checksum.txt)" -eq 1;     (cd /tmp && sha256sum --check /tmp/gitleaks-checksum.txt);     tar -xzf "/tmp/${archive}" -C /tmp gitleaks;     install -m 0755 /tmp/gitleaks /usr/local/bin/gitleaks;     gitleaks version;     rm -f /tmp/gitleaks "/tmp/${archive}"       /tmp/gitleaks_checksums.txt /tmp/gitleaks-checksum.txt
+#8 CACHED
+
+#9 [tools 6/7] RUN set -eux;     test "3.1.6" = "3.1.6";     arch="$(dpkg --print-architecture)";     case "$arch" in       amd64) checksum="318a99ade4156a0c4113aa983b46c0a0830fa7896a096c63121ee47b610a94c6" ;;       arm64) checksum="bbb2ebc765f483cf9fac42da8763dddc2b55b350ee12ea0c44a520a6d6d52334" ;;       *) echo "Unsupported architecture: $arch"; exit 1 ;;     esac;     curl --fail --silent --show-error --location       "https://github.com/sigstore/cosign/releases/download/v3.1.6/cosign-linux-${arch}"       -o /tmp/cosign;     printf '%s  /tmp/cosign\n' "$checksum" | sha256sum --check;     install -m 0755 /tmp/cosign /usr/local/bin/cosign;     cosign version --json;     rm -f /tmp/cosign
+#9 CACHED
+
+#10 [tools 4/7] RUN set -eux;     arch="$(dpkg --print-architecture)";     case "$arch" in       amd64) osv_arch="linux_amd64" ;;       arm64) osv_arch="linux_arm64" ;;       *) echo "Unsupported architecture: $arch"; exit 1 ;;     esac;     asset="osv-scanner_${osv_arch}";     base_url="https://github.com/google/osv-scanner/releases/download/v2.7.1";     curl --fail --silent --show-error --location       "${base_url}/${asset}" -o "/tmp/${asset}";     curl --fail --silent --show-error --location       "${base_url}/osv-scanner_SHA256SUMS"       -o /tmp/osv-scanner_SHA256SUMS;     grep -E "^[0-9a-f]{64}[[:space:]]+${asset}$"       /tmp/osv-scanner_SHA256SUMS > /tmp/osv-scanner-checksum.txt;     test "$(wc -l < /tmp/osv-scanner-checksum.txt)" -eq 1;     (cd /tmp && sha256sum --check /tmp/osv-scanner-checksum.txt);     install -m 0755 "/tmp/${asset}" /usr/local/bin/osv-scanner;     osv-scanner --version;     rm -f "/tmp/${asset}" /tmp/osv-scanner_SHA256SUMS       /tmp/osv-scanner-checksum.txt
+#10 CACHED
+
+#11 [stage-1  5/16] COPY --from=tools /usr/local/bin/syft /usr/local/bin/syft
+#11 CACHED
+
+#12 [stage-1  6/16] COPY --from=tools /usr/local/bin/cosign /usr/local/bin/cosign
+#12 CACHED
+
+#13 [tools 2/7] RUN apt-get update     && apt-get install -y --no-install-recommends        ca-certificates curl tar     && rm -rf /var/lib/apt/lists/*
+#13 CACHED
+
+#14 [stage-1  9/16] RUN git config --system --add safe.directory /source
+#14 CACHED
+
+#15 [stage-1  3/16] COPY --from=tools /usr/local/bin/gitleaks /usr/local/bin/gitleaks
+#15 CACHED
+
+#16 [stage-1 11/16] COPY backend/requirements.txt /app/requirements.txt
+#16 CACHED
+
+#17 [stage-1  7/16] COPY --from=tools /usr/local/bin/trivy /usr/local/bin/trivy
+#17 CACHED
+
+#18 [stage-1  8/16] COPY --from=tools /usr/local/bin/opa /usr/local/bin/opa
+#18 CACHED
+
+#19 [stage-1  4/16] COPY --from=tools /usr/local/bin/osv-scanner /usr/local/bin/osv-scanner
+#19 CACHED
+
+#20 [stage-1  2/16] RUN apt-get update     && apt-get install -y --no-install-recommends        ca-certificates git gnupg openssh-client     && rm -rf /var/lib/apt/lists/*
+#20 CACHED
+
+#21 [tools 5/7] RUN set -eux;     arch="$(dpkg --print-architecture)";     case "$arch" in       amd64) syft_arch="amd64" ;;       arm64) syft_arch="arm64" ;;       *) echo "Unsupported architecture: $arch"; exit 1 ;;     esac;     archive="syft_1.57.1_linux_${syft_arch}.tar.gz";     base_url="https://github.com/anchore/syft/releases/download/v1.57.1";     curl --fail --silent --show-error --location       "${base_url}/${archive}" -o "/tmp/${archive}";     curl --fail --silent --show-error --location       "${base_url}/syft_1.57.1_checksums.txt"       -o /tmp/syft_checksums.txt;     grep -E "^[0-9a-f]{64}[[:space:]]+${archive}$"       /tmp/syft_checksums.txt > /tmp/syft-checksum.txt;     test "$(wc -l < /tmp/syft-checksum.txt)" -eq 1;     (cd /tmp && sha256sum --check /tmp/syft-checksum.txt);     tar -xzf "/tmp/${archive}" -C /tmp syft;     install -m 0755 /tmp/syft /usr/local/bin/syft;     syft version;     rm -f /tmp/syft "/tmp/${archive}"       /tmp/syft_checksums.txt /tmp/syft-checksum.txt
+#21 CACHED
+
+#22 [stage-1 12/16] RUN python -m pip install --no-cache-dir --timeout 120 --retries 10 --upgrade pip==26.3     && python -m pip install --no-cache-dir --timeout 120 --retries 10 -r /app/requirements.txt     && rm -f /usr/local/lib/python3.12/ensurepip/_bundled/pip-*.whl
+#22 CACHED
+
+#23 [stage-1 13/16] COPY backend/app /app/app
+#23 DONE 0.1s
+
+#24 [stage-1 14/16] COPY backend/migrations /app/backend/migrations
+#24 DONE 0.1s
+
+#25 [stage-1 15/16] COPY alembic.ini /app/alembic.ini
+#25 DONE 0.1s
+
+#26 [stage-1 16/16] RUN useradd --create-home --uid 10001 appuser     && mkdir -p /tmp/securesphere     && chown -R appuser:appuser /app /tmp/securesphere
+#26 DONE 1.1s
+
+#27 exporting to image
+#27 exporting layers
+#27 exporting layers 0.5s done
+#27 exporting manifest sha256:b53d401a90916357ed11ea3da815351e6f53532f6923c86a79e766533d6ff95f 0.0s done
+#27 exporting config sha256:6d25b7b3e0f26e6b39a949e9efb2d67c725079c1435cccd982e1dd7cb7ebe80a 0.0s done
+#27 exporting attestation manifest sha256:807606240b7d163d7f01634d44797cc5b299113c39c9257ca2e7b62a05247acd
+#27 exporting attestation manifest sha256:807606240b7d163d7f01634d44797cc5b299113c39c9257ca2e7b62a05247acd 0.0s done
+#27 exporting manifest list sha256:c6a8eca0b0b4943dca4031453f58196e4702d0fab1752957910ee9c0e960d8b9 0.0s done
+#27 naming to docker.io/library/securesphere-evaluation-api:1.0.0 done
+#27 unpacking to docker.io/library/securesphere-evaluation-api:1.0.0
+#27 unpacking to docker.io/library/securesphere-evaluation-api:1.0.0 0.2s done
+#27 DONE 1.0s
