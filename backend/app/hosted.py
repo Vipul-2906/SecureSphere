@@ -8,7 +8,7 @@ import re
 import uuid
 
 from fastapi import Depends, FastAPI, HTTPException, Query, Request, Response
-from fastapi.responses import HTMLResponse, JSONResponse, RedirectResponse
+from fastapi.responses import FileResponse, HTMLResponse, JSONResponse, RedirectResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, ConfigDict, Field
 from sqlalchemy import func, select, text
@@ -27,6 +27,7 @@ from app.services.github_assessment import validate_github_target
 ACTIVE = ('queued', 'running')
 PREFIX = '/api/v1/assessments'
 UI = Path(__file__).parent / 'dashboard'
+DEMO_REPORT = Path(__file__).parent / 'demo' / 'sample-assessment.json'
 CSP = ("default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; "
        "img-src 'self' data:; font-src 'self'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'")
 
@@ -114,16 +115,27 @@ def create_app(config=None, session_factory=None):
         return {'status': 'ready'}
 
     @app.get('/')
+    def home():
+        return RedirectResponse('/demo/')
+
     @app.get('/scan')
-    def redirect():
+    def scanner_redirect():
         return RedirectResponse('/scan/')
 
     @app.get('/scan/')
-    def scan(_=Depends(subject)):
+    @app.get('/demo/')
+    def assessment_page(request: Request, _=Depends(subject)):
         html = (UI / 'index.html').read_text(encoding='utf-8').replace('/dashboard/assets/', '/scan/assets/')
-        return HTMLResponse(html.replace('</head>', '<meta name="securesphere-hosted" content="true"></head>', 1))
+        markers = '<meta name="securesphere-hosted" content="true">'
+        if request.url.path == '/demo/':
+            markers += '<meta name="securesphere-demo" content="true">'
+        return HTMLResponse(html.replace('</head>', markers + '</head>', 1))
 
     app.mount('/scan/assets', StaticFiles(directory=UI / 'assets', check_dir=False), name='assets')
+
+    @app.get('/api/v1/demo/report')
+    def demo_report(_=Depends(subject)):
+        return FileResponse(DEMO_REPORT, media_type='application/json')
 
     @app.get(PREFIX + '/account')
     def account(user=Depends(subject), db=db_session):

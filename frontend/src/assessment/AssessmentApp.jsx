@@ -2,18 +2,26 @@ import React, {useCallback, useEffect, useRef, useState} from 'react';
 import {assessmentRequest, downloadAssessment, downloadJson, hostedAssessment, repositoryName, validRepository} from './api.js';
 import {displayDate, ErrorMessage, Icon, RepositoryLink, Status, terminalStatuses, titleCase} from './components.jsx';
 import AssessmentResult from './AssessmentResult.jsx';
+import DemoWorkspace from './DemoWorkspace.jsx';
 import './assessment.css';
 
-export default function AssessmentApp() {
+export default function AssessmentApp({demo = false}) {
   const [token, setToken] = useState('');
-  useEffect(()=>{document.title = 'SecureSphere | Repository assessment';}, []);
+  useEffect(()=>{document.title = demo ? 'SecureSphere | Public demo' : 'SecureSphere | Repository assessment';}, [demo]);
   return <div className="scan-app"><a className="scan-skip" href="#scan-content">Skip to content</a>
-    <nav className="scan-navigation" aria-label="Main navigation"><a className="scan-brand" href="/scan/"><span><Icon name="shield" size={25}/></span>SecureSphere</a>
-      <div className="scan-navigation-links"><a href="/scan/" aria-current="page"><Icon name="scan" size={17}/>Repository assessment</a>{!hostedAssessment && <a href="/dashboard/"><Icon name="document" size={17}/>Evidence console</a>}</div>
-      <span className="scan-local-badge"><i/> Security workspace</span></nav>
-    <main className="scan-main" id="scan-content"><div className="scan-page-heading"><div><div className="scan-eyebrow">REPOSITORY INTELLIGENCE</div><h1>Know what you're building on.</h1><p>Inspect a GitHub repository, understand the findings, and make your next move with evidence.</p></div><span className="scan-heading-mark"><Icon name="shield" size={43}/></span></div>
-      {hostedAssessment ? <HostedWorkspace/> : token ? <AssessmentWorkspace token={token} disconnect={()=>setToken('')}/> : <Connect onConnect={setToken}/>}
-      <footer className="scan-footer"><a className="scan-footer-brand" href="/scan/"><Icon name="shield" size={16}/>SecureSphere</a><p>Findings reflect the checks that ran against one revision. A scan cannot guarantee that a repository is secure.</p>{!hostedAssessment && <a href="/dashboard/">Supply chain evidence <Icon name="arrow" size={14}/></a>}</footer>
+    <nav className="scan-navigation" aria-label="Main navigation"><a className="scan-brand" href={hostedAssessment ? '/demo/' : '/scan/'}><span><Icon name="shield" size={25}/></span>SecureSphere</a>
+      <div className="scan-navigation-links">
+        {hostedAssessment && <a href="/demo/" aria-current={demo ? 'page' : undefined}><Icon name="document" size={17}/>Public demo</a>}
+        <a href="/scan/" aria-current={demo ? undefined : 'page'}><Icon name="scan" size={17}/>{hostedAssessment ? 'Private workspace' : 'Repository assessment'}</a>
+        {!hostedAssessment && <a href="/dashboard/"><Icon name="document" size={17}/>Evidence console</a>}
+      </div>
+      {!demo && <span className="scan-local-badge"><i/> Security workspace</span>}</nav>
+    <main className="scan-main" id="scan-content">
+      {demo ? <DemoWorkspace/> : <>
+        <div className="scan-page-heading"><div><div className="scan-eyebrow">REPOSITORY INTELLIGENCE</div><h1>Know what you're building on.</h1><p>Inspect a GitHub repository, understand the findings, and make your next move with evidence.</p></div><span className="scan-heading-mark"><Icon name="shield" size={43}/></span></div>
+        {hostedAssessment ? <HostedWorkspace/> : token ? <AssessmentWorkspace token={token} disconnect={()=>setToken('')}/> : <Connect onConnect={setToken}/>}
+      </>}
+      <footer className="scan-footer"><a className="scan-footer-brand" href={hostedAssessment ? '/demo/' : '/scan/'}><Icon name="shield" size={16}/>SecureSphere</a>{!demo && <p>Findings reflect the checks that ran against one revision. A scan cannot guarantee that a repository is secure.</p>}{!hostedAssessment && <a href="/dashboard/">Supply chain evidence <Icon name="arrow" size={14}/></a>}</footer>
     </main></div>;
 }
 
@@ -30,7 +38,7 @@ function HostedWorkspace() {
   if (!account) return <div role="status">Loading your workspace…</div>;
   if (!account.organization) return <section className="scan-connect-card"><h2>Organization access required</h2>
     <p>Give this account ID to your organization administrator.</p><p><code>{account.subject}</code></p>
-    <a href="/oauth2/sign_out">Sign out</a></section>;
+    <div className="scan-demo-actions"><a className="scan-button scan-button-secondary" href="/demo/">Explore sample report</a><a href="/oauth2/sign_out">Sign out</a></div></section>;
   return <AssessmentWorkspace account={account} disconnect={()=>window.location.assign('/oauth2/sign_out')}/>;
 }
 

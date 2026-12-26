@@ -1,6 +1,8 @@
 # Hosted repository assessment
 
-This profile serves an invite-only GitHub repository assessment workspace over HTTPS. An OIDC sign-in identifies the user. Organization membership scopes history, report details, and JSON and SBOM exports. The `member` role submits scans and the `viewer` role reads results. A separate worker host leases jobs and scans public repository snapshots without executing repository code.
+This profile serves a signed-in public demo and an invite-only GitHub repository assessment workspace over HTTPS. The home page opens `/demo/`, where visitors can explore a fixed fictional report after OIDC sign-in. The sample is served independently of workspace data and is available while the worker is stopped.
+
+The private workspace lives at `/scan/`. Organization membership scopes its history, report details, and JSON and SBOM exports. The `member` role submits scans and the `viewer` role reads results. A separate worker host leases jobs and scans public repository snapshots without executing repository code.
 
 The hosted image starts `app.hosted:app`. It offers the assessment workflow. The existing trusted release CLI, local evidence console, Kubernetes admission, and Falco operate through the separate local integration. Production customer CI identity, customer-cluster admission, and private repository onboarding need their own deployment and acceptance work.
 

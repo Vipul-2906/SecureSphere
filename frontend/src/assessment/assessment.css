@@ -23,6 +23,16 @@
   cursor: not-allowed;
   opacity: .55;
 }
+.scan-demo-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.scan-demo-report {
+  max-width: 1080px;
+  margin-inline: auto;
+}
 .scan-app a,.scan-app button,.scan-app input,.scan-app select,.scan-app summary {
   outline-offset: 4px;
 }

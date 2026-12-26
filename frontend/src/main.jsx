@@ -113,4 +113,7 @@ function Audit({request,run}) {
   return <section className="panel"><h2>Audit trail</h2><p className="muted">Append-only event records. Global view includes alerts that could not be correlated.</p><form className="filters" onSubmit={e=>{e.preventDefault();setFilter(type);}}><input aria-label="Exact event type" placeholder="Exact event type, e.g. runtime.image_revoked" value={type} maxLength={100} onChange={e=>setType(e.target.value)}/><button className="secondary">Filter events</button></form>
     <div className="record-list">{page.items.map(e=><article key={e.event_id}><h3>{e.event_type}</h3><small>{e.actor} · {date(e.created_at)}</small><details><summary>Event details</summary><Json value={e.details}/></details></article>)}</div><PageEnd page={page}/></section>;
 }
-createRoot(document.getElementById('root')).render(location.pathname.startsWith('/scan') ? <AssessmentApp/> : <App/>);
+const demo = document.querySelector('meta[name="securesphere-demo"]') !== null;
+createRoot(document.getElementById('root')).render(
+  demo || location.pathname.startsWith('/scan') ? <AssessmentApp demo={demo}/> : <App/>,
+);

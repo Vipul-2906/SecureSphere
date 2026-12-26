@@ -1,6 +1,6 @@
 # SecureSphere
 
-**SecureSphere is a local eight-stage software supply-chain verification platform.**
+**SecureSphere is an eight-stage software supply-chain verification platform.**
 It records evidence from source through runtime and applies policy gates before a
 release can be admitted. A GitHub repository-assessment workspace is a separate
 secondary feature; submitted repositories are scanned as bounded static
@@ -10,10 +10,20 @@ Current source version: **1.0.0**. Start with [repository assessment](#repositor
 to scan a GitHub repository, or follow the full demo to see the eight-stage
 verification pipeline.
 
-The [hosted assessment deployment](deployment/hosted/README.md) provides a separate
-HTTPS and OIDC entry point for an invite-only, organization-scoped public GitHub
-assessment service. It includes deployment configuration, worker provisioning,
-database privileges, and staging acceptance steps.
+## Live DuckDNS demo
+
+1. Open the [SecureSphere public demo](https://securesphere.sopm-console.duckdns.org/demo/).
+2. Choose **Log in with Google**. The consent screen may display **SOPM** because
+   the staging OAuth client is registered in the same Google Cloud project.
+3. Explore the fictional sample assessment. Filter and expand findings, review
+   **Coverage & limitations**, or download the sample JSON.
+
+The public demo is read-only. The staging worker is stopped. The
+[private workspace](https://securesphere.sopm-console.duckdns.org/scan/)
+requires an organization invitation to open saved reports. Use the [local setup](#repository-assessment)
+to scan a repository yourself.
+
+For self-hosting, see the [hosted assessment deployment guide](deployment/hosted/README.md).
 
 ## Quick start: full supply-chain demo
 

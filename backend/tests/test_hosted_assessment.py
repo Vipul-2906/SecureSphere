@@ -118,6 +118,30 @@ def test_independent_organizations_and_read_only_member(hosted):
     assert client.get('/api/v1/reporting/summary', headers=headers()).status_code == 404
 
 
+def test_demo_visitors_can_only_read_the_fixed_sample(hosted):
+    client, _ = hosted
+    assert client.get('/', follow_redirects=False).headers['Location'] == '/demo/'
+    assert client.get('/demo/').status_code == 401
+    assert client.get('/api/v1/demo/report').status_code == 401
+    assert claim(client) is None
+    saved_id = submit(client)
+    job = claim(client)
+    assert complete(client, saved_id, job['lease_id'], report()).status_code == 204
+
+    visitor = headers('demo-visitor')
+    demo_page = client.get('/demo/', headers=visitor)
+    assert demo_page.status_code == 200 and 'securesphere-demo' in demo_page.text
+    sample = client.get('/api/v1/demo/report', headers=visitor, params={'assessment_id': saved_id})
+    assert sample.status_code == 200 and sample.headers['Cache-Control'] == 'no-store'
+    assert (sample.json()['assessment_id'], sample.json()['sample']) == ('demo-sample', True)
+    assert saved_id not in sample.text and TARGET['repository_url'] not in sample.text
+
+    for path in (PREFIX, f'{PREFIX}/{saved_id}', f'{PREFIX}/{saved_id}/report', f'{PREFIX}/{saved_id}/sbom'):
+        assert client.get(path, headers=visitor).status_code == 403
+        assert client.get(path, headers=headers()).status_code == 200
+    assert client.post(PREFIX, headers=visitor, json=TARGET).status_code == 403
+
+
 def test_rejects_untrusted_identity_origin_and_worker_credentials(hosted):
     client, _ = hosted
     for auth in ({}, {'Authorization': headers()['Authorization']}, headers(exp=0), headers(aud='different'),
